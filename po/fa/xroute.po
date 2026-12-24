@@ -1424,3 +1424,6 @@ msgstr "گزینه‌های گره و پروکسی"
 
 msgid "GeoData"
 msgstr "داده‌های GeoData"
+
+msgid "NFT rule index unavailable. Start or reload XRoute to refresh IP matches."
+msgstr "نمایه قواعد NFT در دسترس نیست. برای بررسی دوباره IP، XRoute را اجرا یا بازخوانی کنید."

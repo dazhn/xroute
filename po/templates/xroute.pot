@@ -2436,3 +2436,6 @@ msgstr ""
 
 msgid "Custom Drop"
 msgstr ""
+
+msgid "NFT rule index unavailable. Start or reload XRoute to refresh IP matches."
+msgstr ""

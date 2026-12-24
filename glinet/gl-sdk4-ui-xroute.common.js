@@ -1622,6 +1622,7 @@
           var out = [];
           if (action === "match") {
             out.push(self.t("查询目标：", "Target: ") + res.query + (res.lists && res.lists.length ? (" · Geo: " + res.lists.join(", ")) : ""));
+            if (res.nft_index_missing) out.push(self.t("NFT 规则索引不可用，请启动或重载 XRoute 后重新查询 IP。", "NFT rule index unavailable. Start or reload XRoute to refresh IP matches."));
             if (res.matches && res.matches.length)
               out.push(self.t("匹配规则：", "Matched rules: ") + res.matches.map(function (r) {
                 var tgt = (r.action === "dnat" || r.outbound === "nft-dnat")
@@ -1629,7 +1630,7 @@
                   : ((r.action === "nft_reject" || r.outbound === "nft-reject") ? "reject" : r.outbound);
                 return self.ruleLbl(r.label) + " [" + r.engine + " -> " + tgt + "]";
               }).join(" ; "));
-            else
+            else if (!res.nft_index_missing)
               out.push(self.t("未命中显式规则（走兜底规则）", "No explicit rule matched (falls through to final rule)"));
           } else if (res.is_ip) {
             out.push(self.t("输入已是 IP 地址：", "Input is already an IP: ") + res.query);

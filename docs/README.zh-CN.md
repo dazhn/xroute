@@ -131,3 +131,5 @@ sh /tmp/xroute-glinet-ui_*.sh uninstall
 ## 开源协议
 
 [GPL-2.0-only](../LICENSE)
+
+[Windows 客户端移植设计与验收指南](windows-port.zh-CN.md)

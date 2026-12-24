@@ -2720,3 +2720,6 @@ msgstr "不得命中"
 
 msgid "e.g. cn,ru (default cn)"
 msgstr "如 cn,ru（留空默认 cn）"
+
+msgid "NFT rule index unavailable. Start or reload XRoute to refresh IP matches."
+msgstr "NFT 规则索引不可用，请启动或重载 XRoute 后重新查询 IP。"

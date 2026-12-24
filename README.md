@@ -129,3 +129,5 @@ Subscription rule changes are staged in the page. **Save & Apply** downloads ena
 ## License
 
 [GPL-2.0-only](LICENSE)
+
+[Windows port design and acceptance guide (简体中文)](docs/windows-port.zh-CN.md)

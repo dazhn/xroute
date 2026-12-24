@@ -626,6 +626,7 @@ const methods = {
 			const matches = [];
 			const lists = [];
 			const matched_geosites = {};
+			let nft_index_missing = false;
 
 			const uci = cursor();
 			uci.load('xroute');
@@ -703,7 +704,6 @@ const methods = {
 						push(lists, item);
 				}
 
-				let nft_idx = 0;
 				const is_v6 = is_ip && (index(q, ':') !== -1);
 
 				/* Pre-evaluate compiled Subscription Rules (reject > direct > dedicated nodes > proxy) */
@@ -804,34 +804,48 @@ const methods = {
 					}
 				}
 
-				let sub_nft_injected = false;
+				/* Read the applied order, not the editable UCI order. The generator
+				 * filters and reorders rules before assigning kernel set numbers. */
+				if (is_ip) {
+					const fd = open(RUN_DIR + '/rules.nft', 'r');
+					let rows = null;
+					if (fd) {
+						const prefix = '# xroute-lookup ';
+						const head = fd.read('line') || '';
+						fd.close();
+						if (index(head, prefix) === 0) {
+							try { rows = json(substr(head, length(prefix))); } catch (e) {}
+						}
+					}
+					nft_index_missing = type(rows) !== 'array';
+					if (nft_index_missing) rows = [];
+					let pending = length(sub_nft_hits) > 0;
+					const family = is_v6 ? 'v6' : 'v4';
+					for (let idx = 0; idx < length(rows); idx++) {
+						const row = rows[idx];
+						if (!row?.rule?.id) continue;
+						if (pending && (row.rule.id in ['rule_nft_direct_ip', 'rule_nft_quic', 'rule_nft_proxy_ip'])) {
+							push(matches, ...sub_nft_hits);
+							pending = false;
+						}
+						if (!row[family]) continue;
+						const set_name = `xroute_nft_r${idx}_${family}`;
+						if (system(`nft get element inet xroute ${set_name} '{ ${q} }' >/dev/null 2>&1`) !== 0)
+							continue;
+						push(matches, row.rule);
+						push(lists, row.tag ? `geoip:${row.tag} (kernel)` : `nft:${row.rule.label} (kernel)`);
+					}
+					if (pending) push(matches, ...sub_nft_hits);
+				}
 				let sub_dom_injected = false;
 				uci.foreach('xroute', 'routing_rule', (cfg) => {
 					if (cfg.enabled !== '1')
 						return;
 					const rid = cfg['.name'];
-					if (is_ip && !sub_nft_injected && length(sub_nft_hits) && (rid in ['rule_nft_direct_ip', 'rule_nft_quic', 'rule_nft_proxy_ip', 'rule_xray_ads'])) {
-						for (let sh in sub_nft_hits) push(matches, sh);
-						sub_nft_injected = true;
-					}
+					if (cfg.engine === 'nft') return;
 					if (!is_ip && !sub_dom_injected && length(sub_dom_hits) && (rid in ['rule_xray_ads', 'rule_xray_proxy_dom', 'rule_xray_direct_dom', 'rule_xray_final'])) {
 						for (let sh in sub_dom_hits) push(matches, sh);
 						sub_dom_injected = true;
-					}
-					let cur_nft_idx = -1;
-					if (cfg.engine === 'nft') {
-						let has_sub_ip = false;
-						for (let raw_u in to_arr(cfg.rule_list_url)) {
-							const u = trim('' + raw_u);
-							if (length(u) && access(`${XR_DIR}/ruleset/sub_${md5(u)}.list`)) {
-								has_sub_ip = true;
-								break;
-							}
-						}
-						const has_ip = !!(length(to_arr(cfg.geoip)) || length(to_arr(cfg.ip_cidr)) || has_sub_ip);
-						const has_l4 = !!(cfg.network === 'tcp' || cfg.network === 'udp' || length(to_arr(cfg.port)) || length(to_arr(cfg.port_range)));
-						if (has_ip || has_l4)
-							cur_nft_idx = nft_idx++;
 					}
 					let hit = false;
 					if (is_ip) {
@@ -839,25 +853,7 @@ const methods = {
 							if (lc(cidr) === q || lc(replace(cidr, /\/[0-9]+$/, '')) === q)
 								hit = true;
 						}
-						if (!hit && cur_nft_idx >= 0) {
-							const set_name = `xroute_nft_r${cur_nft_idx}_${is_v6 ? 'v6' : 'v4'}`;
-							if (system(`nft get element inet xroute ${set_name} '{ ${q} }' >/dev/null 2>&1`) === 0) {
-								hit = true;
-								const gtags = to_arr(cfg.geoip);
-								if (length(gtags)) {
-									for (let g in gtags) {
-										const lbl = `geoip:${lc(g)} (kernel)`;
-										if (index(lists, lbl) === -1)
-											push(lists, lbl);
-									}
-								} else {
-									const lbl = `nft:${cfg.label || cfg['.name']} (kernel)`;
-									if (index(lists, lbl) === -1)
-										push(lists, lbl);
-								}
-							}
-						}
-					} else if (cfg.engine !== 'nft') {
+					} else {
 						for (let d in to_arr(cfg.domains)) {
 							const ld = lc(trim('' + d));
 							if (substr(ld, 0, 8) === 'geosite:') {
@@ -917,8 +913,6 @@ const methods = {
 						});
 					}
 				});
-				if (is_ip && !sub_nft_injected && length(sub_nft_hits))
-					for (let sh in sub_nft_hits) push(matches, sh);
 				if (!is_ip && !sub_dom_injected && length(sub_dom_hits))
 					for (let sh in sub_dom_hits) push(matches, sh);
 			}
@@ -1099,7 +1093,7 @@ const methods = {
 				};
 			}
 
-			return { ok: true, query: q, is_ip, lists: sort(uniq(lists)), matches, dns };
+			return { ok: true, query: q, is_ip, nft_index_missing, lists: sort(uniq(lists)), matches, dns };
 		}
 	},
 

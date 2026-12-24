@@ -263,6 +263,11 @@ if (!effective_global) {
 
 		push(nft_rules, {
 			id: cfg['.name'],
+			lookup: {
+				id: cfg['.name'], label: cfg.label || cfg['.name'], engine: 'nft',
+				action: cfg.action || 'route', outbound: cfg.outbound || 'direct-out',
+				dnat_target: cfg.dnat_target || '', dns_server: cfg.dns_server || 'auto'
+			},
 			rtype,
 			outbound: cfg.outbound,
 			dnat,
@@ -440,8 +445,16 @@ const dns_hijacked = uci.get('dhcp', '@dnsmasq[0]', 'dns_redirect') || '0',
 const bypass_port = plan?.bypass_dns?.port;
 const need_dns_hijack = (dns_redirect === '1' && dns_hijacked !== '1');
 const need_fakedns_bypass_dnat = (fakedns_enabled === '1' && !effective_global && !!bypass_port);
+/* Keep the lookup index in the file published only after nft accepts this transaction.
+ * Array offsets include port-only rules, even though they have no address sets. */
+const lookup_index = map(nft_rules, r => ({
+	rule: r.lookup,
+	v4: !!length(r.v4), v6: ipv6_support === '1' && !!length(r.v6),
+	tag: length(r.geo_tags) === 1 && !length(r.ips.v4) && !length(r.ips.v6) ? lc(r.geo_tags[0]) : null
+}));
 /* UCI config end */
 -%}
+# xroute-lookup {{ sprintf('%J', lookup_index) }}
 # XRoute owns this table. Replace rules, chains and sets in one nft transaction.
 table inet xroute
 delete table inet xroute

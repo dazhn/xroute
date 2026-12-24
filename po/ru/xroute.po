@@ -1424,3 +1424,6 @@ msgstr "Параметры узлов и прокси"
 
 msgid "GeoData"
 msgstr "Данные GeoData"
+
+msgid "NFT rule index unavailable. Start or reload XRoute to refresh IP matches."
+msgstr "Индекс правил NFT недоступен. Запустите или перезагрузите XRoute и повторите поиск IP."

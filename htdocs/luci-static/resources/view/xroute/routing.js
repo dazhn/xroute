@@ -335,6 +335,8 @@ return view.extend({
 						if (res.lists && res.lists.length) metaParts.push(_('Geo') + ': ' + res.lists.join(', '));
 						if (metaParts.length) lines.push(E('div', {}, metaParts.join(' · ')));
 
+						if (res.nft_index_missing)
+							lines.push(E('div', {}, _('NFT rule index unavailable. Start or reload XRoute to refresh IP matches.')));
 						if (res.matches && res.matches.length)
 							lines.push(E('div', {}, [
 								E('strong', {}, _('Matched rules') + ': '),
@@ -345,7 +347,7 @@ return view.extend({
 									return `${xr_ui.translateRuleLabel(r.label)} [${r.engine} → ${tgt}]`;
 								}).join(' ; ')
 							]));
-						else
+						else if (!res.nft_index_missing)
 							lines.push(E('div', {}, _('No explicit rule matched (falls through to final rule)')));
 					} else if (res.is_ip) {
 						lines.push(E('div', {}, _('Target') + ': ' + res.query + ' (' + _('Input is already an IP address') + ')'));
