@@ -1,0 +1,1426 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: be\n"
+
+msgid "%s nodes removed"
+msgstr "Выдалена вузлоў: %s"
+
+msgid "-- Custom / Select Region --"
+msgstr "-- Уласныя / Выбраць рэгіён --"
+
+msgid "-- None / Configure later --"
+msgstr "-- Няма / Наладзіць пазней --"
+
+msgid "-- Select proxy node --"
+msgstr "-- Выбраць проксі-вузел --"
+
+msgid "/etc/xroute/certs/..., /etc/acme/..., /etc/ssl/..."
+msgstr "/etc/xroute/certs/..., /etc/acme/..., /etc/ssl/..."
+
+msgid "Access Control"
+msgstr "Кантроль доступу"
+
+msgid "Activate"
+msgstr "Актываваць"
+
+msgid "Active Node"
+msgstr "Актыўны вузел"
+
+msgid "Active: %s · %d NFT + %d Xray rules · %s · Fallback DNS: %s (%s)"
+msgstr "Актыўна: %s · %d NFT + %d правілаў Xray · %s · Рэзервовы DNS: %s (%s)"
+
+msgid "AdGuard DoH (https://94.140.14.14/dns-query · Overseas / ECS)"
+msgstr "AdGuard DoH (https://94.140.14.14/dns-query · Замежны / ECS)"
+
+msgid "AdGuard DoH (https://94.140.14.14/dns-query)"
+msgstr "AdGuard DoH (https://94.140.14.14/dns-query)"
+
+msgid "Add"
+msgstr "Дадаць"
+
+msgid "Add a device rule"
+msgstr "Дадаць правіла прылады"
+
+msgid "Add a node"
+msgstr "Дадаць вузел"
+
+msgid "Add a routing rule"
+msgstr "Дадаць правіла маршрутызацыі"
+
+msgid "Address"
+msgstr "Адрас"
+
+msgid "Advanced Settings"
+msgstr "Дадатковыя налады"
+
+msgid "Aliyun DNS UDP (223.5.5.5 · Domestic / ECS)"
+msgstr "Aliyun DNS UDP (223.5.5.5 · Унутраны / ECS)"
+
+msgid "Aliyun DNS UDP (223.5.5.5 · ECS)"
+msgstr "Aliyun DNS UDP (223.5.5.5 · ECS)"
+
+msgid "Aliyun DoH (https://223.5.5.5/dns-query · Domestic / ECS)"
+msgstr "Aliyun DoH (https://223.5.5.5/dns-query · Унутраны / ECS)"
+
+msgid "Aliyun DoH (https://223.5.5.5/dns-query · ECS)"
+msgstr "Aliyun DoH (https://223.5.5.5/dns-query · ECS)"
+
+msgid "All (default)"
+msgstr "Усе (па змаўчанні)"
+
+msgid "All non-LAN traffic is forwarded to the proxy server (config locked)."
+msgstr "Увесь трафік па-за межамі LAN перанакіроўваецца на проксі-сервер (канфігурацыя заблакавана)."
+
+msgid "Allowed payload size appended as <code>?ed=</code> in Xray."
+msgstr "Дазволены памер карыснай нагрузкі, які дадаецца як <code>?ed=</code> у Xray."
+
+msgid "Alternative domain name to verify the server certificate against."
+msgstr "Альтэрнатыўнае даменнае імя для праверкі сертыфіката сервера."
+
+msgid "An error occurred during updating subscriptions: %s"
+msgstr "Падчас абнаўлення падпісак адбылася памылка: %s"
+
+msgid "Anti-pollution DNS fallback"
+msgstr "Рэзервовы DNS з абаронай ад падмены"
+
+msgid "Apply"
+msgstr "Прымяніць"
+
+msgid "Attached to Direct DNS and Fallback DNS (Proxy DNS never sends ECS). Leave empty for auto WAN IPv4, enter a local ISP public IP behind NAT/CGNAT, or type \"off\" to disable."
+msgstr "Далучаецца да прамога DNS і рэзервовага DNS (проксі-DNS ніколі не адпраўляе ECS). Пакіньце пустым для аўтавызначэння WAN IPv4, увядзіце публічны IP мясцовага правайдара за NAT/CGNAT або ўвядзіце \"off\" для адключэння."
+
+msgid "Auto"
+msgstr "Аўта"
+
+msgid "Auto (Follow Fallback DNS)"
+msgstr "Аўта (як у рэзервовым DNS)"
+
+msgid "Auto (Follow Outbound)"
+msgstr "Аўта (як у выходным злучэнні)"
+
+msgid "Auto (Use ISP WAN DNS)"
+msgstr "Аўта (выкарыстоўваць WAN DNS правайдара)"
+
+msgid "Auto (WAN IPv4)"
+msgstr "Аўта (WAN IPv4)"
+
+msgid "Auto Flush Conntrack on Reload"
+msgstr "Аўтаматычна ачышчаць Conntrack пры перазагрузцы"
+
+msgid "Auto update"
+msgstr "Аўтаабнаўленне"
+
+msgid "Auto update subscriptions and geodata."
+msgstr "Аўтаматычна абнаўляць падпіскі і геаданыя."
+
+msgid "BaiDu"
+msgstr "BaiDu"
+
+msgid "Baidu DNS UDP (180.76.76.76 · ECS)"
+msgstr "Baidu DNS UDP (180.76.76.76 · ECS)"
+
+msgid "Bind DHCP"
+msgstr "Прывязка DHCP"
+
+msgid "Bind interface"
+msgstr "Прывязаць інтэрфейс"
+
+msgid "BitTorrent"
+msgstr "BitTorrent"
+
+msgid "Blacklist mode"
+msgstr "Рэжым чорнага спіса"
+
+msgid "Block Ads"
+msgstr "Блакаваць рэкламу"
+
+msgid "Block Browser/iCloud Canary"
+msgstr "Блакаваць канарэечныя дамены браўзераў / iCloud"
+
+msgid "Block DoT/DoQ (853)"
+msgstr "Блакаваць DoT/DoQ (853)"
+
+msgid "Block Local DoH (443)"
+msgstr "Блакаваць лакальны DoH (443)"
+
+msgid "Block QUIC (UDP 443)"
+msgstr "Блакаваць QUIC (UDP 443)"
+
+msgid "Both"
+msgstr "Абодва"
+
+msgid "Bound"
+msgstr "Прывязана"
+
+msgid "CIDR pool for FakeDNS IPv4 addresses."
+msgstr "Пул CIDR для IPv4-адрасоў FakeDNS."
+
+msgid "CIDR pool for FakeDNS IPv6 addresses."
+msgstr "Пул CIDR для IPv6-адрасоў FakeDNS."
+
+msgid "Cancel"
+msgstr "Скасаваць"
+
+msgid "Catch-all DNS for unmatched domains (carries ECS). Setting an overseas DNS (e.g. Google DoH / Quad9 ECS) acts as Whitelist mode (unmatched → Proxy); setting a domestic or ISP WAN DNS acts as Blacklist mode (unmatched → Direct)."
+msgstr "Агульны DNS для даменаў, якія не трапілі пад правілы (перадае ECS). Указанне замежнага DNS (напр., Google DoH / Quad9 ECS) працуе як рэжым белага спіса (іншыя → Проксі); указанне ўнутранага або правайдарскага WAN DNS працуе як рэжым чорнага спіса (іншыя → Напрамую)."
+
+msgid "Chain Proxy (Dialer Proxy)"
+msgstr "Ланцуговы проксі (Dialer Proxy)"
+
+msgid "Cipher suites"
+msgstr "Наборы шыфраў"
+
+msgid "Clean log"
+msgstr "Ачысціць журнал"
+
+msgid "Click to refresh proxy exit IP"
+msgstr "Націсніце, каб абнавіць выходны IP проксі"
+
+msgid "Client Subnet (ECS)"
+msgstr "Падсетка кліента (ECS)"
+
+msgid "Close"
+msgstr "Закрыць"
+
+msgid "Cloudflare DoH (https://1.1.1.1/dns-query)"
+msgstr "Cloudflare DoH (https://1.1.1.1/dns-query)"
+
+msgid "Cloudflare UDP (1.1.1.1)"
+msgstr "Cloudflare UDP (1.1.1.1)"
+
+msgid "Collecting data..."
+msgstr "Збор даных..."
+
+msgid "Conntrack table flushed."
+msgstr "Табліца conntrack ачышчана."
+
+msgid "Controls whether devices below act as exceptions to proxy-all or as a whitelist of proxied devices."
+msgstr "Вызначае, ці выступаюць прылады ніжэй як выключэнні з агульнага праксіравання або як белы спіс прылад, якія праксіруюцца."
+
+msgid "Copied!"
+msgstr "Скапіявана!"
+
+msgid "Copy Link"
+msgstr "Скапіяваць спасылку"
+
+msgid "Current"
+msgstr "Бягучы"
+
+msgid "Custom"
+msgstr "Уласны"
+
+msgid "Custom Domains"
+msgstr "Уласныя дамены"
+
+msgid "Custom Rule Subscription (URL)"
+msgstr "Падпіска на ўласныя правілы (URL)"
+
+msgid "Custom domains handled by FakeDNS (e.g. <code>example.com</code>, <code>full:a.example.com</code>, <code>keyword:foo</code>, <code>regexp:...</code>)."
+msgstr "Уласныя дамены, якія апрацоўваюцца FakeDNS (напр., <code>example.com</code>, <code>full:a.example.com</code>, <code>keyword:foo</code>, <code>regexp:...</code>)."
+
+msgid "DNS"
+msgstr "DNS"
+
+msgid "DNS & Transparent Proxy"
+msgstr "DNS і празрысты проксі"
+
+msgid "DNS Query Strategy"
+msgstr "Стратэгія DNS-запытаў"
+
+msgid "DNS Redirect"
+msgstr "Перанакіраванне DNS"
+
+msgid "DNS Settings"
+msgstr "Налады DNS"
+
+msgid "DNS for direct domains and node hostnames. Carries ECS when enabled; leave empty to use the ISP WAN DNS automatically."
+msgstr "DNS для прамых даменаў і імёнаў вузлоў. Перадае ECS, калі ўключана; пакіньце пустым для аўтаматычнага выкарыстання WAN DNS правайдара."
+
+msgid "DNS for explicit proxy rules. Always routed through proxy with ECS strictly disabled to protect your real IP."
+msgstr "DNS для яўных правілаў проксі. Заўсёды накіроўваецца праз проксі са строга адключаным ECS для абароны вашага рэальнага IP."
+
+msgid "DNS resolver for domains matched by this Xray rule. Direct DNS and Fallback DNS carry ECS; Proxy DNS strictly never sends ECS."
+msgstr "DNS-рэзолвер для даменаў, якія адпавядаюць гэтаму правілу Xray. Прамы DNS і рэзервовы DNS перадаюць ECS; проксі-DNS ніколі не адпраўляе ECS."
+
+msgid "DNS-Guard OK"
+msgstr "DNS-абарона OK"
+
+msgid "DNSPod DoH (https://1.12.12.12/dns-query · Domestic / ECS)"
+msgstr "DNSPod DoH (https://1.12.12.12/dns-query · Унутраны / ECS)"
+
+msgid "DNSPod DoH (https://1.12.12.12/dns-query · ECS)"
+msgstr "DNSPod DoH (https://1.12.12.12/dns-query · ECS)"
+
+msgid "DNSPod UDP (119.29.29.29 · Domestic / ECS)"
+msgstr "DNSPod UDP (119.29.29.29 · Унутраны / ECS)"
+
+msgid "DNSPod UDP (119.29.29.29 · ECS)"
+msgstr "DNSPod UDP (119.29.29.29 · ECS)"
+
+msgid "Debug"
+msgstr "Адладка"
+
+msgid "Dedicated Outbound"
+msgstr "Выдзелены выхад"
+
+msgid "Dedicated Proxy Node"
+msgstr "Выдзелены проксі-вузел"
+
+msgid "Default"
+msgstr "Па змаўчанні"
+
+msgid "Default (Follow Routing Rules)"
+msgstr "Па змаўчанні (згодна з правіламі маршрутызацыі)"
+
+msgid "Default LAN policy"
+msgstr "Палітыка LAN па змаўчанні"
+
+msgid "Default Nodes"
+msgstr "Вузлы па змаўчанні"
+
+msgid "Default packet encoding"
+msgstr "Кадаванне пакетаў па змаўчанні"
+
+msgid "Device Name"
+msgstr "Назва прылады"
+
+msgid "Device rule"
+msgstr "Правіла прылады"
+
+msgid "Direct"
+msgstr "Напрамую"
+
+msgid "Direct (Bypass Proxy)"
+msgstr "Напрамую (без проксі)"
+
+msgid "Direct DNS"
+msgstr "Прамы DNS"
+
+msgid "Direct DNS (with ECS)"
+msgstr "Прамы DNS (з ECS)"
+
+msgid "Direct DNS Resolution"
+msgstr "Распазнаванне прамога DNS"
+
+msgid "Direct Domains"
+msgstr "Прамыя дамены"
+
+msgid "Direct IPs"
+msgstr "Прамыя IP"
+
+msgid "Disable"
+msgstr "Адключыць"
+
+msgid "Disable on bypass-router setups if you only want to proxy LAN clients."
+msgstr "Адключыце ў канфігурацыях з абыходным маршрутызатарам, калі хочаце праксіраваць толькі кліентаў LAN."
+
+msgid "Disabled (Primary node only)"
+msgstr "Адключана (толькі асноўны вузел)"
+
+msgid "Download GeoIP first to enable Region Settings"
+msgstr "Спачатку спампуйце GeoIP, каб уключыць налады рэгіёна"
+
+msgid "Drop/keep nodes that contain the specific keywords. <a target=\"_blank\" href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions\">Regex</a> is supported."
+msgstr "Выключаць/пакідаць вузлы, якія змяшчаюць пэўныя ключавыя словы. Падтрымліваюцца <a target=\"_blank\" href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions\">рэгулярныя выразы</a>."
+
+msgid "Drop/keep specific nodes from subscriptions."
+msgstr "Выключаць/пакідаць пэўныя вузлы з падпісак."
+
+msgid "ECH (Encrypted Client Hello) is a TLS extension that allows a client to encrypt the first part of its ClientHello message."
+msgstr "ECH (Encrypted Client Hello) — гэта пашырэнне TLS, якое дазваляе кліенту шыфраваць першую частку свайго паведамлення ClientHello."
+
+msgid "ECH config list"
+msgstr "Спіс канфігурацый ECH"
+
+msgid "Early data"
+msgstr "Раннія даныя"
+
+msgid "Enable"
+msgstr "Уключыць"
+
+msgid "Enable ECH"
+msgstr "Уключыць ECH"
+
+msgid "Enable Static Hosts"
+msgstr "Уключыць статычныя хасты"
+
+msgid "Enable the SUoT protocol for Shadowsocks. Conflict with multiplex."
+msgstr "Уключыць пратакол SUoT для Shadowsocks. Канфліктуе з мультыплексаваннем."
+
+msgid "Enable transparent proxy"
+msgstr "Уключыць празрысты проксі"
+
+msgid "Encrypt method"
+msgstr "Метад шыфравання"
+
+msgid "Engine"
+msgstr "Рухавік"
+
+msgid "Error"
+msgstr "Памылка"
+
+msgid "Exit IP"
+msgstr "Выходны IP"
+
+msgid "Expected GeoIP (Fallback)"
+msgstr "Чаканы GeoIP (рэзервовы)"
+
+msgid "Expecting: %s"
+msgstr "Чакаецца: %s"
+
+msgid "Expecting: empty (ISP WAN DNS) or valid DNS server (IP, IP:port, tcp://, https://)"
+msgstr "Чакаецца: пуста (WAN DNS правайдара) або карэктны DNS-сервер (IP, IP:port, tcp://, https://)"
+
+msgid "Expecting: empty (auto), \"off\", or valid IPv4/IPv6 address"
+msgstr "Чакаецца: пуста (аўта), \"off\" або карэктны адрас IPv4/IPv6"
+
+msgid "Expecting: empty or valid DNS server (IP, IP:port, tcp://, https://)"
+msgstr "Чакаецца: пуста або карэктны DNS-сервер (IP, IP:port, tcp://, https://)"
+
+msgid "Expecting: valid DNS server (IP, IP:port, tcp://, or https://)"
+msgstr "Чакаецца: карэктны DNS-сервер (IP, IP:port, tcp:// або https://)"
+
+msgid "Expecting: valid MAC or IP/CIDR"
+msgstr "Чакаецца: карэктны MAC або IP/CIDR"
+
+msgid "Expecting: valid http:// or https:// URL"
+msgstr "Чакаецца: карэктны URL http:// або https://"
+
+msgid "Expecting: valid port or range (e.g. 443 or 8000-9000)"
+msgstr "Чакаецца: карэктны порт або дыяпазон (напр., 443 або 8000-9000)"
+
+msgid "Failed"
+msgstr "Памылка"
+
+msgid "Failed to flush conntrack: %s"
+msgstr "Не ўдалося ачысціць conntrack: %s"
+
+msgid "Failed to load preset parameters."
+msgstr "Не ўдалося загрузіць параметры шаблона."
+
+msgid "Failed to switch active node."
+msgstr "Не ўдалося пераключыць актыўны вузел."
+
+msgid "Failed to switch mode."
+msgstr "Не ўдалося пераключыць рэжым."
+
+msgid "Failed to upload %s, error: %s."
+msgstr "Не ўдалося загрузіць %s, памылка: %s."
+
+msgid "FakeDNS"
+msgstr "FakeDNS"
+
+msgid "FakeDNS Custom Domains"
+msgstr "Уласныя дамены FakeDNS"
+
+msgid "FakeDNS GeoSite"
+msgstr "GeoSite для FakeDNS"
+
+msgid "Fallback"
+msgstr "Рэзерв"
+
+msgid "Fallback DNS"
+msgstr "Рэзервовы DNS"
+
+msgid "Fallback DNS (ECS)"
+msgstr "Рэзервовы DNS (ECS)"
+
+msgid "Fallback DNS (with ECS)"
+msgstr "Рэзервовы DNS (з ECS)"
+
+msgid "Fallback DNS Server (with ECS)"
+msgstr "Рэзервовы DNS-сервер (з ECS)"
+
+msgid "Filter keywords"
+msgstr "Ключавыя словы фільтра"
+
+msgid "Filter nodes"
+msgstr "Фільтраваць вузлы"
+
+msgid "Filter nodes by name / address..."
+msgstr "Фільтраваць вузлы па назве / адрасе..."
+
+msgid "Flow"
+msgstr "Паток (Flow)"
+
+msgid "Flush CT"
+msgstr "Ачысціць CT"
+
+msgid "Flush kernel conntrack table so existing connections immediately follow updated rules"
+msgstr "Ачысціць табліцу conntrack ядра, каб існыя злучэнні адразу пачалі падпарадкоўвацца абноўленым правілам"
+
+msgid "Force IPv4 on proxy DNS while keeping dual-stack on direct DNS (for IPv4-only proxy nodes)."
+msgstr "Прымусова выкарыстоўваць IPv4 для проксі-DNS, захоўваючы dual-stack для прамога DNS (для проксі-вузлоў толькі з IPv4)."
+
+msgid "Force outbound traffic through a specific WAN interface (for multi-WAN). Leave empty for auto."
+msgstr "Прымусова накіроўваць выходны трафік праз пэўны інтэрфейс WAN (для multi-WAN). Пакіньце пустым для аўтавыбару."
+
+msgid "Forced Global (No GeoData)"
+msgstr "Прымусовы глабальны рэжым (без GeoData)"
+
+msgid "Fragment interval (ms)"
+msgstr "Інтэрвал фрагментацыі (мс)"
+
+msgid "Fragment length"
+msgstr "Даўжыня фрагмента"
+
+msgid "Fragment packets"
+msgstr "Фрагментаваць пакеты"
+
+msgid "Gemini"
+msgstr "Gemini"
+
+msgid "Geo"
+msgstr "Геа"
+
+msgid "GeoData ready — automatically switched to region: %s"
+msgstr "GeoData гатовыя — аўтаматычна пераключана на рэгіён: %s"
+
+msgid "GeoIP"
+msgstr "GeoIP"
+
+msgid "GeoIP country tags accepted from Direct DNS (e.g. cn, ir, ru, tr, tm, id, vn). Defaults to cn if left empty."
+msgstr "Тэгі краін GeoIP, якія прымаюцца ад прамога DNS (напр., cn, ir, ru, tr, tm, id, vn). Па змаўчанні cn, калі пакінуць пустым."
+
+msgid "GeoIP or GeoSite files are missing, so immutable Global Mode is enforced and routing & DNS settings cannot be saved. Update GeoIP & GeoSite on the Home page to unlock Proxy Mode."
+msgstr "Файлы GeoIP або GeoSite адсутнічаюць, таму дзейнічае нязменны глабальны рэжым, і налады маршрутызацыі і DNS не могуць быць захаваны. Абнавіце GeoIP і GeoSite на галоўнай старонцы, каб разблакаваць рэжым проксі."
+
+msgid "GeoIP/GeoSite missing — Global Mode is enforced. Update GeoIP & GeoSite below to unlock Proxy Mode."
+msgstr "Адсутнічаюць GeoIP/GeoSite — дзейнічае глабальны рэжым. Абнавіце GeoIP і GeoSite ніжэй, каб разблакаваць рэжым проксі."
+
+msgid "GeoSite"
+msgstr "GeoSite"
+
+msgid "Global"
+msgstr "Глабальны"
+
+msgid "Global Mode"
+msgstr "Глабальны рэжым"
+
+msgid "Global Mode is active: all non-LAN traffic and DNS queries use an immutable built-in configuration. Switch to Proxy Mode or select a region on the Home page to inspect and edit routing rules."
+msgstr "Глабальны рэжым актыўны: увесь трафік па-за межамі LAN і DNS-запыты выкарыстоўваюць нязменную ўбудаваную канфігурацыю. Пераключыцеся ў рэжым проксі або выберыце рэгіён на галоўнай старонцы, каб праглядаць і рэдагаваць правілы маршрутызацыі."
+
+msgid "Global Proxy (Skip Direct Rules)"
+msgstr "Глабальны проксі (прапускаць прамыя правілы)"
+
+msgid "Google"
+msgstr "Google"
+
+msgid "Google DoH (https://8.8.8.8/dns-query · Overseas / ECS)"
+msgstr "Google DoH (https://8.8.8.8/dns-query · Замежны / ECS)"
+
+msgid "Google DoH (https://8.8.8.8/dns-query)"
+msgstr "Google DoH (https://8.8.8.8/dns-query)"
+
+msgid "Google UDP (8.8.8.8)"
+msgstr "Google UDP (8.8.8.8)"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "HTTPUpgrade"
+msgstr "HTTPUpgrade"
+
+msgid "Home"
+msgstr "Галоўная"
+
+msgid "XRoute"
+msgstr "XRoute"
+
+msgid "XRoute log"
+msgstr "Журнал XRoute"
+
+msgid "Hop interval"
+msgstr "Інтэрвал пераскоку"
+
+msgid "Hopping port"
+msgstr "Пераскок парта"
+
+msgid "Host"
+msgstr "Хост"
+
+msgid "Hysteria2"
+msgstr "Hysteria2"
+
+msgid "IPv4 Pool"
+msgstr "Пул IPv4"
+
+msgid "IPv4 only"
+msgstr "Толькі IPv4"
+
+msgid "IPv6 Pool"
+msgstr "Пул IPv6"
+
+msgid "IPv6 only"
+msgstr "Толькі IPv6"
+
+msgid "IPv6 support"
+msgstr "Падтрымка IPv6"
+
+msgid "ISP WAN DNS"
+msgstr "WAN DNS правайдара"
+
+msgid "ISP WAN DNS (Domestic / Direct)"
+msgstr "WAN DNS правайдара (Унутраны / Напрамую)"
+
+msgid "ISP WAN DNS (ECS)"
+msgstr "WAN DNS правайдара (ECS)"
+
+msgid "ISP WAN DNS (with ECS)"
+msgstr "WAN DNS правайдара (з ECS)"
+
+msgid "Idle timeout"
+msgstr "Таймаўт бяздзейнасці"
+
+msgid "If enabled, the client transport sends keepalive pings even with no active connections."
+msgstr "Калі ўключана, кліенцкі транспарт адпраўляе keepalive-пінгі нават пры адсутнасці актыўных злучэнняў."
+
+msgid "Import"
+msgstr "Імпартаваць"
+
+msgid "Import share links"
+msgstr "Імпартаваць спасылкі для абмену"
+
+msgid "In seconds."
+msgstr "У секундах."
+
+msgid "In seconds. Disabled by default."
+msgstr "У секундах. Па змаўчанні адключана."
+
+msgid "Info"
+msgstr "Інфармацыя"
+
+msgid "Interfaces & Default Policy"
+msgstr "Інтэрфейсы і палітыка па змаўчанні"
+
+msgid "LAN & Private"
+msgstr "LAN і прыватныя"
+
+msgid "LAN Device Control"
+msgstr "Кантроль прылад LAN"
+
+msgid "LAN interfaces to intercept (e.g. select br-lan only to exclude guest Wi-Fi). Leave empty for all."
+msgstr "Інтэрфейсы LAN для перахопу (напр., выберыце толькі br-lan, каб выключыць гасцявы Wi-Fi). Пакіньце пустым для ўсіх."
+
+msgid "Label"
+msgstr "Метка"
+
+msgid "Latency Test"
+msgstr "Тэст затрымкі"
+
+msgid "Least Ping (Auto fastest)"
+msgstr "Найменшы пінг (аўтаматычна самы хуткі)"
+
+msgid "Link is too long for QR code; please copy below."
+msgstr "Спасылка занадта доўгая для QR-кода; скапіюйце яе ніжэй."
+
+msgid "List of IP (v4 or v6) addresses prefixes to be assigned to the interface."
+msgstr "Спіс прэфіксаў IP-адрасоў (v4 або v6), якія будуць прызначаны інтэрфейсу."
+
+msgid "List of supported application level protocols, in order of preference."
+msgstr "Спіс падтрымліваемых пратаколаў прыкладнога ўзроўню ў парадку перавагі."
+
+msgid "Listen interfaces"
+msgstr "Інтэрфейсы праслухоўвання"
+
+msgid "Load & Apply Now"
+msgstr "Загрузіць і прымяніць зараз"
+
+msgid "Load Parameters Only"
+msgstr "Загрузіць толькі параметры"
+
+msgid "Load balancing"
+msgstr "Балансіроўка нагрузкі"
+
+msgid "Load preset"
+msgstr "Загрузіць шаблон"
+
+msgid "Loading this preset will populate visible parameters in Routing Settings, Routing Nodes (Main), Routing Rules, DNS Settings, DNS Servers, and DNS Rules so every option can be freely edited."
+msgstr "Загрузка гэтага шаблона запоўніць бачныя параметры ў раздзелах «Налады маршрутызацыі», «Вузлы маршрутызацыі (Асноўны)», «Правілы маршрутызацыі», «Налады DNS», «DNS-серверы» і «Правілы DNS», каб кожную опцыю можна было свабодна рэдагаваць."
+
+msgid "Local .dat Tags"
+msgstr "Тэгі лакальнага .dat"
+
+msgid "Local Rule File"
+msgstr "Лакальны файл правілаў"
+
+msgid "Local address"
+msgstr "Лакальны адрас"
+
+msgid "Log file does not exist."
+msgstr "Файл журнала не існуе."
+
+msgid "Log is empty."
+msgstr "Журнал пусты."
+
+msgid "Lookup"
+msgstr "Праверыць"
+
+msgid "Lookup failed"
+msgstr "Памылка праверкі"
+
+msgid "Low RAM (%d MB): recommend setting GOMEMLIMIT (e.g. 48MiB) in Routing → Advanced."
+msgstr "Мала RAM (%d MB): рэкамендуецца ўсталяваць GOMEMLIMIT (напр., 48MiB) у раздзеле Маршрутызацыя → Дадаткова."
+
+msgid "MAC / IP"
+msgstr "MAC / IP"
+
+msgid "MTU"
+msgstr "MTU"
+
+msgid "Main Proxy"
+msgstr "Асноўны проксі"
+
+msgid "Match"
+msgstr "Супадзенне"
+
+msgid "Match destination IPv4/IPv6 addresses or CIDR subnets (e.g. 1.1.1.1, 149.154.160.0/20)."
+msgstr "Супадзенне з мэтавымі адрасамі IPv4/IPv6 або падсеткамі CIDR (напр., 1.1.1.1, 149.154.160.0/20)."
+
+msgid "Match destination port or range (e.g. 443, 80, 0-65535)."
+msgstr "Супадзенне з мэтавым портам або дыяпазонам (напр., 443, 80, 0-65535)."
+
+msgid "Matched rules"
+msgstr "Супалыя правілы"
+
+msgid "Max download speed"
+msgstr "Максімальная хуткасць спампоўкі"
+
+msgid "Max download speed in Mbps."
+msgstr "Максімальная хуткасць спампоўкі ў Mbps."
+
+msgid "Max upload speed"
+msgstr "Максімальная хуткасць аддачы"
+
+msgid "Max upload speed in Mbps."
+msgstr "Максімальная хуткасць аддачы ў Mbps."
+
+msgid "Maximum TLS version"
+msgstr "Максімальная версія TLS"
+
+msgid "Maximum cached fake IP mappings (1 - 65535)."
+msgstr "Максімальная колькасць кэшаваных супастаўленняў FakeIP (1 - 65535)."
+
+msgid "Migrated Direct Domains"
+msgstr "Перанесеныя прамыя дамены"
+
+msgid "Migrated Proxy Domains"
+msgstr "Перанесеныя проксі-дамены"
+
+msgid "Minimum TLS version"
+msgstr "Мінімальная версія TLS"
+
+msgid "Missing GeoIP/GeoSite files; update resources below first."
+msgstr "Адсутнічаюць файлы GeoIP/GeoSite; спачатку абнавіце рэсурсы ніжэй."
+
+msgid "MultiPath TCP"
+msgstr "MultiPath TCP"
+
+msgid "Multiplex"
+msgstr "Мультыплексаванне"
+
+msgid "Mux concurrency"
+msgstr "Паралельнасць Mux"
+
+msgid "NFT (Kernel)"
+msgstr "NFT (Ядро)"
+
+msgid "NFT handles IP/GeoIP, TCP/UDP protocol, and destination ports in kernel nftables with lowest overhead; Xray handles domains, GeoSite, DNS, and application protocols."
+msgstr "NFT апрацоўвае IP/GeoIP, пратаколы TCP/UDP і парты прызначэння ў nftables ядра з мінімальнымі накладнымі выдаткамі; Xray апрацоўвае дамены, GeoSite, DNS і пратаколы прыкладнога ўзроўню."
+
+msgid "NOT RUNNING"
+msgstr "НЕ ПРАЦУЕ"
+
+msgid "NOTE: Save current settings before updating subscriptions."
+msgstr "УВАГА: Захавайце бягучыя налады перад абнаўленнем падпісак."
+
+msgid "Network"
+msgstr "Сетка"
+
+msgid "No custom rule subscription URLs configured."
+msgstr "Не наладжана ніводнага URL падпіскі на ўласныя правілы."
+
+msgid "No explicit rule matched (falls through to final rule)"
+msgstr "Ніводнае яўнае правіла не супала (пераход да фінальнага правіла)"
+
+msgid "No subscription available"
+msgstr "Няма даступнай падпіскі"
+
+msgid "No subscription node"
+msgstr "Няма вузла падпіскі"
+
+msgid "No valid share link found."
+msgstr "Не знойдзена ніводнай карэктнай спасылкі для абмену."
+
+msgid "Node"
+msgstr "Вузел"
+
+msgid "Nodes & Subscriptions"
+msgstr "Вузлы і падпіскі"
+
+msgid "None"
+msgstr "Няма"
+
+msgid "None (Direct to WAN)"
+msgstr "Няма (напрамую ў WAN)"
+
+msgid "Obfuscate password"
+msgstr "Пароль абфускацыі"
+
+msgid "Obfuscate type"
+msgstr "Тып абфускацыі"
+
+msgid "One entry per line: <code>domain ip1 [ip2 ...]</code> (e.g. <code>nas.home 192.168.8.10</code> or <code>domain:ads.example.com #3</code>). Lines starting with <code>#</code> are ignored."
+msgstr "Адзін запіс на радок: <code>domain ip1 [ip2 ...]</code> (напр., <code>nas.home 192.168.8.10</code> або <code>domain:ads.example.com #3</code>). Радкі, якія пачынаюцца з <code>#</code>, ігнаруюцца."
+
+msgid "Optional XHTTP <code>extra</code> object in JSON format."
+msgstr "Неабавязковы аб'ект XHTTP <code>extra</code> у фармаце JSON."
+
+msgid "Optional local plain-text rule file (<code>.list</code>/<code>.txt</code>) or GeoData file (<code>.dat</code>)."
+msgstr "Неабавязковы лакальны тэкставы файл правілаў (<code>.list</code>/<code>.txt</code>) або файл GeoData (<code>.dat</code>)."
+
+msgid "Optional upstream transit node for multi-hop chaining. Cycles are automatically rejected."
+msgstr "Неабавязковы вышэйстаячы транзітны вузел для шматкрокавага ланцужка. Цыклы адхіляюцца аўтаматычна."
+
+msgid "Packet encoding"
+msgstr "Кадаванне пакетаў"
+
+msgid "Password"
+msgstr "Пароль"
+
+msgid "Path"
+msgstr "Шлях"
+
+msgid "Peer public key"
+msgstr "Публічны ключ вузла (peer)"
+
+msgid "Persistent keepalive interval"
+msgstr "Інтэрвал пастаяннага keepalive"
+
+msgid "Ping timeout"
+msgstr "Таймаўт пінгу"
+
+msgid "Pinned Peer Cert SHA256"
+msgstr "Замацаваны SHA256 сертыфіката вузла"
+
+msgid "Please select a region first."
+msgstr "Спачатку выберыце рэгіён."
+
+msgid "Policy"
+msgstr "Палітыка"
+
+msgid "Policy / Outbound"
+msgstr "Палітыка / Выхад"
+
+msgid "Pool Size"
+msgstr "Памер пула"
+
+msgid "Port"
+msgstr "Порт"
+
+msgid "Port hopping interval in seconds."
+msgstr "Інтэрвал пераскоку парта ў секундах."
+
+msgid "Pre-shared key"
+msgstr "Папярэдне агульны ключ"
+
+msgid "Prefer IPv4"
+msgstr "Перавага IPv4"
+
+msgid "Prefer IPv6"
+msgstr "Перавага IPv6"
+
+msgid "Primary proxy node"
+msgstr "Асноўны проксі-вузел"
+
+msgid "Private key"
+msgstr "Прыватны ключ"
+
+msgid "Probe URL"
+msgstr "URL праверкі"
+
+msgid "Probe interval (s)"
+msgstr "Інтэрвал праверкі (с)"
+
+msgid "Proxy"
+msgstr "Проксі"
+
+msgid "Proxy DNS (No ECS)"
+msgstr "Проксі-DNS (без ECS)"
+
+msgid "Proxy DNS IPs"
+msgstr "IP проксі-DNS"
+
+msgid "Proxy DNS IPv4 Only (UseIPv4)"
+msgstr "Толькі IPv4 для проксі-DNS (UseIPv4)"
+
+msgid "Proxy DNS Resolution"
+msgstr "Распазнаванне проксі-DNS"
+
+msgid "Proxy Domains"
+msgstr "Проксі-дамены"
+
+msgid "Proxy IPs"
+msgstr "Проксі-IP"
+
+msgid "Proxy Mode"
+msgstr "Рэжым проксі"
+
+msgid "Proxy Mode (GeoData required)"
+msgstr "Рэжым проксі (патрабуецца GeoData)"
+
+msgid "Proxy Router Local Traffic (OUTPUT)"
+msgstr "Праксіраваць лакальны трафік маршрутызатара (OUTPUT)"
+
+msgid "Proxy Status"
+msgstr "Статус проксі"
+
+msgid "Proxy all devices (apply exceptions below)"
+msgstr "Праксіраваць усе прылады (выкарыстоўваць выключэнні ніжэй)"
+
+msgid "Proxy all except listed (legacy)"
+msgstr "Праксіраваць усе, акрамя пералічаных (састарэла)"
+
+msgid "Proxy nodes"
+msgstr "Проксі-вузлы"
+
+msgid "Proxy only devices listed below"
+msgstr "Праксіраваць толькі прылады, пералічаныя ніжэй"
+
+msgid "QR"
+msgstr "QR"
+
+msgid "QR Code"
+msgstr "QR-код"
+
+msgid "QR Code / Share Link"
+msgstr "QR-код / Спасылка для абмену"
+
+msgid "QUIC"
+msgstr "QUIC"
+
+msgid "Quad9 DoH (https://9.9.9.9/dns-query)"
+msgstr "Quad9 DoH (https://9.9.9.9/dns-query)"
+
+msgid "Quad9 ECS DoH (https://9.9.9.11/dns-query · Overseas / ECS)"
+msgstr "Quad9 ECS DoH (https://9.9.9.11/dns-query · Замежны / ECS)"
+
+msgid "Quad9 UDP (9.9.9.9)"
+msgstr "Quad9 UDP (9.9.9.9)"
+
+msgid "Querying..."
+msgstr "Запыт..."
+
+msgid "RAW (TCP)"
+msgstr "RAW (TCP)"
+
+msgid "REALITY"
+msgstr "REALITY"
+
+msgid "REALITY public key"
+msgstr "Публічны ключ REALITY"
+
+msgid "REALITY short ID"
+msgstr "Кароткі ID REALITY"
+
+msgid "RUNNING"
+msgstr "ПРАЦУЕ"
+
+msgid "Random"
+msgstr "Выпадкова"
+
+msgid "Redirect LAN TCP & UDP port 53 DNS queries to the router DNS server via firewall."
+msgstr "Перанакіроўваць DNS-запыты LAN па TCP і UDP на порт 53 на DNS-сервер маршрутызатара праз міжсеткавы экран."
+
+msgid "Refresh every %s seconds."
+msgstr "Абнаўляць кожныя %s секунд."
+
+msgid "Region Settings"
+msgstr "Налады рэгіёна"
+
+msgid "Reject"
+msgstr "Адхіліць"
+
+msgid "Reject (Block WAN)"
+msgstr "Адхіліць (блакаваць WAN)"
+
+msgid "Reject (Block)"
+msgstr "Адхіліць (блакаваць)"
+
+msgid "Reject DNS (NXDOMAIN)"
+msgstr "Адхіліць DNS (NXDOMAIN)"
+
+msgid "Reload"
+msgstr "Перазагрузіць"
+
+msgid "Remote plain-text domain/IP list URLs (one entry per line, supports <code>domain:</code>, <code>full:</code>, <code>keyword:</code>, <code>regexp:</code>, or CIDR). Click \"Update Rule Subscriptions\" above to fetch/refresh."
+msgstr "Адрасы URL аддаленых тэкставых спісаў даменаў/IP (адзін запіс на радок, падтрымліваюцца <code>domain:</code>, <code>full:</code>, <code>keyword:</code>, <code>regexp:</code> або CIDR). Націсніце «Абнавіць падпіскі правілаў» вышэй, каб спампаваць/абнавіць."
+
+msgid "Remove %s nodes"
+msgstr "Выдаліць вузлы (%s)"
+
+msgid "Remove all nodes from subscriptions"
+msgstr "Выдаліць усе вузлы з падпісак"
+
+msgid "Replaces removed allowInsecure in Xray 26.x for self-signed server certificates."
+msgstr "Замяняе выдалены параметр allowInsecure у Xray 26.x для самападпісаных сертыфікатаў сервера."
+
+msgid "Reserved field bytes"
+msgstr "Байты зарэзерваванага поля"
+
+msgid "Return virtual IPs instantly for matched proxy domains to reduce DNS latency. When enabled, matching firewall pool rules and sniffing routeOnly override are configured automatically."
+msgstr "Імгненна вяртаць віртуальныя IP для супалых проксі-даменаў, каб паменшыць затрымку DNS. Калі ўключана, адпаведныя правілы пула міжсеткавага экрана і перавызначэнне sniffing routeOnly наладжваюцца аўтаматычна."
+
+msgid "Round Robin"
+msgstr "Па чарзе (Round Robin)"
+
+msgid "Routing Rules"
+msgstr "Правілы маршрутызацыі"
+
+msgid "Routing Settings"
+msgstr "Налады маршрутызацыі"
+
+msgid "Routing rule"
+msgstr "Правіла маршрутызацыі"
+
+msgid "Rule & Geo Lookup"
+msgstr "Праверка правілаў і Геа"
+
+msgid "Rule label (optional)"
+msgstr "Метка правіла (неабавязкова)"
+
+msgid "Rule subscriptions updated: %d/%d succeeded"
+msgstr "Падпіскі правілаў абноўлены: паспяхова %d/%d"
+
+msgid "Run conntrack -F on reload so existing connections immediately follow updated rules."
+msgstr "Выконваць conntrack -F пры перазагрузцы, каб існыя злучэнні адразу пачалі падпарадкоўвацца абноўленым правілам."
+
+msgid "Running Mode"
+msgstr "Рэжым працы"
+
+msgid "Runtime Logs"
+msgstr "Журналы працы"
+
+msgid "SUoT version"
+msgstr "Версія SUoT"
+
+msgid "Salamander"
+msgstr "Salamander"
+
+msgid "Save current settings"
+msgstr "Захаваць бягучыя налады"
+
+msgid "Save subscriptions settings"
+msgstr "Захаваць налады падпісак"
+
+msgid "Select GeoIP categories (e.g. China (CN), Telegram, Private)."
+msgstr "Выберыце катэгорыі GeoIP (напр., China (CN), Telegram, Private)."
+
+msgid "Select GeoSite categories (e.g. China, GFW, AI, Google, Netflix, Ads). Unlisted tags can still be entered as <code>geosite:xxx</code> in Custom Domains below."
+msgstr "Выберыце катэгорыі GeoSite (напр., China, GFW, AI, Google, Netflix, Ads). Тэгі, якіх няма ў спісе, усё роўна можна ўвесці як <code>geosite:xxx</code> ва ўласных даменах ніжэй."
+
+msgid "Select GeoSite categories handled by FakeDNS. Leave both GeoSite and Custom Domains empty to apply to all non-direct domains."
+msgstr "Выберыце катэгорыі GeoSite, якія апрацоўваюцца FakeDNS. Пакіньце і GeoSite, і ўласныя дамены пустымі, каб прымяняць да ўсіх непрамых даменаў."
+
+msgid "Shadowsocks"
+msgstr "Shadowsocks"
+
+msgid "Share link / QR code is not supported for this node type."
+msgstr "Спасылка для абмену / QR-код не падтрымліваецца для гэтага тыпу вузла."
+
+msgid "Show QR (%s)"
+msgstr "Паказаць QR (%s)"
+
+msgid "Skip DNS"
+msgstr "Прапусціць DNS"
+
+msgid "Sniffed Protocol"
+msgstr "Вызначаны пратакол"
+
+msgid "Sniffed application protocol."
+msgstr "Вызначаны пратакол прыкладнога ўзроўню."
+
+msgid "Socks"
+msgstr "Socks"
+
+msgid "Split TLS ClientHello packets via a companion freedom outbound to bypass DPI. Applies only to direct entry nodes."
+msgstr "Падзяляць пакеты TLS ClientHello праз дапаможны выхад freedom для абыходу DPI. Прымяняецца толькі да прамых уваходных вузлоў."
+
+msgid "Start"
+msgstr "Запусціць"
+
+msgid "Static Hosts"
+msgstr "Статычныя хасты"
+
+msgid "Static Lease"
+msgstr "Статычная арэнда"
+
+msgid "Stop"
+msgstr "Спыніць"
+
+msgid "Sub (%s)"
+msgstr "Падпіска (%s)"
+
+msgid "Subscription"
+msgstr "Падпіска"
+
+msgid "Subscription QR"
+msgstr "QR падпіскі"
+
+msgid "Subscription QR Codes"
+msgstr "QR-коды падпісак"
+
+msgid "Subscription Settings"
+msgstr "Налады падпісак"
+
+msgid "Subscription URL-s"
+msgstr "URL падпісак"
+
+msgid "Successfully imported %s nodes of total %s."
+msgstr "Паспяхова імпартавана %s вузлоў з %s."
+
+msgid "Support Hysteria2, Shadowsocks, Trojan, v2rayN (VMess), and XTLS (VLESS / XHTTP) share links."
+msgstr "Падтрымліваюцца спасылкі для абмену Hysteria2, Shadowsocks, Trojan, v2rayN (VMess) і XTLS (VLESS / XHTTP)."
+
+msgid "Support Hysteria2, Shadowsocks, Trojan, v2rayN (VMess), and XTLS (VLESS / XHTTP) subscription links."
+msgstr "Падтрымліваюцца спасылкі падпісак Hysteria2, Shadowsocks, Trojan, v2rayN (VMess) і XTLS (VLESS / XHTTP)."
+
+msgid "Supports domain suffix (e.g. <code>google.com</code>), <code>full:</code>, <code>keyword:</code>, <code>regexp:</code>, or extra <code>geosite:</code> tags."
+msgstr "Падтрымлівае суфікс дамена (напр., <code>google.com</code>), <code>full:</code>, <code>keyword:</code>, <code>regexp:</code> або дадатковыя тэгі <code>geosite:</code>."
+
+msgid "Switch"
+msgstr "Пераключыць"
+
+msgid "TCP"
+msgstr "TCP"
+
+msgid "TCP + UDP (Default)"
+msgstr "TCP + UDP (па змаўчанні)"
+
+msgid "TCP Only (UDP Direct in Kernel)"
+msgstr "Толькі TCP (UDP напрамую ў ядры)"
+
+msgid "TCP fast open"
+msgstr "TCP fast open"
+
+msgid "TCP-only keeps all UDP in kernel (ideal for NAT-sensitive gaming consoles and P2P) while DNS hijack still works."
+msgstr "Рэжым «Толькі TCP» пакідае ўвесь UDP у ядры (ідэальна для адчувальных да NAT гульнявых кансоляў і P2P), пры гэтым перахоп DNS працягвае працаваць."
+
+msgid "TCPing"
+msgstr "TCPing"
+
+msgid "TLS"
+msgstr "TLS"
+
+msgid "TLS ALPN"
+msgstr "TLS ALPN"
+
+msgid "TLS Fragment (Anti-DPI)"
+msgstr "Фрагментацыя TLS (анты-DPI)"
+
+msgid "TLS SNI"
+msgstr "TLS SNI"
+
+msgid "Tag names inside the local <code>.dat</code> file (e.g. <code>cn</code> or <code>geosite:ads</code>). Used only when Local Rule File ends with <code>.dat</code>."
+msgstr "Назвы тэгаў у лакальным файле <code>.dat</code> (напр., <code>cn</code> або <code>geosite:ads</code>). Выкарыстоўваецца толькі тады, калі лакальны файл правілаў заканчваецца на <code>.dat</code>."
+
+msgid "Target"
+msgstr "Мэта"
+
+msgid "Target IP / CIDR"
+msgstr "Мэтавы IP / CIDR"
+
+msgid "Target Port"
+msgstr "Мэтавы порт"
+
+msgid "Target Region Domains"
+msgstr "Дамены мэтавага рэгіёна"
+
+msgid "Target Region IPs"
+msgstr "IP мэтавага рэгіёна"
+
+msgid "Target outbound or action."
+msgstr "Мэтавы выхад або дзеянне."
+
+msgid "Test"
+msgstr "Тэст"
+
+msgid "Test All"
+msgstr "Праверыць усе"
+
+msgid "Test All (TCPing)"
+msgstr "Праверыць усе (TCPing)"
+
+msgid "The elliptic curves that will be used in an ECDHE handshake, in preference order. If empty, the default will be used."
+msgstr "Эліптычныя крывыя, якія будуць выкарыстоўвацца пры поціску рукі ECDHE, у парадку перавагі. Калі пуста, выкарыстоўваюцца значэнні па змаўчанні."
+
+msgid "The maximum TLS version that is acceptable."
+msgstr "Максімальна дапушчальная версія TLS."
+
+msgid "The minimum TLS version that is acceptable."
+msgstr "Мінімальна дапушчальная версія TLS."
+
+msgid "Timeout"
+msgstr "Таймаўт"
+
+msgid "Too long for QR"
+msgstr "Занадта доўга для QR"
+
+msgid "Transparent Proxy Protocol"
+msgstr "Пратакол празрыстага проксі"
+
+msgid "Transport"
+msgstr "Транспарт"
+
+msgid "Trojan"
+msgstr "Trojan"
+
+msgid "Type"
+msgstr "Тып"
+
+msgid "UDP"
+msgstr "UDP"
+
+msgid "UDP over TCP"
+msgstr "UDP праз TCP"
+
+msgid "URLTest"
+msgstr "URLTest"
+
+msgid "UUID"
+msgstr "UUID"
+
+msgid "Unchecked (default): domestic IP/domain rules still go Direct while proxy traffic uses this node. Checked: route all non-LAN traffic through this node."
+msgstr "Не адзначана (па змаўчанні): правілы ўнутраных IP/даменаў па-ранейшаму ідуць напрамую, а проксі-трафік выкарыстоўвае гэты вузел. Адзначана: накіроўваць увесь трафік па-за межамі LAN праз гэты вузел."
+
+msgid "Unknown error: %s"
+msgstr "Невядомая памылка: %s"
+
+msgid "Unmatched Fallback"
+msgstr "Рэзерв для несупалых"
+
+msgid "Unsupported fingerprint!"
+msgstr "Непадтрымліваемы адбітак!"
+
+msgid "Update"
+msgstr "Абнавіць"
+
+msgid "Update %s subscriptions"
+msgstr "Абнавіць падпіскі (%s)"
+
+msgid "Update Rule Subscriptions"
+msgstr "Абнавіць падпіскі правілаў"
+
+msgid "Update failed"
+msgstr "Памылка абнаўлення"
+
+msgid "Update nodes from subscriptions"
+msgstr "Абнавіць вузлы з падпісак"
+
+msgid "Update subscriptions via proxy."
+msgstr "Абнаўляць падпіскі праз проксі."
+
+msgid "Update time"
+msgstr "Час абнаўлення"
+
+msgid "Update via proxy"
+msgstr "Абнаўляць праз проксі"
+
+msgid "Updating rule subscriptions..."
+msgstr "Абнаўленне падпісак правілаў..."
+
+msgid "Used to verify the hostname on the returned certificates."
+msgstr "Выкарыстоўваецца для праверкі імя хоста ў вернутых сертыфікатах."
+
+msgid "User-Agent"
+msgstr "User-Agent"
+
+msgid "Username"
+msgstr "Імя карыстальніка"
+
+msgid "Uses your saved Routing & DNS settings."
+msgstr "Выкарыстоўвае вашы захаваныя налады маршрутызацыі і DNS."
+
+msgid "VLESS"
+msgstr "VLESS"
+
+msgid "VMess"
+msgstr "VMess"
+
+msgid "Verify Peer Cert By Name"
+msgstr "Правяраць сертыфікат вузла па імені"
+
+msgid "Warn"
+msgstr "Папярэджанне"
+
+msgid "WebSocket"
+msgstr "WebSocket"
+
+msgid "When using Direct DNS, verify returned IPs belong to the expected region GeoIP + LAN (private); otherwise fall back to Proxy DNS."
+msgstr "Пры выкарыстанні прамога DNS правяраць, ці належаць вернутыя IP чаканаму рэгіёну GeoIP + LAN (прыватныя); інакш пераключацца на проксі-DNS."
+
+msgid "Whitelist mode"
+msgstr "Рэжым белага спіса"
+
+msgid "WireGuard"
+msgstr "WireGuard"
+
+msgid "WireGuard peer public key."
+msgstr "Публічны ключ вузла WireGuard."
+
+msgid "WireGuard pre-shared key."
+msgstr "Папярэдне агульны ключ WireGuard."
+
+msgid "WireGuard requires base64-encoded private keys."
+msgstr "WireGuard патрабуе прыватныя ключы ў кадзіроўцы base64."
+
+msgid "XHTTP"
+msgstr "XHTTP"
+
+msgid "XHTTP extra JSON"
+msgstr "Дадатковы JSON XHTTP"
+
+msgid "XHTTP mode"
+msgstr "Рэжым XHTTP"
+
+msgid "Xray"
+msgstr "Xray"
+
+msgid "Xray ECH configuration string (<code>echConfigList</code>)."
+msgstr "Радок канфігурацыі Xray ECH (<code>echConfigList</code>)."
+
+msgid "Xray client log"
+msgstr "Журнал кліента Xray"
+
+msgid "Xray mux concurrency (default: 8)."
+msgstr "Паралельнасць Xray mux (па змаўчанні: 8)."
+
+msgid "Xudp (Xray-core)"
+msgstr "Xudp (Xray-core)"
+
+msgid "Yandex DNS UDP (77.88.8.8 · Domestic / ECS)"
+msgstr "Yandex DNS UDP (77.88.8.8 · Унутраны / ECS)"
+
+msgid "Your %s was successfully uploaded. Size: %sB."
+msgstr "Ваш файл %s паспяхова загружаны. Памер: %sB."
+
+msgid "Your Proxy Nodes, Subscriptions, and Access Control settings will be preserved."
+msgstr "Вашы проксі-вузлы, падпіскі і налады кантролю доступу будуць захаваны."
+
+msgid "auto"
+msgstr "аўта"
+
+msgid "busy"
+msgstr "занята"
+
+msgid "default"
+msgstr "па змаўчанні"
+
+msgid "e.g. https://www.google.com/ or 114.114.114.114"
+msgstr "напр., https://www.google.com/ або 114.114.114.114"
+
+msgid "failed"
+msgstr "памылка"
+
+msgid "gRPC"
+msgstr "gRPC"
+
+msgid "gRPC permit without stream"
+msgstr "gRPC: дазволіць без патоку"
+
+msgid "gRPC service name"
+msgstr "Імя сэрвісу gRPC"
+
+msgid "latest"
+msgstr "апошні"
+
+msgid "no record / timeout"
+msgstr "няма запісу / таймаўт"
+
+msgid "non-empty value"
+msgstr "непустое значэнне"
+
+msgid "none"
+msgstr "няма"
+
+msgid "not found"
+msgstr "не знойдзена"
+
+msgid "packet-up"
+msgstr "packet-up"
+
+msgid "stream-one"
+msgstr "stream-one"
+
+msgid "stream-up"
+msgstr "stream-up"
+
+msgid "timeout"
+msgstr "таймаўт"
+
+msgid "uTLS fingerprint"
+msgstr "Адбітак uTLS"
+
+msgid "uTLS provides ClientHello fingerprinting resistance (required for REALITY)."
+msgstr "uTLS забяспечвае ўстойлівасць да зняцця адбітка ClientHello (патрабуецца для REALITY)."
+
+msgid "unavailable"
+msgstr "недаступна"
+
+msgid "unique UCI identifier"
+msgstr "унікальны ідэнтыфікатар UCI"
+
+msgid "unique value"
+msgstr "унікальнае значэнне"
+
+msgid "updating..."
+msgstr "абнаўленне..."
+
+msgid "v1"
+msgstr "v1"
+
+msgid "v2"
+msgstr "v2"
+
+msgid "valid JSON"
+msgstr "карэктны JSON"
+
+msgid "valid URL"
+msgstr "карэктны URL"
+
+msgid "valid base64 key with %d characters"
+msgstr "карэктны ключ base64 даўжынёй %d сімвалаў"
+
+msgid "valid port range (port1:port2)"
+msgstr "карэктны дыяпазон партоў (port1:port2)"
+
+msgid "valid uuid"
+msgstr "карэктны uuid"
+
+msgid "Routing & IP Lookup"
+msgstr "Праверка маршрутызацыі і IP"
+
+msgid "Match Rules"
+msgstr "Супаставіць правілы"
+
+msgid "Direct DNS Lookup"
+msgstr "Запыт IP праз прамы DNS"
+
+msgid "Proxy DNS Lookup"
+msgstr "Запыт IP праз проксі DNS"
+
+msgid "Input is already an IP address"
+msgstr "Уведзенае значэнне ўжо з'яўляецца IP-адрасам"
+
+msgid "Transparent Proxy"
+msgstr "Празрысты проксі"
+
+msgid "GeoData missing — update GeoIP & GeoSite below to enable Region Settings"
+msgstr "Адсутнічае GeoData — абнавіце GeoIP і GeoSite ніжэй, каб уключыць налады рэгіёна"
+
+msgid "Proxy & Node Options"
+msgstr "Параметры вузлоў і проксі"
+
+msgid "GeoData"
+msgstr "Даныя GeoData"

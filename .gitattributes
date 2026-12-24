@@ -1,0 +1,5 @@
+root/** text eol=lf
+htdocs/** text eol=lf
+glinet/** text eol=lf
+*.sh text eol=lf
+Makefile text eol=lf

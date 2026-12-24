@@ -1,0 +1,1426 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+
+msgid "%s nodes removed"
+msgstr "%s گره حذف شد"
+
+msgid "-- Custom / Select Region --"
+msgstr "-- سفارشی / انتخاب منطقه --"
+
+msgid "-- None / Configure later --"
+msgstr "-- هیچ‌کدام / پیکربندی در ادامه --"
+
+msgid "-- Select proxy node --"
+msgstr "-- انتخاب گره پروکسی --"
+
+msgid "/etc/xroute/certs/..., /etc/acme/..., /etc/ssl/..."
+msgstr "/etc/xroute/certs/..., /etc/acme/..., /etc/ssl/..."
+
+msgid "Access Control"
+msgstr "کنترل دسترسی"
+
+msgid "Activate"
+msgstr "فعال‌سازی"
+
+msgid "Active Node"
+msgstr "گره فعال"
+
+msgid "Active: %s · %d NFT + %d Xray rules · %s · Fallback DNS: %s (%s)"
+msgstr "فعال: %s · %d قانون NFT + %d قانون Xray · %s · DNS پشتیبان: %s (%s)"
+
+msgid "AdGuard DoH (https://94.140.14.14/dns-query · Overseas / ECS)"
+msgstr "AdGuard DoH (https://94.140.14.14/dns-query · خارج از کشور / ECS)"
+
+msgid "AdGuard DoH (https://94.140.14.14/dns-query)"
+msgstr "AdGuard DoH (https://94.140.14.14/dns-query)"
+
+msgid "Add"
+msgstr "افزودن"
+
+msgid "Add a device rule"
+msgstr "افزودن قانون دستگاه"
+
+msgid "Add a node"
+msgstr "افزودن گره"
+
+msgid "Add a routing rule"
+msgstr "افزودن قانون مسیریابی"
+
+msgid "Address"
+msgstr "نشانی"
+
+msgid "Advanced Settings"
+msgstr "تنظیمات پیشرفته"
+
+msgid "Aliyun DNS UDP (223.5.5.5 · Domestic / ECS)"
+msgstr "Aliyun DNS UDP (223.5.5.5 · داخلی / ECS)"
+
+msgid "Aliyun DNS UDP (223.5.5.5 · ECS)"
+msgstr "Aliyun DNS UDP (223.5.5.5 · ECS)"
+
+msgid "Aliyun DoH (https://223.5.5.5/dns-query · Domestic / ECS)"
+msgstr "Aliyun DoH (https://223.5.5.5/dns-query · داخلی / ECS)"
+
+msgid "Aliyun DoH (https://223.5.5.5/dns-query · ECS)"
+msgstr "Aliyun DoH (https://223.5.5.5/dns-query · ECS)"
+
+msgid "All (default)"
+msgstr "همه (پیش‌فرض)"
+
+msgid "All non-LAN traffic is forwarded to the proxy server (config locked)."
+msgstr "تمام ترافیک غیر-LAN به سرور پروکسی هدایت می‌شود (پیکربندی قفل شده است)."
+
+msgid "Allowed payload size appended as <code>?ed=</code> in Xray."
+msgstr "اندازه مجاز بار داده که به صورت <code>?ed=</code> در Xray اضافه می‌شود."
+
+msgid "Alternative domain name to verify the server certificate against."
+msgstr "نام دامنه جایگزین برای تأیید گواهینامه سرور."
+
+msgid "An error occurred during updating subscriptions: %s"
+msgstr "هنگام به‌روزرسانی اشتراک‌ها خطایی رخ داد: %s"
+
+msgid "Anti-pollution DNS fallback"
+msgstr "DNS پشتیبان ضدآلودگی"
+
+msgid "Apply"
+msgstr "اعمال"
+
+msgid "Attached to Direct DNS and Fallback DNS (Proxy DNS never sends ECS). Leave empty for auto WAN IPv4, enter a local ISP public IP behind NAT/CGNAT, or type \"off\" to disable."
+msgstr "به Direct DNS و Fallback DNS پیوست می‌شود (Proxy DNS هرگز ECS ارسال نمی‌کند). برای IPv4 خودکار WAN خالی بگذارید، پشت NAT/CGNAT یک IP عمومی محلی ارائه‌دهنده اینترنت وارد کنید، یا برای غیرفعال‌سازی \"off\" را تایپ کنید."
+
+msgid "Auto"
+msgstr "خودکار"
+
+msgid "Auto (Follow Fallback DNS)"
+msgstr "خودکار (پیروی از DNS پشتیبان)"
+
+msgid "Auto (Follow Outbound)"
+msgstr "خودکار (پیروی از خروجی)"
+
+msgid "Auto (Use ISP WAN DNS)"
+msgstr "خودکار (استفاده از DNS شبکه WAN ارائه‌دهنده)"
+
+msgid "Auto (WAN IPv4)"
+msgstr "خودکار (IPv4 شبکه WAN)"
+
+msgid "Auto Flush Conntrack on Reload"
+msgstr "پاک‌سازی خودکار Conntrack هنگام بارگذاری مجدد"
+
+msgid "Auto update"
+msgstr "به‌روزرسانی خودکار"
+
+msgid "Auto update subscriptions and geodata."
+msgstr "به‌روزرسانی خودکار اشتراک‌ها و داده‌های جغرافیایی."
+
+msgid "BaiDu"
+msgstr "BaiDu"
+
+msgid "Baidu DNS UDP (180.76.76.76 · ECS)"
+msgstr "Baidu DNS UDP (180.76.76.76 · ECS)"
+
+msgid "Bind DHCP"
+msgstr "اتصال به DHCP"
+
+msgid "Bind interface"
+msgstr "اتصال به رابط شبکه"
+
+msgid "BitTorrent"
+msgstr "BitTorrent"
+
+msgid "Blacklist mode"
+msgstr "حالت لیست سیاه"
+
+msgid "Block Ads"
+msgstr "مسدودسازی تبلیغات"
+
+msgid "Block Browser/iCloud Canary"
+msgstr "مسدودسازی دامنه Canary مرورگر/iCloud"
+
+msgid "Block DoT/DoQ (853)"
+msgstr "مسدودسازی DoT/DoQ (پورت 853)"
+
+msgid "Block Local DoH (443)"
+msgstr "مسدودسازی DoH محلی (پورت 443)"
+
+msgid "Block QUIC (UDP 443)"
+msgstr "مسدودسازی QUIC (پورت UDP 443)"
+
+msgid "Both"
+msgstr "هر دو"
+
+msgid "Bound"
+msgstr "متصل شده"
+
+msgid "CIDR pool for FakeDNS IPv4 addresses."
+msgstr "محدوده CIDR برای نشانی‌های IPv4 در FakeDNS."
+
+msgid "CIDR pool for FakeDNS IPv6 addresses."
+msgstr "محدوده CIDR برای نشانی‌های IPv6 در FakeDNS."
+
+msgid "Cancel"
+msgstr "انصراف"
+
+msgid "Catch-all DNS for unmatched domains (carries ECS). Setting an overseas DNS (e.g. Google DoH / Quad9 ECS) acts as Whitelist mode (unmatched → Proxy); setting a domestic or ISP WAN DNS acts as Blacklist mode (unmatched → Direct)."
+msgstr "DNS عمومی برای دامنه‌های تطبیق‌نیافته (دارای ECS). تنظیم یک DNS خارج از کشور (مانند Google DoH یا Quad9 ECS) مانند حالت لیست سفید عمل می‌کند (تطبیق‌نیافته ← پروکسی)؛ تنظیم DNS داخلی یا WAN ارائه‌دهنده مانند حالت لیست سیاه عمل می‌کند (تطبیق‌نیافته ← مستقیم)."
+
+msgid "Chain Proxy (Dialer Proxy)"
+msgstr "پروکسی زنجیره‌ای (Dialer Proxy)"
+
+msgid "Cipher suites"
+msgstr "مجموعه رمزنگاری (Cipher suites)"
+
+msgid "Clean log"
+msgstr "پاک کردن گزارش"
+
+msgid "Click to refresh proxy exit IP"
+msgstr "برای تازه‌سازی IP خروجی پروکسی کلیک کنید"
+
+msgid "Client Subnet (ECS)"
+msgstr "زیرشبکه کلاینت (ECS)"
+
+msgid "Close"
+msgstr "بستن"
+
+msgid "Cloudflare DoH (https://1.1.1.1/dns-query)"
+msgstr "Cloudflare DoH (https://1.1.1.1/dns-query)"
+
+msgid "Cloudflare UDP (1.1.1.1)"
+msgstr "Cloudflare UDP (1.1.1.1)"
+
+msgid "Collecting data..."
+msgstr "در حال جمع‌آوری داده‌ها..."
+
+msgid "Conntrack table flushed."
+msgstr "جدول Conntrack پاک‌سازی شد."
+
+msgid "Controls whether devices below act as exceptions to proxy-all or as a whitelist of proxied devices."
+msgstr "مشخص می‌کند که دستگاه‌های زیر به‌عنوان استثنای پروکسی همه عمل کنند یا به‌عنوان لیست سفید دستگاه‌های دارای پروکسی."
+
+msgid "Copied!"
+msgstr "کپی شد!"
+
+msgid "Copy Link"
+msgstr "کپی پیوند"
+
+msgid "Current"
+msgstr "فعلی"
+
+msgid "Custom"
+msgstr "سفارشی"
+
+msgid "Custom Domains"
+msgstr "دامنه‌های سفارشی"
+
+msgid "Custom Rule Subscription (URL)"
+msgstr "اشتراک قوانین سفارشی (URL)"
+
+msgid "Custom domains handled by FakeDNS (e.g. <code>example.com</code>, <code>full:a.example.com</code>, <code>keyword:foo</code>, <code>regexp:...</code>)."
+msgstr "دامنه‌های سفارشی که توسط FakeDNS مدیریت می‌شوند (مانند <code>example.com</code>، <code>full:a.example.com</code>، <code>keyword:foo</code>، <code>regexp:...</code>)."
+
+msgid "DNS"
+msgstr "DNS"
+
+msgid "DNS & Transparent Proxy"
+msgstr "DNS و پروکسی شفاف"
+
+msgid "DNS Query Strategy"
+msgstr "راهبرد پرس‌وجوی DNS"
+
+msgid "DNS Redirect"
+msgstr "هدایت DNS"
+
+msgid "DNS Settings"
+msgstr "تنظیمات DNS"
+
+msgid "DNS for direct domains and node hostnames. Carries ECS when enabled; leave empty to use the ISP WAN DNS automatically."
+msgstr "DNS برای دامنه‌های مستقیم و نام میزبان گره‌ها. در صورت فعال بودن ECS ارسال می‌کند؛ برای استفاده خودکار از DNS شبکه WAN ارائه‌دهنده خالی بگذارید."
+
+msgid "DNS for explicit proxy rules. Always routed through proxy with ECS strictly disabled to protect your real IP."
+msgstr "DNS برای قوانین صریح پروکسی. همیشه از طریق پروکسی مسیریابی می‌شود و ECS برای محافظت از IP واقعی شما کاملاً غیرفعال است."
+
+msgid "DNS resolver for domains matched by this Xray rule. Direct DNS and Fallback DNS carry ECS; Proxy DNS strictly never sends ECS."
+msgstr "تفکیک‌کننده DNS برای دامنه‌های منطبق با این قانون Xray. سرورهای Direct DNS و Fallback DNS دارای ECS هستند؛ Proxy DNS هرگز ECS ارسال نمی‌کند."
+
+msgid "DNS-Guard OK"
+msgstr "DNS-Guard سالم"
+
+msgid "DNSPod DoH (https://1.12.12.12/dns-query · Domestic / ECS)"
+msgstr "DNSPod DoH (https://1.12.12.12/dns-query · داخلی / ECS)"
+
+msgid "DNSPod DoH (https://1.12.12.12/dns-query · ECS)"
+msgstr "DNSPod DoH (https://1.12.12.12/dns-query · ECS)"
+
+msgid "DNSPod UDP (119.29.29.29 · Domestic / ECS)"
+msgstr "DNSPod UDP (119.29.29.29 · داخلی / ECS)"
+
+msgid "DNSPod UDP (119.29.29.29 · ECS)"
+msgstr "DNSPod UDP (119.29.29.29 · ECS)"
+
+msgid "Debug"
+msgstr "اشکال‌زدایی"
+
+msgid "Dedicated Outbound"
+msgstr "خروجی اختصاصی"
+
+msgid "Dedicated Proxy Node"
+msgstr "گره پروکسی اختصاصی"
+
+msgid "Default"
+msgstr "پیش‌فرض"
+
+msgid "Default (Follow Routing Rules)"
+msgstr "پیش‌فرض (پیروی از قوانین مسیریابی)"
+
+msgid "Default LAN policy"
+msgstr "سیاست پیش‌فرض LAN"
+
+msgid "Default Nodes"
+msgstr "گره‌های پیش‌فرض"
+
+msgid "Default packet encoding"
+msgstr "رمزگذاری پیش‌فرض بسته‌ها"
+
+msgid "Device Name"
+msgstr "نام دستگاه"
+
+msgid "Device rule"
+msgstr "قانون دستگاه"
+
+msgid "Direct"
+msgstr "مستقیم"
+
+msgid "Direct (Bypass Proxy)"
+msgstr "مستقیم (دور زدن پروکسی)"
+
+msgid "Direct DNS"
+msgstr "DNS مستقیم"
+
+msgid "Direct DNS (with ECS)"
+msgstr "DNS مستقیم (با ECS)"
+
+msgid "Direct DNS Resolution"
+msgstr "تفکیک DNS مستقیم"
+
+msgid "Direct Domains"
+msgstr "دامنه‌های مستقیم"
+
+msgid "Direct IPs"
+msgstr "نشانی‌های IP مستقیم"
+
+msgid "Disable"
+msgstr "غیرفعال"
+
+msgid "Disable on bypass-router setups if you only want to proxy LAN clients."
+msgstr "در چیدمان‌های روتر کنارگذر (bypass-router)، اگر فقط می‌خواهید کلاینت‌های LAN را پروکسی کنید، این گزینه را غیرفعال کنید."
+
+msgid "Disabled (Primary node only)"
+msgstr "غیرفعال (فقط گره اصلی)"
+
+msgid "Download GeoIP first to enable Region Settings"
+msgstr "برای فعال‌سازی تنظیمات منطقه، ابتدا GeoIP را بارگیری کنید"
+
+msgid "Drop/keep nodes that contain the specific keywords. <a target=\"_blank\" href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions\">Regex</a> is supported."
+msgstr "حذف یا نگه‌داشتن گره‌هایی که شامل کلیدواژه‌های خاص هستند. <a target=\"_blank\" href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions\">عبارات باقاعده (Regex)</a> پشتیبانی می‌شود."
+
+msgid "Drop/keep specific nodes from subscriptions."
+msgstr "حذف یا نگه‌داشتن گره‌های خاص از اشتراک‌ها."
+
+msgid "ECH (Encrypted Client Hello) is a TLS extension that allows a client to encrypt the first part of its ClientHello message."
+msgstr "ECH (Encrypted Client Hello) یک افزونه TLS است که به کلاینت اجازه می‌دهد بخش نخست پیام ClientHello خود را رمزنگاری کند."
+
+msgid "ECH config list"
+msgstr "فهرست پیکربندی ECH"
+
+msgid "Early data"
+msgstr "داده اولیه (Early data)"
+
+msgid "Enable"
+msgstr "فعال"
+
+msgid "Enable ECH"
+msgstr "فعال‌سازی ECH"
+
+msgid "Enable Static Hosts"
+msgstr "فعال‌سازی میزبان‌های ایستا"
+
+msgid "Enable the SUoT protocol for Shadowsocks. Conflict with multiplex."
+msgstr "فعال‌سازی پروتکل SUoT برای Shadowsocks. با مالتی‌پلکس تداخل دارد."
+
+msgid "Enable transparent proxy"
+msgstr "فعال‌سازی پروکسی شفاف"
+
+msgid "Encrypt method"
+msgstr "روش رمزنگاری"
+
+msgid "Engine"
+msgstr "موتور"
+
+msgid "Error"
+msgstr "خطا"
+
+msgid "Exit IP"
+msgstr "IP خروجی"
+
+msgid "Expected GeoIP (Fallback)"
+msgstr "GeoIP مورد انتظار (پشتیبان)"
+
+msgid "Expecting: %s"
+msgstr "مقدار مورد انتظار: %s"
+
+msgid "Expecting: empty (ISP WAN DNS) or valid DNS server (IP, IP:port, tcp://, https://)"
+msgstr "مقدار مورد انتظار: خالی (DNS شبکه WAN ارائه‌دهنده) یا سرور DNS معتبر (IP، IP:port، tcp://، https://)"
+
+msgid "Expecting: empty (auto), \"off\", or valid IPv4/IPv6 address"
+msgstr "مقدار مورد انتظار: خالی (خودکار)، \"off\"، یا نشانی IPv4/IPv6 معتبر"
+
+msgid "Expecting: empty or valid DNS server (IP, IP:port, tcp://, https://)"
+msgstr "مقدار مورد انتظار: خالی یا سرور DNS معتبر (IP، IP:port، tcp://، https://)"
+
+msgid "Expecting: valid DNS server (IP, IP:port, tcp://, or https://)"
+msgstr "مقدار مورد انتظار: سرور DNS معتبر (IP، IP:port، tcp://، یا https://)"
+
+msgid "Expecting: valid MAC or IP/CIDR"
+msgstr "مقدار مورد انتظار: MAC یا IP/CIDR معتبر"
+
+msgid "Expecting: valid http:// or https:// URL"
+msgstr "مقدار مورد انتظار: نشانی معتبر http:// یا https://"
+
+msgid "Expecting: valid port or range (e.g. 443 or 8000-9000)"
+msgstr "مقدار مورد انتظار: پورت یا بازه معتبر (مثلاً 443 یا 8000-9000)"
+
+msgid "Failed"
+msgstr "ناموفق"
+
+msgid "Failed to flush conntrack: %s"
+msgstr "پاک‌سازی جدول conntrack ناموفق بود: %s"
+
+msgid "Failed to load preset parameters."
+msgstr "بارگذاری پارامترهای پیش‌تنظیم ناموفق بود."
+
+msgid "Failed to switch active node."
+msgstr "تغییر گره فعال ناموفق بود."
+
+msgid "Failed to switch mode."
+msgstr "تغییر حالت ناموفق بود."
+
+msgid "Failed to upload %s, error: %s."
+msgstr "بارگذاری %s ناموفق بود، خطا: %s."
+
+msgid "FakeDNS"
+msgstr "FakeDNS"
+
+msgid "FakeDNS Custom Domains"
+msgstr "دامنه‌های سفارشی FakeDNS"
+
+msgid "FakeDNS GeoSite"
+msgstr "GeoSite برای FakeDNS"
+
+msgid "Fallback"
+msgstr "پشتیبان (Fallback)"
+
+msgid "Fallback DNS"
+msgstr "DNS پشتیبان"
+
+msgid "Fallback DNS (ECS)"
+msgstr "DNS پشتیبان (ECS)"
+
+msgid "Fallback DNS (with ECS)"
+msgstr "DNS پشتیبان (با ECS)"
+
+msgid "Fallback DNS Server (with ECS)"
+msgstr "سرور DNS پشتیبان (با ECS)"
+
+msgid "Filter keywords"
+msgstr "کلیدواژه‌های فیلتر"
+
+msgid "Filter nodes"
+msgstr "فیلتر گره‌ها"
+
+msgid "Filter nodes by name / address..."
+msgstr "فیلتر گره‌ها بر اساس نام / نشانی..."
+
+msgid "Flow"
+msgstr "جریان (Flow)"
+
+msgid "Flush CT"
+msgstr "پاک‌سازی CT"
+
+msgid "Flush kernel conntrack table so existing connections immediately follow updated rules"
+msgstr "پاک‌سازی جدول conntrack هسته تا اتصال‌های فعلی بلافاصله از قوانین به‌روزشده پیروی کنند"
+
+msgid "Force IPv4 on proxy DNS while keeping dual-stack on direct DNS (for IPv4-only proxy nodes)."
+msgstr "اجبار IPv4 روی DNS پروکسی در حالی که پشته دوگانه روی DNS مستقیم حفظ می‌شود (برای گره‌های پروکسی فقط-IPv4)."
+
+msgid "Force outbound traffic through a specific WAN interface (for multi-WAN). Leave empty for auto."
+msgstr "هدایت اجباری ترافیک خروجی از طریق یک رابط WAN مشخص (برای چند-WAN). برای حالت خودکار خالی بگذارید."
+
+msgid "Forced Global (No GeoData)"
+msgstr "سراسری اجباری (بدون GeoData)"
+
+msgid "Fragment interval (ms)"
+msgstr "فاصله تکه‌تکه‌سازی (میلی‌ثانیه)"
+
+msgid "Fragment length"
+msgstr "طول قطعه"
+
+msgid "Fragment packets"
+msgstr "تکه‌تکه‌سازی بسته‌ها"
+
+msgid "Gemini"
+msgstr "Gemini"
+
+msgid "Geo"
+msgstr "داده‌های جغرافیایی (Geo)"
+
+msgid "GeoData ready — automatically switched to region: %s"
+msgstr "داده‌های Geo آماده است — به‌طور خودکار به منطقه تغییر یافت: %s"
+
+msgid "GeoIP"
+msgstr "GeoIP"
+
+msgid "GeoIP country tags accepted from Direct DNS (e.g. cn, ir, ru, tr, tm, id, vn). Defaults to cn if left empty."
+msgstr "برچسب‌های کشور GeoIP پذیرفته‌شده از Direct DNS (مانند cn، ir، ru، tr، tm، id، vn). در صورت خالی ماندن به‌طور پیش‌فرض cn خواهد بود."
+
+msgid "GeoIP or GeoSite files are missing, so immutable Global Mode is enforced and routing & DNS settings cannot be saved. Update GeoIP & GeoSite on the Home page to unlock Proxy Mode."
+msgstr "فایل‌های GeoIP یا GeoSite یافت نشدند؛ بنابراین حالت سراسری تغییرناپذیر اعمال شده و تنظیمات مسیریابی و DNS قابل ذخیره نیستند. برای باز کردن قفل حالت پروکسی، GeoIP و GeoSite را در صفحه خانه به‌روزرسانی کنید."
+
+msgid "GeoIP/GeoSite missing — Global Mode is enforced. Update GeoIP & GeoSite below to unlock Proxy Mode."
+msgstr "GeoIP/GeoSite یافت نشد — حالت سراسری اعمال شده است. برای باز کردن قفل حالت پروکسی، GeoIP و GeoSite را در زیر به‌روزرسانی کنید."
+
+msgid "GeoSite"
+msgstr "GeoSite"
+
+msgid "Global"
+msgstr "سراسری"
+
+msgid "Global Mode"
+msgstr "حالت سراسری"
+
+msgid "Global Mode is active: all non-LAN traffic and DNS queries use an immutable built-in configuration. Switch to Proxy Mode or select a region on the Home page to inspect and edit routing rules."
+msgstr "حالت سراسری فعال است: تمام ترافیک غیر-LAN و پرس‌وجوهای DNS از یک پیکربندی داخلی تغییرناپذیر استفاده می‌کنند. برای بررسی و ویرایش قوانین مسیریابی، در صفحه خانه به حالت پروکسی تغییر دهید یا یک منطقه را انتخاب کنید."
+
+msgid "Global Proxy (Skip Direct Rules)"
+msgstr "پروکسی سراسری (نادیده گرفتن قوانین مستقیم)"
+
+msgid "Google"
+msgstr "Google"
+
+msgid "Google DoH (https://8.8.8.8/dns-query · Overseas / ECS)"
+msgstr "Google DoH (https://8.8.8.8/dns-query · خارج از کشور / ECS)"
+
+msgid "Google DoH (https://8.8.8.8/dns-query)"
+msgstr "Google DoH (https://8.8.8.8/dns-query)"
+
+msgid "Google UDP (8.8.8.8)"
+msgstr "Google UDP (8.8.8.8)"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "HTTPUpgrade"
+msgstr "HTTPUpgrade"
+
+msgid "Home"
+msgstr "خانه"
+
+msgid "XRoute"
+msgstr "XRoute"
+
+msgid "XRoute log"
+msgstr "گزارش XRoute"
+
+msgid "Hop interval"
+msgstr "فاصله پرش پورت"
+
+msgid "Hopping port"
+msgstr "پورت پرشی"
+
+msgid "Host"
+msgstr "میزبان"
+
+msgid "Hysteria2"
+msgstr "Hysteria2"
+
+msgid "IPv4 Pool"
+msgstr "مخزن IPv4"
+
+msgid "IPv4 only"
+msgstr "فقط IPv4"
+
+msgid "IPv6 Pool"
+msgstr "مخزن IPv6"
+
+msgid "IPv6 only"
+msgstr "فقط IPv6"
+
+msgid "IPv6 support"
+msgstr "پشتیبانی از IPv6"
+
+msgid "ISP WAN DNS"
+msgstr "DNS شبکه WAN ارائه‌دهنده"
+
+msgid "ISP WAN DNS (Domestic / Direct)"
+msgstr "DNS شبکه WAN ارائه‌دهنده (داخلی / مستقیم)"
+
+msgid "ISP WAN DNS (ECS)"
+msgstr "DNS شبکه WAN ارائه‌دهنده (ECS)"
+
+msgid "ISP WAN DNS (with ECS)"
+msgstr "DNS شبکه WAN ارائه‌دهنده (با ECS)"
+
+msgid "Idle timeout"
+msgstr "زمان انتظار بی‌فعالیتی"
+
+msgid "If enabled, the client transport sends keepalive pings even with no active connections."
+msgstr "در صورت فعال بودن، لایه انتقال کلاینت حتی بدون وجود اتصال فعال نیز پینگ‌های زنده نگه‌داشتن (keepalive) ارسال می‌کند."
+
+msgid "Import"
+msgstr "وارد کردن"
+
+msgid "Import share links"
+msgstr "وارد کردن پیوندهای اشتراک‌گذاری"
+
+msgid "In seconds."
+msgstr "بر حسب ثانیه."
+
+msgid "In seconds. Disabled by default."
+msgstr "بر حسب ثانیه. به‌طور پیش‌فرض غیرفعال است."
+
+msgid "Info"
+msgstr "اطلاعات"
+
+msgid "Interfaces & Default Policy"
+msgstr "رابط‌ها و سیاست پیش‌فرض"
+
+msgid "LAN & Private"
+msgstr "شبکه محلی (LAN) و خصوصی"
+
+msgid "LAN Device Control"
+msgstr "کنترل دستگاه‌های LAN"
+
+msgid "LAN interfaces to intercept (e.g. select br-lan only to exclude guest Wi-Fi). Leave empty for all."
+msgstr "رابط‌های LAN برای رهگیری ترافیک (مثلاً فقط br-lan را انتخاب کنید تا وای‌فای مهمان مستثنا شود). برای همه رابط‌ها خالی بگذارید."
+
+msgid "Label"
+msgstr "برچسب"
+
+msgid "Latency Test"
+msgstr "آزمون تأخیر"
+
+msgid "Least Ping (Auto fastest)"
+msgstr "کمترین پینگ (سریع‌ترین خودکار)"
+
+msgid "Link is too long for QR code; please copy below."
+msgstr "پیوند برای کد QR بیش از حد طولانی است؛ لطفاً از زیر کپی کنید."
+
+msgid "List of IP (v4 or v6) addresses prefixes to be assigned to the interface."
+msgstr "فهرست پیشوندهای نشانی IP (نسخه 4 یا 6) که به رابط اختصاص داده می‌شوند."
+
+msgid "List of supported application level protocols, in order of preference."
+msgstr "فهرست پروتکل‌های سطح کاربرد پشتیبانی‌شده، به ترتیب اولویت."
+
+msgid "Listen interfaces"
+msgstr "رابط‌های شنود"
+
+msgid "Load & Apply Now"
+msgstr "بارگذاری و اعمال فوری"
+
+msgid "Load Parameters Only"
+msgstr "فقط بارگذاری پارامترها"
+
+msgid "Load balancing"
+msgstr "توازن بار"
+
+msgid "Load preset"
+msgstr "بارگذاری پیش‌تنظیم"
+
+msgid "Loading this preset will populate visible parameters in Routing Settings, Routing Nodes (Main), Routing Rules, DNS Settings, DNS Servers, and DNS Rules so every option can be freely edited."
+msgstr "بارگذاری این پیش‌تنظیم، پارامترهای قابل مشاهده در تنظیمات مسیریابی، گره‌های مسیریابی (اصلی)، قوانین مسیریابی، تنظیمات DNS، سرورهای DNS و قوانین DNS را پر می‌کند تا هر گزینه به‌آزادی قابل ویرایش باشد."
+
+msgid "Local .dat Tags"
+msgstr "برچسب‌های .dat محلی"
+
+msgid "Local Rule File"
+msgstr "فایل قانون محلی"
+
+msgid "Local address"
+msgstr "نشانی محلی"
+
+msgid "Log file does not exist."
+msgstr "فایل گزارش وجود ندارد."
+
+msgid "Log is empty."
+msgstr "گزارش خالی است."
+
+msgid "Lookup"
+msgstr "جستجو"
+
+msgid "Lookup failed"
+msgstr "جستجو ناموفق بود"
+
+msgid "Low RAM (%d MB): recommend setting GOMEMLIMIT (e.g. 48MiB) in Routing → Advanced."
+msgstr "حافظه رم کم (%d مگابایت): توصیه می‌شود GOMEMLIMIT (مثلاً 48MiB) را در مسیریابی ← پیشرفته تنظیم کنید."
+
+msgid "MAC / IP"
+msgstr "MAC / IP"
+
+msgid "MTU"
+msgstr "MTU"
+
+msgid "Main Proxy"
+msgstr "پروکسی اصلی"
+
+msgid "Match"
+msgstr "تطبیق"
+
+msgid "Match destination IPv4/IPv6 addresses or CIDR subnets (e.g. 1.1.1.1, 149.154.160.0/20)."
+msgstr "تطبیق نشانی‌های IPv4/IPv6 مقصد یا زیرشبکه‌های CIDR (مانند 1.1.1.1، 149.154.160.0/20)."
+
+msgid "Match destination port or range (e.g. 443, 80, 0-65535)."
+msgstr "تطبیق پورت یا بازه پورت مقصد (مانند 443، 80، 0-65535)."
+
+msgid "Matched rules"
+msgstr "قوانین تطبیق‌یافته"
+
+msgid "Max download speed"
+msgstr "حداکثر سرعت دریافت"
+
+msgid "Max download speed in Mbps."
+msgstr "حداکثر سرعت دریافت بر حسب مگابیت بر ثانیه (Mbps)."
+
+msgid "Max upload speed"
+msgstr "حداکثر سرعت ارسال"
+
+msgid "Max upload speed in Mbps."
+msgstr "حداکثر سرعت ارسال بر حسب مگابیت بر ثانیه (Mbps)."
+
+msgid "Maximum TLS version"
+msgstr "حداکثر نسخه TLS"
+
+msgid "Maximum cached fake IP mappings (1 - 65535)."
+msgstr "حداکثر نگاشت‌های IP جعلی ذخیره‌شده در حافظه نهان (1 تا 65535)."
+
+msgid "Migrated Direct Domains"
+msgstr "دامنه‌های مستقیم منتقل‌شده"
+
+msgid "Migrated Proxy Domains"
+msgstr "دامنه‌های پروکسی منتقل‌شده"
+
+msgid "Minimum TLS version"
+msgstr "حداقل نسخه TLS"
+
+msgid "Missing GeoIP/GeoSite files; update resources below first."
+msgstr "فایل‌های GeoIP/GeoSite یافت نشدند؛ ابتدا منابع زیر را به‌روزرسانی کنید."
+
+msgid "MultiPath TCP"
+msgstr "MultiPath TCP"
+
+msgid "Multiplex"
+msgstr "مالتی‌پلکس (Multiplex)"
+
+msgid "Mux concurrency"
+msgstr "هم‌زمانی Mux"
+
+msgid "NFT (Kernel)"
+msgstr "NFT (هسته)"
+
+msgid "NFT handles IP/GeoIP, TCP/UDP protocol, and destination ports in kernel nftables with lowest overhead; Xray handles domains, GeoSite, DNS, and application protocols."
+msgstr "NFT نشانی‌های IP/GeoIP، پروتکل‌های TCP/UDP و پورت‌های مقصد را در nftables هسته با کمترین سربار مدیریت می‌کند؛ Xray دامنه‌ها، GeoSite، DNS و پروتکل‌های کاربردی را مدیریت می‌کند."
+
+msgid "NOT RUNNING"
+msgstr "متوقف"
+
+msgid "NOTE: Save current settings before updating subscriptions."
+msgstr "توجه: پیش از به‌روزرسانی اشتراک‌ها، تنظیمات فعلی را ذخیره کنید."
+
+msgid "Network"
+msgstr "شبکه"
+
+msgid "No custom rule subscription URLs configured."
+msgstr "هیچ نشانی URL برای اشتراک قوانین سفارشی پیکربندی نشده است."
+
+msgid "No explicit rule matched (falls through to final rule)"
+msgstr "هیچ قانون صریحی تطبیق نیافت (به قانون نهایی ارجاع داده می‌شود)"
+
+msgid "No subscription available"
+msgstr "هیچ اشتراکی موجود نیست"
+
+msgid "No subscription node"
+msgstr "هیچ گره اشتراکی وجود ندارد"
+
+msgid "No valid share link found."
+msgstr "هیچ پیوند اشتراک‌گذاری معتبری یافت نشد."
+
+msgid "Node"
+msgstr "گره"
+
+msgid "Nodes & Subscriptions"
+msgstr "گره‌ها و اشتراک‌ها"
+
+msgid "None"
+msgstr "هیچ‌کدام"
+
+msgid "None (Direct to WAN)"
+msgstr "هیچ‌کدام (مستقیم به WAN)"
+
+msgid "Obfuscate password"
+msgstr "گذرواژه مبهم‌سازی"
+
+msgid "Obfuscate type"
+msgstr "نوع مبهم‌سازی"
+
+msgid "One entry per line: <code>domain ip1 [ip2 ...]</code> (e.g. <code>nas.home 192.168.8.10</code> or <code>domain:ads.example.com #3</code>). Lines starting with <code>#</code> are ignored."
+msgstr "در هر خط یک مورد: <code>domain ip1 [ip2 ...]</code> (مانند <code>nas.home 192.168.8.10</code> یا <code>domain:ads.example.com #3</code>). خط‌هایی که با <code>#</code> شروع شوند نادیده گرفته می‌شوند."
+
+msgid "Optional XHTTP <code>extra</code> object in JSON format."
+msgstr "شیء اختیاری <code>extra</code> برای XHTTP در قالب JSON."
+
+msgid "Optional local plain-text rule file (<code>.list</code>/<code>.txt</code>) or GeoData file (<code>.dat</code>)."
+msgstr "فایل قانون متنی ساده محلی اختیاری (<code>.list</code>/<code>.txt</code>) یا فایل GeoData (<code>.dat</code>)."
+
+msgid "Optional upstream transit node for multi-hop chaining. Cycles are automatically rejected."
+msgstr "گره میانی بالادستی اختیاری برای زنجیره‌سازی چندگامی. حلقه‌ها به‌طور خودکار رد می‌شوند."
+
+msgid "Packet encoding"
+msgstr "رمزگذاری بسته"
+
+msgid "Password"
+msgstr "گذرواژه"
+
+msgid "Path"
+msgstr "مسیر"
+
+msgid "Peer public key"
+msgstr "کلید عمومی همتا"
+
+msgid "Persistent keepalive interval"
+msgstr "فاصله زمانی زنده نگه‌داشتن پایدار"
+
+msgid "Ping timeout"
+msgstr "زمان انتظار پینگ"
+
+msgid "Pinned Peer Cert SHA256"
+msgstr "اثر انگشت SHA256 گواهینامه همتای سنجاق‌شده"
+
+msgid "Please select a region first."
+msgstr "لطفاً ابتدا یک منطقه را انتخاب کنید."
+
+msgid "Policy"
+msgstr "سیاست"
+
+msgid "Policy / Outbound"
+msgstr "سیاست / خروجی"
+
+msgid "Pool Size"
+msgstr "اندازه مخزن"
+
+msgid "Port"
+msgstr "پورت"
+
+msgid "Port hopping interval in seconds."
+msgstr "فاصله زمانی پرش پورت بر حسب ثانیه."
+
+msgid "Pre-shared key"
+msgstr "کلید از پیش اشتراک‌گذاشته شده"
+
+msgid "Prefer IPv4"
+msgstr "ترجیح IPv4"
+
+msgid "Prefer IPv6"
+msgstr "ترجیح IPv6"
+
+msgid "Primary proxy node"
+msgstr "گره پروکسی اصلی"
+
+msgid "Private key"
+msgstr "کلید خصوصی"
+
+msgid "Probe URL"
+msgstr "نشانی URL آزمایش"
+
+msgid "Probe interval (s)"
+msgstr "فاصله آزمایش (ثانیه)"
+
+msgid "Proxy"
+msgstr "پروکسی"
+
+msgid "Proxy DNS (No ECS)"
+msgstr "DNS پروکسی (بدون ECS)"
+
+msgid "Proxy DNS IPs"
+msgstr "نشانی‌های IP برای DNS پروکسی"
+
+msgid "Proxy DNS IPv4 Only (UseIPv4)"
+msgstr "DNS پروکسی فقط IPv4 (UseIPv4)"
+
+msgid "Proxy DNS Resolution"
+msgstr "تفکیک DNS پروکسی"
+
+msgid "Proxy Domains"
+msgstr "دامنه‌های پروکسی"
+
+msgid "Proxy IPs"
+msgstr "نشانی‌های IP پروکسی"
+
+msgid "Proxy Mode"
+msgstr "حالت پروکسی"
+
+msgid "Proxy Mode (GeoData required)"
+msgstr "حالت پروکسی (نیازمند GeoData)"
+
+msgid "Proxy Router Local Traffic (OUTPUT)"
+msgstr "پروکسی ترافیک محلی روتر (OUTPUT)"
+
+msgid "Proxy Status"
+msgstr "وضعیت پروکسی"
+
+msgid "Proxy all devices (apply exceptions below)"
+msgstr "پروکسی همه دستگاه‌ها (اعمال استثناهای زیر)"
+
+msgid "Proxy all except listed (legacy)"
+msgstr "پروکسی همه به‌جز موارد فهرست‌شده (قدیمی)"
+
+msgid "Proxy nodes"
+msgstr "گره‌های پروکسی"
+
+msgid "Proxy only devices listed below"
+msgstr "فقط پروکسی دستگاه‌های فهرست‌شده در زیر"
+
+msgid "QR"
+msgstr "QR"
+
+msgid "QR Code"
+msgstr "کد QR"
+
+msgid "QR Code / Share Link"
+msgstr "کد QR / پیوند اشتراک‌گذاری"
+
+msgid "QUIC"
+msgstr "QUIC"
+
+msgid "Quad9 DoH (https://9.9.9.9/dns-query)"
+msgstr "Quad9 DoH (https://9.9.9.9/dns-query)"
+
+msgid "Quad9 ECS DoH (https://9.9.9.11/dns-query · Overseas / ECS)"
+msgstr "Quad9 ECS DoH (https://9.9.9.11/dns-query · خارج از کشور / ECS)"
+
+msgid "Quad9 UDP (9.9.9.9)"
+msgstr "Quad9 UDP (9.9.9.9)"
+
+msgid "Querying..."
+msgstr "در حال پرس‌وجو..."
+
+msgid "RAW (TCP)"
+msgstr "RAW (TCP)"
+
+msgid "REALITY"
+msgstr "REALITY"
+
+msgid "REALITY public key"
+msgstr "کلید عمومی REALITY"
+
+msgid "REALITY short ID"
+msgstr "شناسه کوتاه REALITY"
+
+msgid "RUNNING"
+msgstr "در حال اجرا"
+
+msgid "Random"
+msgstr "تصادفی"
+
+msgid "Redirect LAN TCP & UDP port 53 DNS queries to the router DNS server via firewall."
+msgstr "هدایت پرس‌وجوهای DNS روی پورت 53 TCP و UDP شبکه LAN به سرور DNS روتر از طریق دیوارآتش."
+
+msgid "Refresh every %s seconds."
+msgstr "تازه‌سازی هر %s ثانیه."
+
+msgid "Region Settings"
+msgstr "تنظیمات منطقه"
+
+msgid "Reject"
+msgstr "رد کردن"
+
+msgid "Reject (Block WAN)"
+msgstr "رد کردن (مسدودسازی WAN)"
+
+msgid "Reject (Block)"
+msgstr "رد کردن (مسدودسازی)"
+
+msgid "Reject DNS (NXDOMAIN)"
+msgstr "رد کردن DNS (NXDOMAIN)"
+
+msgid "Reload"
+msgstr "بارگذاری مجدد"
+
+msgid "Remote plain-text domain/IP list URLs (one entry per line, supports <code>domain:</code>, <code>full:</code>, <code>keyword:</code>, <code>regexp:</code>, or CIDR). Click \"Update Rule Subscriptions\" above to fetch/refresh."
+msgstr "نشانی‌های URL فهرست متنی ساده دامنه/IP راه‌دور (در هر خط یک مورد؛ از <code>domain:</code>، <code>full:</code>، <code>keyword:</code>، <code>regexp:</code> یا CIDR پشتیبانی می‌کند). برای دریافت یا تازه‌سازی روی \"به‌روزرسانی اشتراک قوانین\" در بالا کلیک کنید."
+
+msgid "Remove %s nodes"
+msgstr "حذف %s گره"
+
+msgid "Remove all nodes from subscriptions"
+msgstr "حذف همه گره‌ها از اشتراک‌ها"
+
+msgid "Replaces removed allowInsecure in Xray 26.x for self-signed server certificates."
+msgstr "جایگزین گزینه حذف‌شده allowInsecure در Xray 26.x برای گواهینامه‌های خودامضای سرور."
+
+msgid "Reserved field bytes"
+msgstr "بایت‌های فیلد رزروشده"
+
+msgid "Return virtual IPs instantly for matched proxy domains to reduce DNS latency. When enabled, matching firewall pool rules and sniffing routeOnly override are configured automatically."
+msgstr "بازگرداندن فوری نشانی‌های IP مجازی برای دامنه‌های پروکسی منطبق جهت کاهش تأخیر DNS. هنگام فعال بودن، قوانین مخزن دیوارآتش و بازنویسی routeOnly تشخیص ترافیک به‌طور خودکار پیکربندی می‌شوند."
+
+msgid "Round Robin"
+msgstr "نوبتی (Round Robin)"
+
+msgid "Routing Rules"
+msgstr "قوانین مسیریابی"
+
+msgid "Routing Settings"
+msgstr "تنظیمات مسیریابی"
+
+msgid "Routing rule"
+msgstr "قانون مسیریابی"
+
+msgid "Rule & Geo Lookup"
+msgstr "بررسی قوانین و داده‌های جغرافیایی"
+
+msgid "Rule label (optional)"
+msgstr "برچسب قانون (اختیاری)"
+
+msgid "Rule subscriptions updated: %d/%d succeeded"
+msgstr "اشتراک قوانین به‌روزرسانی شد: %d از %d موفق"
+
+msgid "Run conntrack -F on reload so existing connections immediately follow updated rules."
+msgstr "اجرای conntrack -F هنگام بارگذاری مجدد تا اتصال‌های فعلی بلافاصله از قوانین به‌روزشده پیروی کنند."
+
+msgid "Running Mode"
+msgstr "حالت اجرا"
+
+msgid "Runtime Logs"
+msgstr "گزارش‌های زمان اجرا"
+
+msgid "SUoT version"
+msgstr "نسخه SUoT"
+
+msgid "Salamander"
+msgstr "Salamander"
+
+msgid "Save current settings"
+msgstr "ذخیره تنظیمات فعلی"
+
+msgid "Save subscriptions settings"
+msgstr "ذخیره تنظیمات اشتراک‌ها"
+
+msgid "Select GeoIP categories (e.g. China (CN), Telegram, Private)."
+msgstr "دسته‌های GeoIP را انتخاب کنید (مانند چین (CN)، تلگرام، خصوصی)."
+
+msgid "Select GeoSite categories (e.g. China, GFW, AI, Google, Netflix, Ads). Unlisted tags can still be entered as <code>geosite:xxx</code> in Custom Domains below."
+msgstr "دسته‌های GeoSite را انتخاب کنید (مانند چین، GFW، هوش مصنوعی، گوگل، نتفلیکس، تبلیغات). برچسب‌های خارج از فهرست را همچنان می‌توان به صورت <code>geosite:xxx</code> در بخش دامنه‌های سفارشی در زیر وارد کرد."
+
+msgid "Select GeoSite categories handled by FakeDNS. Leave both GeoSite and Custom Domains empty to apply to all non-direct domains."
+msgstr "دسته‌های GeoSite مدیریت‌شده توسط FakeDNS را انتخاب کنید. برای اعمال روی همه دامنه‌های غیرمستقیم، هم GeoSite و هم دامنه‌های سفارشی را خالی بگذارید."
+
+msgid "Shadowsocks"
+msgstr "Shadowsocks"
+
+msgid "Share link / QR code is not supported for this node type."
+msgstr "پیوند اشتراک‌گذاری / کد QR برای این نوع گره پشتیبانی نمی‌شود."
+
+msgid "Show QR (%s)"
+msgstr "نمایش QR (%s)"
+
+msgid "Skip DNS"
+msgstr "نادیده گرفتن DNS"
+
+msgid "Sniffed Protocol"
+msgstr "پروتکل تشخیص‌داده‌شده"
+
+msgid "Sniffed application protocol."
+msgstr "پروتکل کاربردی تشخیص‌داده‌شده."
+
+msgid "Socks"
+msgstr "Socks"
+
+msgid "Split TLS ClientHello packets via a companion freedom outbound to bypass DPI. Applies only to direct entry nodes."
+msgstr "جداسازی بسته‌های TLS ClientHello از طریق یک خروجی freedom همراه برای دور زدن DPI. فقط روی گره‌های ورودی مستقیم اعمال می‌شود."
+
+msgid "Start"
+msgstr "شروع"
+
+msgid "Static Hosts"
+msgstr "میزبان‌های ایستا"
+
+msgid "Static Lease"
+msgstr "اجاره ایستا (Static Lease)"
+
+msgid "Stop"
+msgstr "توقف"
+
+msgid "Sub (%s)"
+msgstr "اشتراک (%s)"
+
+msgid "Subscription"
+msgstr "اشتراک"
+
+msgid "Subscription QR"
+msgstr "QR اشتراک"
+
+msgid "Subscription QR Codes"
+msgstr "کدهای QR اشتراک"
+
+msgid "Subscription Settings"
+msgstr "تنظیمات اشتراک"
+
+msgid "Subscription URL-s"
+msgstr "نشانی‌های URL اشتراک"
+
+msgid "Successfully imported %s nodes of total %s."
+msgstr "%s گره از مجموع %s گره با موفقیت وارد شد."
+
+msgid "Support Hysteria2, Shadowsocks, Trojan, v2rayN (VMess), and XTLS (VLESS / XHTTP) share links."
+msgstr "پشتیبانی از پیوندهای اشتراک‌گذاری Hysteria2، Shadowsocks، Trojan، v2rayN (VMess) و XTLS (VLESS / XHTTP)."
+
+msgid "Support Hysteria2, Shadowsocks, Trojan, v2rayN (VMess), and XTLS (VLESS / XHTTP) subscription links."
+msgstr "پشتیبانی از پیوندهای اشتراک Hysteria2، Shadowsocks، Trojan، v2rayN (VMess) و XTLS (VLESS / XHTTP)."
+
+msgid "Supports domain suffix (e.g. <code>google.com</code>), <code>full:</code>, <code>keyword:</code>, <code>regexp:</code>, or extra <code>geosite:</code> tags."
+msgstr "از پسوند دامنه (مانند <code>google.com</code>)، <code>full:</code>، <code>keyword:</code>، <code>regexp:</code> یا برچسب‌های اضافی <code>geosite:</code> پشتیبانی می‌کند."
+
+msgid "Switch"
+msgstr "تغییر"
+
+msgid "TCP"
+msgstr "TCP"
+
+msgid "TCP + UDP (Default)"
+msgstr "TCP + UDP (پیش‌فرض)"
+
+msgid "TCP Only (UDP Direct in Kernel)"
+msgstr "فقط TCP (UDP مستقیم در هسته)"
+
+msgid "TCP fast open"
+msgstr "باز کردن سریع TCP (TCP Fast Open)"
+
+msgid "TCP-only keeps all UDP in kernel (ideal for NAT-sensitive gaming consoles and P2P) while DNS hijack still works."
+msgstr "حالت فقط-TCP تمام ترافیک UDP را در هسته نگه می‌دارد (ایده‌آل برای کنسول‌های بازی حساس به NAT و P2P) در حالی که رهگیری DNS همچنان کار می‌کند."
+
+msgid "TCPing"
+msgstr "TCPing"
+
+msgid "TLS"
+msgstr "TLS"
+
+msgid "TLS ALPN"
+msgstr "TLS ALPN"
+
+msgid "TLS Fragment (Anti-DPI)"
+msgstr "تکه‌تکه‌سازی TLS (ضد DPI)"
+
+msgid "TLS SNI"
+msgstr "TLS SNI"
+
+msgid "Tag names inside the local <code>.dat</code> file (e.g. <code>cn</code> or <code>geosite:ads</code>). Used only when Local Rule File ends with <code>.dat</code>."
+msgstr "نام برچسب‌ها درون فایل <code>.dat</code> محلی (مانند <code>cn</code> یا <code>geosite:ads</code>). فقط زمانی استفاده می‌شود که فایل قانون محلی به <code>.dat</code> ختم شود."
+
+msgid "Target"
+msgstr "مقصد"
+
+msgid "Target IP / CIDR"
+msgstr "IP / CIDR مقصد"
+
+msgid "Target Port"
+msgstr "پورت مقصد"
+
+msgid "Target Region Domains"
+msgstr "دامنه‌های منطقه مقصد"
+
+msgid "Target Region IPs"
+msgstr "نشانی‌های IP منطقه مقصد"
+
+msgid "Target outbound or action."
+msgstr "خروجی یا عملیات مقصد."
+
+msgid "Test"
+msgstr "آزمایش"
+
+msgid "Test All"
+msgstr "آزمایش همه"
+
+msgid "Test All (TCPing)"
+msgstr "آزمایش همه (TCPing)"
+
+msgid "The elliptic curves that will be used in an ECDHE handshake, in preference order. If empty, the default will be used."
+msgstr "منحنی‌های بیضوی که در دست‌دهی ECDHE به ترتیب اولویت استفاده می‌شوند. در صورت خالی بودن، مقدار پیش‌فرض به کار می‌رود."
+
+msgid "The maximum TLS version that is acceptable."
+msgstr "حداکثر نسخه TLS قابل قبول."
+
+msgid "The minimum TLS version that is acceptable."
+msgstr "حداقل نسخه TLS قابل قبول."
+
+msgid "Timeout"
+msgstr "زمان انتظار"
+
+msgid "Too long for QR"
+msgstr "برای QR بسیار طولانی است"
+
+msgid "Transparent Proxy Protocol"
+msgstr "پروتکل پروکسی شفاف"
+
+msgid "Transport"
+msgstr "انتقال (Transport)"
+
+msgid "Trojan"
+msgstr "Trojan"
+
+msgid "Type"
+msgstr "نوع"
+
+msgid "UDP"
+msgstr "UDP"
+
+msgid "UDP over TCP"
+msgstr "UDP روی TCP"
+
+msgid "URLTest"
+msgstr "URLTest"
+
+msgid "UUID"
+msgstr "UUID"
+
+msgid "Unchecked (default): domestic IP/domain rules still go Direct while proxy traffic uses this node. Checked: route all non-LAN traffic through this node."
+msgstr "تیک نخورده (پیش‌فرض): قوانین IP/دامنه داخلی همچنان مستقیم می‌روند و ترافیک پروکسی از این گره استفاده می‌کند. تیک خورده: تمام ترافیک غیر-LAN از طریق این گره مسیریابی می‌شود."
+
+msgid "Unknown error: %s"
+msgstr "خطای ناشناخته: %s"
+
+msgid "Unmatched Fallback"
+msgstr "پشتیبان تطبیق‌نیافته‌ها"
+
+msgid "Unsupported fingerprint!"
+msgstr "اثر انگشت پشتیبانی‌نشده!"
+
+msgid "Update"
+msgstr "به‌روزرسانی"
+
+msgid "Update %s subscriptions"
+msgstr "به‌روزرسانی %s اشتراک"
+
+msgid "Update Rule Subscriptions"
+msgstr "به‌روزرسانی اشتراک قوانین"
+
+msgid "Update failed"
+msgstr "به‌روزرسانی ناموفق بود"
+
+msgid "Update nodes from subscriptions"
+msgstr "به‌روزرسانی گره‌ها از اشتراک‌ها"
+
+msgid "Update subscriptions via proxy."
+msgstr "به‌روزرسانی اشتراک‌ها از طریق پروکسی."
+
+msgid "Update time"
+msgstr "زمان به‌روزرسانی"
+
+msgid "Update via proxy"
+msgstr "به‌روزرسانی از طریق پروکسی"
+
+msgid "Updating rule subscriptions..."
+msgstr "در حال به‌روزرسانی اشتراک قوانین..."
+
+msgid "Used to verify the hostname on the returned certificates."
+msgstr "برای تأیید نام میزبان در گواهینامه‌های بازگردانده‌شده استفاده می‌شود."
+
+msgid "User-Agent"
+msgstr "User-Agent"
+
+msgid "Username"
+msgstr "نام کاربری"
+
+msgid "Uses your saved Routing & DNS settings."
+msgstr "از تنظیمات ذخیره‌شده مسیریابی و DNS شما استفاده می‌کند."
+
+msgid "VLESS"
+msgstr "VLESS"
+
+msgid "VMess"
+msgstr "VMess"
+
+msgid "Verify Peer Cert By Name"
+msgstr "تأیید گواهینامه همتا با نام"
+
+msgid "Warn"
+msgstr "هشدار"
+
+msgid "WebSocket"
+msgstr "WebSocket"
+
+msgid "When using Direct DNS, verify returned IPs belong to the expected region GeoIP + LAN (private); otherwise fall back to Proxy DNS."
+msgstr "هنگام استفاده از Direct DNS، بررسی شود که IPهای بازگردانده‌شده متعلق به GeoIP منطقه مورد انتظار + LAN (خصوصی) باشند؛ در غیر این صورت به Proxy DNS بازگردد."
+
+msgid "Whitelist mode"
+msgstr "حالت لیست سفید"
+
+msgid "WireGuard"
+msgstr "WireGuard"
+
+msgid "WireGuard peer public key."
+msgstr "کلید عمومی همتای WireGuard."
+
+msgid "WireGuard pre-shared key."
+msgstr "کلید از پیش اشتراک‌گذاشته شده WireGuard."
+
+msgid "WireGuard requires base64-encoded private keys."
+msgstr "WireGuard به کلیدهای خصوصی با رمزگذاری base64 نیاز دارد."
+
+msgid "XHTTP"
+msgstr "XHTTP"
+
+msgid "XHTTP extra JSON"
+msgstr "JSON اضافی XHTTP"
+
+msgid "XHTTP mode"
+msgstr "حالت XHTTP"
+
+msgid "Xray"
+msgstr "Xray"
+
+msgid "Xray ECH configuration string (<code>echConfigList</code>)."
+msgstr "رشته پیکربندی ECH برای Xray (<code>echConfigList</code>)."
+
+msgid "Xray client log"
+msgstr "گزارش کلاینت Xray"
+
+msgid "Xray mux concurrency (default: 8)."
+msgstr "هم‌زمانی mux در Xray (پیش‌فرض: 8)."
+
+msgid "Xudp (Xray-core)"
+msgstr "Xudp (Xray-core)"
+
+msgid "Yandex DNS UDP (77.88.8.8 · Domestic / ECS)"
+msgstr "Yandex DNS UDP (77.88.8.8 · داخلی / ECS)"
+
+msgid "Your %s was successfully uploaded. Size: %sB."
+msgstr "%s شما با موفقیت بارگذاری شد. اندازه: %s بایت."
+
+msgid "Your Proxy Nodes, Subscriptions, and Access Control settings will be preserved."
+msgstr "گره‌های پروکسی، اشتراک‌ها و تنظیمات کنترل دسترسی شما حفظ خواهند شد."
+
+msgid "auto"
+msgstr "خودکار"
+
+msgid "busy"
+msgstr "مشغول"
+
+msgid "default"
+msgstr "پیش‌فرض"
+
+msgid "e.g. https://www.google.com/ or 114.114.114.114"
+msgstr "مثلاً https://www.google.com/ یا 114.114.114.114"
+
+msgid "failed"
+msgstr "ناموفق"
+
+msgid "gRPC"
+msgstr "gRPC"
+
+msgid "gRPC permit without stream"
+msgstr "مجوز gRPC بدون جریان"
+
+msgid "gRPC service name"
+msgstr "نام سرویس gRPC"
+
+msgid "latest"
+msgstr "آخرین نسخه"
+
+msgid "no record / timeout"
+msgstr "بدون رکورد / اتمام مهلت"
+
+msgid "non-empty value"
+msgstr "مقدار غیرخالی"
+
+msgid "none"
+msgstr "هیچ‌کدام"
+
+msgid "not found"
+msgstr "یافت نشد"
+
+msgid "packet-up"
+msgstr "packet-up"
+
+msgid "stream-one"
+msgstr "stream-one"
+
+msgid "stream-up"
+msgstr "stream-up"
+
+msgid "timeout"
+msgstr "اتمام مهلت"
+
+msgid "uTLS fingerprint"
+msgstr "اثر انگشت uTLS"
+
+msgid "uTLS provides ClientHello fingerprinting resistance (required for REALITY)."
+msgstr "uTLS مقاومت در برابر انگشت‌نگاری ClientHello را فراهم می‌کند (برای REALITY ضروری است)."
+
+msgid "unavailable"
+msgstr "در دسترس نیست"
+
+msgid "unique UCI identifier"
+msgstr "شناسه یکتای UCI"
+
+msgid "unique value"
+msgstr "مقدار یکتا"
+
+msgid "updating..."
+msgstr "در حال به‌روزرسانی..."
+
+msgid "v1"
+msgstr "v1"
+
+msgid "v2"
+msgstr "v2"
+
+msgid "valid JSON"
+msgstr "JSON معتبر"
+
+msgid "valid URL"
+msgstr "نشانی URL معتبر"
+
+msgid "valid base64 key with %d characters"
+msgstr "کلید base64 معتبر با %d کاراکتر"
+
+msgid "valid port range (port1:port2)"
+msgstr "بازه پورت معتبر (port1:port2)"
+
+msgid "valid uuid"
+msgstr "uuid معتبر"
+
+msgid "Routing & IP Lookup"
+msgstr "بررسی مسیریابی و IP"
+
+msgid "Match Rules"
+msgstr "تطبیق قوانین"
+
+msgid "Direct DNS Lookup"
+msgstr "استعلام IP با DNS مستقیم"
+
+msgid "Proxy DNS Lookup"
+msgstr "استعلام IP با DNS پروکسی"
+
+msgid "Input is already an IP address"
+msgstr "ورودی از قبل یک آدرس IP است"
+
+msgid "Transparent Proxy"
+msgstr "پروکسی شفاف"
+
+msgid "GeoData missing — update GeoIP & GeoSite below to enable Region Settings"
+msgstr "فایل‌های GeoData موجود نیست — برای فعال‌سازی تنظیمات منطقه، ابتدا GeoIP و GeoSite را در پایین به‌روزرسانی کنید"
+
+msgid "Proxy & Node Options"
+msgstr "گزینه‌های گره و پروکسی"
+
+msgid "GeoData"
+msgstr "داده‌های GeoData"

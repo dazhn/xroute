@@ -1,0 +1,200 @@
+#!/bin/sh
+
+[ -f "/www/luci-static/resources/icons/loading.gif" ] && \
+	sed -i "s,/loading.svg,/loading.gif,g" "/www/luci-static/resources/view/xroute/home.js"
+
+# Keep the defaults script available for retry if initialization fails.
+[ -s /etc/config/xroute ] && command -v ucode >/dev/null 2>&1 || {
+	logger -t xroute "Missing configuration or ucode. Initialization deferred."
+	exit 1
+}
+
+# One-time seed of GeoData sources & single-URL deletable rule_sub defaults (respects user deletions thereafter)
+ucode -S -e '
+		import { cursor } from "uci";
+		import { readfile } from "fs";
+		const u = cursor();
+		if (!u.load("xroute")) die("Cannot load xroute configuration");
+		let changed = false;
+		if (u.get("xroute", "config", "first_install") === "1") {
+			const mem = match(readfile("/proc/meminfo") || "", /MemTotal:\s*(\d+)/);
+			if (mem && int(mem[1]) > 0 && int(mem[1]) <= 131072 && u.get("xroute", "rule_xray_ads"))
+				u.set("xroute", "rule_xray_ads", "enabled", "0");
+			u.delete("xroute", "config", "first_install");
+			changed = true;
+		}
+		if (!u.get("xroute", "config")) {
+			u.set("xroute", "config", "xroute");
+			changed = true;
+		}
+		const base_src = u.get("xroute", "config", "geodata_source") || "xtls";
+		if (!u.get("xroute", "config", "geodata_source")) {
+			u.set("xroute", "config", "geodata_source", base_src);
+			changed = true;
+		}
+		if (!u.get("xroute", "config", "geoip_source")) {
+			u.set("xroute", "config", "geoip_source", base_src);
+			changed = true;
+		}
+		if (!u.get("xroute", "config", "geosite_source")) {
+			u.set("xroute", "config", "geosite_source", base_src);
+			changed = true;
+		}
+
+		if (u.get("xroute", "config", "rule_subs_seeded") !== "1") {
+			/* Remove any legacy routing_rule rule_sub_* sections (recording enabled/policy) */
+			const old_states = {};
+			for (let oid in ["rule_sub_nat_stun", "rule_sub_game_cdn", "rule_sub_cn_compat", "rule_sub_patch_direct", "rule_sub_ai_media", "rule_sub_patch_proxy", "rule_sub_ads_lite"]) {
+				const s = u.get_all("xroute", oid);
+				if (type(s) === "object" && s[".type"] === "routing_rule") {
+					/* The generator still understands inline sources. Never replace user
+					 * content with the URL from a newer distribution. */
+					if (s.rule_list_url || s.rule_list_path || s.domains || s.ip_cidr) continue;
+					const pol = (s.action === "reject" || s.outbound === "block-out") ? "reject" : ((s.outbound === "direct-out") ? "direct" : "proxy");
+					old_states[oid] = { enabled: s.enabled || "0", policy: pol };
+					u.delete("xroute", oid);
+					changed = true;
+				}
+			}
+			/* Split v1.0.5/1.0.6 combined multi-URL rule_sub entries into 1-URL entries */
+			const split_old = (cid, targets) => {
+				const s = u.get_all("xroute", cid);
+				if (type(s) !== "object" || s[".type"] !== "rule_sub") return;
+				const urls = (type(s.url) === "array") ? s.url : (s.url ? [s.url] : []);
+				/* Only split unmodified bundled lists. Preserve custom URLs and existing targets. */
+				if (length(urls) !== length(targets)) return;
+				for (let t in targets)
+					if (index(urls, t[3]) < 0 || (t[0] !== cid && u.get("xroute", t[0]))) return;
+				const en = s.enabled || "0";
+				const pol = s.policy || null;
+				u.delete("xroute", cid);
+				for (let t in targets) {
+					u.set("xroute", t[0], "rule_sub");
+					u.set("xroute", t[0], "label", t[1]);
+					u.set("xroute", t[0], "enabled", en);
+					u.set("xroute", t[0], "policy", pol || t[2]);
+					u.set("xroute", t[0], "url", [t[3]]);
+				}
+				changed = true;
+			};
+			split_old("sub_game_cdn", [
+				["sub_steam_cdn", "Steam Download CDN Direct", "direct", "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Steam_CDN.list"],
+				["sub_game_cdn", "Game Download CDN Direct", "direct", "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Game_Download_CDN.list"]
+			]);
+			split_old("sub_cn_compat", [
+				["sub_cn_login", "China One-Key Login Direct", "direct", "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/ChinaOneKeyLogin.list"],
+				["sub_iptv_cn", "China IPTV Direct", "direct", "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/IPTVMainland_Domain.list"]
+			]);
+			split_old("sub_ai_media", [
+				["sub_ai", "AI Services Proxy", "proxy", "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list"],
+				["sub_bili_hmt", "Bilibili HK/TW Streaming Proxy", "proxy", "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/BilibiliHMT.list"]
+			]);
+			split_old("sub_ads_lite", [
+				["sub_ads_ban", "Ads Block (BanAD)", "reject", "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list"],
+				["sub_ads_app", "App Ads & Privacy Block (BanProgramAD)", "reject", "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list"]
+			]);
+
+			const seed_sub = (id, label, policy, url, legacy_key) => {
+				if (u.get("xroute", id)) return;
+				const prev = legacy_key ? old_states[legacy_key] : null;
+				u.set("xroute", id, "rule_sub");
+				u.set("xroute", id, "label", label);
+				u.set("xroute", id, "enabled", prev ? prev.enabled : "0");
+				u.set("xroute", id, "policy", prev ? prev.policy : policy);
+				u.set("xroute", id, "url", [url]);
+				changed = true;
+			};
+			seed_sub("sub_nat_stun", "NAT & STUN Direct (Tailscale)", "direct", "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Tailscale_STUN.list", "rule_sub_nat_stun");
+			seed_sub("sub_steam_cdn", "Steam Download CDN Direct", "direct", "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Steam_CDN.list", "rule_sub_game_cdn");
+			seed_sub("sub_game_cdn", "Game Download CDN Direct", "direct", "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Game_Download_CDN.list", "rule_sub_game_cdn");
+			seed_sub("sub_cn_login", "China One-Key Login Direct", "direct", "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/ChinaOneKeyLogin.list", "rule_sub_cn_compat");
+			seed_sub("sub_iptv_cn", "China IPTV Direct", "direct", "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/IPTVMainland_Domain.list", "rule_sub_cn_compat");
+			seed_sub("sub_patch_direct", "Community Direct Patch", "direct", "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list", "rule_sub_patch_direct");
+			seed_sub("sub_ai", "AI Services Proxy", "proxy", "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list", "rule_sub_ai_media");
+			seed_sub("sub_bili_hmt", "Bilibili HK/TW Streaming Proxy", "proxy", "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/BilibiliHMT.list", "rule_sub_ai_media");
+			seed_sub("sub_patch_proxy", "Community Proxy Patch", "proxy", "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Proxy.list", "rule_sub_patch_proxy");
+			seed_sub("sub_ads_ban", "Ads Block (BanAD)", "reject", "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list", "rule_sub_ads_lite");
+			seed_sub("sub_ads_app", "App Ads & Privacy Block (BanProgramAD)", "reject", "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list", "rule_sub_ads_lite");
+			u.set("xroute", "config", "rule_subs_seeded", "1");
+			changed = true;
+		}
+		if (u.get("xroute", "config", "sys_prot_seeded_1011") !== "1") {
+			if (!u.get("xroute", "rule_nft_vpn_direct")) {
+				u.set("xroute", "rule_nft_vpn_direct", "routing_rule");
+				u.set("xroute", "rule_nft_vpn_direct", "label", "STUN / VPN UDP Direct");
+				u.set("xroute", "rule_nft_vpn_direct", "enabled", "0");
+				u.set("xroute", "rule_nft_vpn_direct", "engine", "nft");
+				u.set("xroute", "rule_nft_vpn_direct", "network", "udp");
+				u.set("xroute", "rule_nft_vpn_direct", "port", ["3478", "19302", "51820", "500", "4500"]);
+				u.set("xroute", "rule_nft_vpn_direct", "action", "route");
+				u.set("xroute", "rule_nft_vpn_direct", "outbound", "direct-out");
+				const all_s = [];
+				u.foreach("xroute", null, (s) => push(all_s, s[".name"]));
+				const di = index(all_s, "rule_nft_direct_ip");
+				if (di > 0) u.reorder("xroute", "rule_nft_vpn_direct", di);
+				changed = true;
+			}
+			if (!u.get("xroute", "rule_xray_bt")) {
+				u.set("xroute", "rule_xray_bt", "routing_rule");
+				u.set("xroute", "rule_xray_bt", "label", "BT / PT Direct");
+				u.set("xroute", "rule_xray_bt", "enabled", "1");
+				u.set("xroute", "rule_xray_bt", "engine", "xray");
+				u.set("xroute", "rule_xray_bt", "protocol", ["bittorrent"]);
+				u.set("xroute", "rule_xray_bt", "action", "route");
+				u.set("xroute", "rule_xray_bt", "outbound", "direct-out");
+				const all_s2 = [];
+				u.foreach("xroute", null, (s) => push(all_s2, s[".name"]));
+				const ai = index(all_s2, "rule_xray_ads");
+				if (ai > 0) u.reorder("xroute", "rule_xray_bt", ai);
+				changed = true;
+			}
+			u.set("xroute", "config", "sys_prot_seeded_1011", "1");
+			changed = true;
+		}
+		if (u.get("xroute", "config", "sidestore_rule_seeded") !== "1") {
+			if (!u.get("xroute", "rule_sidestore_loopback")) {
+				u.set("xroute", "rule_sidestore_loopback", "routing_rule");
+				u.set("xroute", "rule_sidestore_loopback", "label", "SideStore Loopback (10.7.0.1)");
+				u.set("xroute", "rule_sidestore_loopback", "enabled", "0");
+				u.set("xroute", "rule_sidestore_loopback", "engine", "nft");
+				u.set("xroute", "rule_sidestore_loopback", "ip_cidr", ["10.7.0.1"]);
+				u.set("xroute", "rule_sidestore_loopback", "action", "dnat");
+				u.set("xroute", "rule_sidestore_loopback", "outbound", "nft-dnat");
+				u.set("xroute", "rule_sidestore_loopback", "dnat_target", "self");
+				const all_s3 = [];
+				u.foreach("xroute", null, (s) => push(all_s3, s[".name"]));
+				const di3 = index(all_s3, "rule_nft_direct_ip");
+				if (di3 > 0) u.reorder("xroute", "rule_sidestore_loopback", di3);
+				changed = true;
+			}
+			u.set("xroute", "config", "sidestore_rule_seeded", "1");
+			changed = true;
+		}
+		if (u.get("xroute", "config", "nft_reject_migrated_1014") !== "1") {
+			for (let rid in ["rule_nft_quic", "rule_nft_block_dot"]) {
+				const s = u.get_all("xroute", rid);
+				if (type(s) === "object" && s[".type"] === "routing_rule" && (s.action === "reject" || s.outbound === "block-out")) {
+					u.set("xroute", rid, "action", "nft_reject");
+					u.set("xroute", rid, "outbound", "nft-reject");
+					changed = true;
+				}
+			}
+			u.set("xroute", "config", "nft_reject_migrated_1014", "1");
+			changed = true;
+		}
+		if (u.get("xroute", "config", "log_level_warn_migrated_1015") !== "1") {
+			const cur_lvl = u.get("xroute", "config", "log_level");
+			if (!cur_lvl) {
+				u.set("xroute", "config", "log_level", "warn");
+				changed = true;
+			}
+			u.set("xroute", "config", "log_level_warn_migrated_1015", "1");
+			changed = true;
+		}
+		if (changed && !u.commit("xroute")) die("Cannot commit xroute configuration");
+	' || {
+	logger -t xroute "Configuration migration failed. Retaining defaults script for retry."
+	exit 1
+}
+
+exit 0

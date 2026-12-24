@@ -1,0 +1,16 @@
+#!/bin/sh
+# Reload xroute when system clock steps by >= 120s (prevents TLS/Reality/VMess failures on routers without RTC)
+
+[ "$ACTION" = "step" ] || exit 0
+[ "$(uci -q get xroute.config.enabled)" = "1" ] || exit 0
+
+abs_offset="${OFFSET#[-+]}"
+abs_offset="${abs_offset%%.*}"
+case "$abs_offset" in
+	''|*[!0-9]*) exit 0 ;;
+esac
+
+if [ "$abs_offset" -ge 120 ]; then
+	logger -t xroute "System clock stepped by ${OFFSET}s; reloading xroute."
+	/etc/init.d/xroute reload >/dev/null 2>&1 &
+fi

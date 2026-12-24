@@ -1,0 +1,2438 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "%s nodes removed"
+msgstr ""
+
+msgid "-- Custom / Select Region --"
+msgstr ""
+
+msgid "-- None / Configure later --"
+msgstr ""
+
+msgid "-- Select proxy node --"
+msgstr ""
+
+msgid "/etc/xroute/certs/..., /etc/acme/..., /etc/ssl/..."
+msgstr ""
+
+msgid "Access Control"
+msgstr ""
+
+msgid "Activate"
+msgstr ""
+
+msgid "Active Node"
+msgstr ""
+
+msgid "Active: %s · %d NFT + %d Xray rules · %s · Fallback DNS: %s (%s)"
+msgstr ""
+
+msgid "AdGuard DoH (https://94.140.14.14/dns-query · Overseas / ECS)"
+msgstr ""
+
+msgid "AdGuard DoH (https://94.140.14.14/dns-query)"
+msgstr ""
+
+msgid "Add"
+msgstr ""
+
+msgid "Add a device rule"
+msgstr ""
+
+msgid "Add a node"
+msgstr ""
+
+msgid "Add a routing rule"
+msgstr ""
+
+msgid "Address"
+msgstr ""
+
+msgid "Advanced Settings"
+msgstr ""
+
+msgid "Aliyun DNS UDP (223.5.5.5 · Domestic / ECS)"
+msgstr ""
+
+msgid "Aliyun DNS UDP (223.5.5.5 · ECS)"
+msgstr ""
+
+msgid "Aliyun DoH (https://223.5.5.5/dns-query · Domestic / ECS)"
+msgstr ""
+
+msgid "Aliyun DoH (https://223.5.5.5/dns-query · ECS)"
+msgstr ""
+
+msgid "All (default)"
+msgstr ""
+
+msgid "All non-LAN traffic is forwarded to the proxy server (config locked)."
+msgstr ""
+
+msgid "Allowed payload size appended as <code>?ed=</code> in Xray."
+msgstr ""
+
+msgid "Alternative domain name to verify the server certificate against."
+msgstr ""
+
+msgid "An error occurred during updating subscriptions: %s"
+msgstr ""
+
+msgid "Anti-pollution DNS fallback"
+msgstr ""
+
+msgid "Apply"
+msgstr ""
+
+msgid "Attached to Direct DNS and Fallback DNS (Proxy DNS never sends ECS). Leave empty for auto WAN IPv4, enter a local ISP public IP behind NAT/CGNAT, or type \"off\" to disable."
+msgstr ""
+
+msgid "Auto"
+msgstr ""
+
+msgid "Auto (Follow Fallback DNS)"
+msgstr ""
+
+msgid "Auto (Follow Outbound)"
+msgstr ""
+
+msgid "Auto (Use ISP WAN DNS)"
+msgstr ""
+
+msgid "Auto (WAN IPv4)"
+msgstr ""
+
+msgid "Auto Flush Conntrack on Reload"
+msgstr ""
+
+msgid "Auto update"
+msgstr ""
+
+msgid "Auto update subscriptions and geodata."
+msgstr ""
+
+msgid "BaiDu"
+msgstr ""
+
+msgid "Baidu DNS UDP (180.76.76.76 · ECS)"
+msgstr ""
+
+msgid "Bind DHCP"
+msgstr ""
+
+msgid "Bind interface"
+msgstr ""
+
+msgid "BitTorrent"
+msgstr ""
+
+msgid "Blacklist mode"
+msgstr ""
+
+msgid "Block Ads"
+msgstr ""
+
+msgid "Block Browser/iCloud Canary"
+msgstr ""
+
+msgid "Block DoT/DoQ (853)"
+msgstr ""
+
+msgid "Block Local DoH (443)"
+msgstr ""
+
+msgid "Block QUIC (UDP 443)"
+msgstr ""
+
+msgid "Both"
+msgstr ""
+
+msgid "Bound"
+msgstr ""
+
+msgid "CIDR pool for FakeDNS IPv4 addresses."
+msgstr ""
+
+msgid "CIDR pool for FakeDNS IPv6 addresses."
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Catch-all DNS for unmatched domains (carries ECS). Setting an overseas DNS (e.g. Google DoH / Quad9 ECS) acts as Whitelist mode (unmatched → Proxy); setting a domestic or ISP WAN DNS acts as Blacklist mode (unmatched → Direct)."
+msgstr ""
+
+msgid "Chain Proxy (Dialer Proxy)"
+msgstr ""
+
+msgid "Cipher suites"
+msgstr ""
+
+msgid "Clean log"
+msgstr ""
+
+msgid "Click to refresh proxy exit IP"
+msgstr ""
+
+msgid "Client Subnet (ECS)"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Cloudflare DoH (https://1.1.1.1/dns-query)"
+msgstr ""
+
+msgid "Cloudflare UDP (1.1.1.1)"
+msgstr ""
+
+msgid "Collecting data..."
+msgstr ""
+
+msgid "Conntrack table flushed."
+msgstr ""
+
+msgid "Controls whether devices below act as exceptions to proxy-all or as a whitelist of proxied devices."
+msgstr ""
+
+msgid "Copied!"
+msgstr ""
+
+msgid "Copy Link"
+msgstr ""
+
+msgid "Current"
+msgstr ""
+
+msgid "Custom"
+msgstr ""
+
+msgid "Custom Domains"
+msgstr ""
+
+msgid "Custom Rule Subscription (URL)"
+msgstr ""
+
+msgid "Custom domains handled by FakeDNS (e.g. <code>example.com</code>, <code>full:a.example.com</code>, <code>keyword:foo</code>, <code>regexp:...</code>)."
+msgstr ""
+
+msgid "DNS"
+msgstr ""
+
+msgid "DNS & Transparent Proxy"
+msgstr ""
+
+msgid "DNS Query Strategy"
+msgstr ""
+
+msgid "DNS Redirect"
+msgstr ""
+
+msgid "DNS Settings"
+msgstr ""
+
+msgid "DNS for direct domains and node hostnames. Carries ECS when enabled; leave empty to use the ISP WAN DNS automatically."
+msgstr ""
+
+msgid "DNS for explicit proxy rules. Always routed through proxy with ECS strictly disabled to protect your real IP."
+msgstr ""
+
+msgid "DNS resolver for domains matched by this Xray rule. Direct DNS and Fallback DNS carry ECS; Proxy DNS strictly never sends ECS."
+msgstr ""
+
+msgid "DNS-Guard OK"
+msgstr ""
+
+msgid "DNSPod DoH (https://1.12.12.12/dns-query · Domestic / ECS)"
+msgstr ""
+
+msgid "DNSPod DoH (https://1.12.12.12/dns-query · ECS)"
+msgstr ""
+
+msgid "DNSPod UDP (119.29.29.29 · Domestic / ECS)"
+msgstr ""
+
+msgid "DNSPod UDP (119.29.29.29 · ECS)"
+msgstr ""
+
+msgid "Debug"
+msgstr ""
+
+msgid "Dedicated Outbound"
+msgstr ""
+
+msgid "Dedicated Proxy Node"
+msgstr ""
+
+msgid "Default"
+msgstr ""
+
+msgid "Default (Follow Routing Rules)"
+msgstr ""
+
+msgid "Default LAN policy"
+msgstr ""
+
+msgid "Default Nodes"
+msgstr ""
+
+msgid "Default packet encoding"
+msgstr ""
+
+msgid "Device Name"
+msgstr ""
+
+msgid "Device rule"
+msgstr ""
+
+msgid "Direct"
+msgstr ""
+
+msgid "Direct (Bypass Proxy)"
+msgstr ""
+
+msgid "Direct DNS"
+msgstr ""
+
+msgid "Direct DNS (with ECS)"
+msgstr ""
+
+msgid "Direct DNS Resolution"
+msgstr ""
+
+msgid "Direct Domains"
+msgstr ""
+
+msgid "Direct IPs"
+msgstr ""
+
+msgid "Disable"
+msgstr ""
+
+msgid "Disable on bypass-router setups if you only want to proxy LAN clients."
+msgstr ""
+
+msgid "Disabled (Primary node only)"
+msgstr ""
+
+msgid "Download GeoIP first to enable Region Settings"
+msgstr ""
+
+msgid "Drop/keep nodes that contain the specific keywords. <a target=\"_blank\" href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions\">Regex</a> is supported."
+msgstr ""
+
+msgid "Drop/keep specific nodes from subscriptions."
+msgstr ""
+
+msgid "ECH (Encrypted Client Hello) is a TLS extension that allows a client to encrypt the first part of its ClientHello message."
+msgstr ""
+
+msgid "ECH config list"
+msgstr ""
+
+msgid "Early data"
+msgstr ""
+
+msgid "Enable"
+msgstr ""
+
+msgid "Enable ECH"
+msgstr ""
+
+msgid "Enable Static Hosts"
+msgstr ""
+
+msgid "Enable the SUoT protocol for Shadowsocks. Conflict with multiplex."
+msgstr ""
+
+msgid "Enable transparent proxy"
+msgstr ""
+
+msgid "Encrypt method"
+msgstr ""
+
+msgid "Engine"
+msgstr ""
+
+msgid "Error"
+msgstr ""
+
+msgid "Exit IP"
+msgstr ""
+
+msgid "Expected GeoIP (Fallback)"
+msgstr ""
+
+msgid "Expecting: %s"
+msgstr ""
+
+msgid "Expecting: empty (ISP WAN DNS) or valid DNS server (IP, IP:port, tcp://, https://)"
+msgstr ""
+
+msgid "Expecting: empty (auto), \"off\", or valid IPv4/IPv6 address"
+msgstr ""
+
+msgid "Expecting: empty or valid DNS server (IP, IP:port, tcp://, https://)"
+msgstr ""
+
+msgid "Expecting: valid DNS server (IP, IP:port, tcp://, or https://)"
+msgstr ""
+
+msgid "Expecting: valid MAC or IP/CIDR"
+msgstr ""
+
+msgid "Expecting: valid http:// or https:// URL"
+msgstr ""
+
+msgid "Expecting: valid port or range (e.g. 443 or 8000-9000)"
+msgstr ""
+
+msgid "Failed"
+msgstr ""
+
+msgid "Failed to flush conntrack: %s"
+msgstr ""
+
+msgid "Failed to load preset parameters."
+msgstr ""
+
+msgid "Failed to switch active node."
+msgstr ""
+
+msgid "Failed to switch mode."
+msgstr ""
+
+msgid "Failed to upload %s, error: %s."
+msgstr ""
+
+msgid "FakeDNS"
+msgstr ""
+
+msgid "FakeDNS Custom Domains"
+msgstr ""
+
+msgid "FakeDNS GeoSite"
+msgstr ""
+
+msgid "Fallback"
+msgstr ""
+
+msgid "Fallback DNS"
+msgstr ""
+
+msgid "Fallback DNS (ECS)"
+msgstr ""
+
+msgid "Fallback DNS (with ECS)"
+msgstr ""
+
+msgid "Fallback DNS Server (with ECS)"
+msgstr ""
+
+msgid "Filter keywords"
+msgstr ""
+
+msgid "Filter nodes"
+msgstr ""
+
+msgid "Filter nodes by name / address..."
+msgstr ""
+
+msgid "Flow"
+msgstr ""
+
+msgid "Flush CT"
+msgstr ""
+
+msgid "Flush kernel conntrack table so existing connections immediately follow updated rules"
+msgstr ""
+
+msgid "Force IPv4 on proxy DNS while keeping dual-stack on direct DNS (for IPv4-only proxy nodes)."
+msgstr ""
+
+msgid "Force outbound traffic through a specific WAN interface (for multi-WAN). Leave empty for auto."
+msgstr ""
+
+msgid "Forced Global (No GeoData)"
+msgstr ""
+
+msgid "Fragment interval (ms)"
+msgstr ""
+
+msgid "Fragment length"
+msgstr ""
+
+msgid "Fragment packets"
+msgstr ""
+
+msgid "Gemini"
+msgstr ""
+
+msgid "Geo"
+msgstr ""
+
+msgid "GeoData ready — automatically switched to region: %s"
+msgstr ""
+
+msgid "GeoIP"
+msgstr ""
+
+msgid "GeoIP country tags accepted from Direct DNS (e.g. cn, ir, ru, tr, tm, id, vn). Defaults to cn if left empty."
+msgstr ""
+
+msgid "GeoIP or GeoSite files are missing, so immutable Global Mode is enforced and routing & DNS settings cannot be saved. Update GeoIP & GeoSite on the Home page to unlock Proxy Mode."
+msgstr ""
+
+msgid "GeoIP/GeoSite missing — Global Mode is enforced. Update GeoIP & GeoSite below to unlock Proxy Mode."
+msgstr ""
+
+msgid "GeoSite"
+msgstr ""
+
+msgid "Global"
+msgstr ""
+
+msgid "Global Mode"
+msgstr ""
+
+msgid "Global Mode is active: all non-LAN traffic and DNS queries use an immutable built-in configuration. Switch to Proxy Mode or select a region on the Home page to inspect and edit routing rules."
+msgstr ""
+
+msgid "Global Proxy (Skip Direct Rules)"
+msgstr ""
+
+msgid "Google"
+msgstr ""
+
+msgid "Google DoH (https://8.8.8.8/dns-query · Overseas / ECS)"
+msgstr ""
+
+msgid "Google DoH (https://8.8.8.8/dns-query)"
+msgstr ""
+
+msgid "Google UDP (8.8.8.8)"
+msgstr ""
+
+msgid "HTTP"
+msgstr ""
+
+msgid "HTTPUpgrade"
+msgstr ""
+
+msgid "Home"
+msgstr ""
+
+msgid "XRoute"
+msgstr ""
+
+msgid "XRoute log"
+msgstr ""
+
+msgid "Hop interval"
+msgstr ""
+
+msgid "Hopping port"
+msgstr ""
+
+msgid "Host"
+msgstr ""
+
+msgid "Hysteria2"
+msgstr ""
+
+msgid "IPv4 Pool"
+msgstr ""
+
+msgid "IPv4 only"
+msgstr ""
+
+msgid "IPv6 Pool"
+msgstr ""
+
+msgid "IPv6 only"
+msgstr ""
+
+msgid "IPv6 support"
+msgstr ""
+
+msgid "ISP WAN DNS"
+msgstr ""
+
+msgid "ISP WAN DNS (Domestic / Direct)"
+msgstr ""
+
+msgid "ISP WAN DNS (ECS)"
+msgstr ""
+
+msgid "ISP WAN DNS (with ECS)"
+msgstr ""
+
+msgid "Idle timeout"
+msgstr ""
+
+msgid "If enabled, the client transport sends keepalive pings even with no active connections."
+msgstr ""
+
+msgid "Import"
+msgstr ""
+
+msgid "Import share links"
+msgstr ""
+
+msgid "In seconds."
+msgstr ""
+
+msgid "In seconds. Disabled by default."
+msgstr ""
+
+msgid "Info"
+msgstr ""
+
+msgid "Interfaces & Default Policy"
+msgstr ""
+
+msgid "LAN & Private"
+msgstr ""
+
+msgid "LAN Device Control"
+msgstr ""
+
+msgid "LAN interfaces to intercept (e.g. select br-lan only to exclude guest Wi-Fi). Leave empty for all."
+msgstr ""
+
+msgid "Label"
+msgstr ""
+
+msgid "Latency Test"
+msgstr ""
+
+msgid "Least Ping (Auto fastest)"
+msgstr ""
+
+msgid "Link is too long for QR code; please copy below."
+msgstr ""
+
+msgid "List of IP (v4 or v6) addresses prefixes to be assigned to the interface."
+msgstr ""
+
+msgid "List of supported application level protocols, in order of preference."
+msgstr ""
+
+msgid "Listen interfaces"
+msgstr ""
+
+msgid "Load & Apply Now"
+msgstr ""
+
+msgid "Load Parameters Only"
+msgstr ""
+
+msgid "Load balancing"
+msgstr ""
+
+msgid "Load preset"
+msgstr ""
+
+msgid "Loading this preset will populate visible parameters in Routing Settings, Routing Nodes (Main), Routing Rules, DNS Settings, DNS Servers, and DNS Rules so every option can be freely edited."
+msgstr ""
+
+msgid "Local .dat Tags"
+msgstr ""
+
+msgid "Local Rule File"
+msgstr ""
+
+msgid "Local address"
+msgstr ""
+
+msgid "Log file does not exist."
+msgstr ""
+
+msgid "Log is empty."
+msgstr ""
+
+msgid "Lookup"
+msgstr ""
+
+msgid "Lookup failed"
+msgstr ""
+
+msgid "Low RAM (%d MB): recommend setting GOMEMLIMIT (e.g. 48MiB) in Routing → Advanced."
+msgstr ""
+
+msgid "MAC / IP"
+msgstr ""
+
+msgid "MTU"
+msgstr ""
+
+msgid "Main Proxy"
+msgstr ""
+
+msgid "Match"
+msgstr ""
+
+msgid "Match destination IPv4/IPv6 addresses or CIDR subnets (e.g. 1.1.1.1, 149.154.160.0/20)."
+msgstr ""
+
+msgid "Match destination port or range (e.g. 443, 80, 0-65535)."
+msgstr ""
+
+msgid "Matched rules"
+msgstr ""
+
+msgid "Max download speed"
+msgstr ""
+
+msgid "Max download speed in Mbps."
+msgstr ""
+
+msgid "Max upload speed"
+msgstr ""
+
+msgid "Max upload speed in Mbps."
+msgstr ""
+
+msgid "Maximum TLS version"
+msgstr ""
+
+msgid "Maximum cached fake IP mappings (1 - 65535)."
+msgstr ""
+
+msgid "Migrated Direct Domains"
+msgstr ""
+
+msgid "Migrated Proxy Domains"
+msgstr ""
+
+msgid "Minimum TLS version"
+msgstr ""
+
+msgid "Missing GeoIP/GeoSite files; update resources below first."
+msgstr ""
+
+msgid "MultiPath TCP"
+msgstr ""
+
+msgid "Multiplex"
+msgstr ""
+
+msgid "Mux concurrency"
+msgstr ""
+
+msgid "NFT (Kernel)"
+msgstr ""
+
+msgid "NFT handles IP/GeoIP, TCP/UDP protocol, and destination ports in kernel nftables with lowest overhead; Xray handles domains, GeoSite, DNS, and application protocols."
+msgstr ""
+
+msgid "NOT RUNNING"
+msgstr ""
+
+msgid "NOTE: Save current settings before updating subscriptions."
+msgstr ""
+
+msgid "Network"
+msgstr ""
+
+msgid "No custom rule subscription URLs configured."
+msgstr ""
+
+msgid "No explicit rule matched (falls through to final rule)"
+msgstr ""
+
+msgid "No subscription available"
+msgstr ""
+
+msgid "No subscription node"
+msgstr ""
+
+msgid "No valid share link found."
+msgstr ""
+
+msgid "Node"
+msgstr ""
+
+msgid "Nodes & Subscriptions"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "None (Direct to WAN)"
+msgstr ""
+
+msgid "Obfuscate password"
+msgstr ""
+
+msgid "Obfuscate type"
+msgstr ""
+
+msgid "One entry per line: <code>domain ip1 [ip2 ...]</code> (e.g. <code>nas.home 192.168.8.10</code> or <code>domain:ads.example.com #3</code>). Lines starting with <code>#</code> are ignored."
+msgstr ""
+
+msgid "Optional XHTTP <code>extra</code> object in JSON format."
+msgstr ""
+
+msgid "Optional local plain-text rule file (<code>.list</code>/<code>.txt</code>) or GeoData file (<code>.dat</code>)."
+msgstr ""
+
+msgid "Optional upstream transit node for multi-hop chaining. Cycles are automatically rejected."
+msgstr ""
+
+msgid "Packet encoding"
+msgstr ""
+
+msgid "Password"
+msgstr ""
+
+msgid "Path"
+msgstr ""
+
+msgid "Peer public key"
+msgstr ""
+
+msgid "Persistent keepalive interval"
+msgstr ""
+
+msgid "Ping timeout"
+msgstr ""
+
+msgid "Pinned Peer Cert SHA256"
+msgstr ""
+
+msgid "Please select a region first."
+msgstr ""
+
+msgid "Policy"
+msgstr ""
+
+msgid "Policy / Outbound"
+msgstr ""
+
+msgid "Pool Size"
+msgstr ""
+
+msgid "Port"
+msgstr ""
+
+msgid "Port hopping interval in seconds."
+msgstr ""
+
+msgid "Pre-shared key"
+msgstr ""
+
+msgid "Prefer IPv4"
+msgstr ""
+
+msgid "Prefer IPv6"
+msgstr ""
+
+msgid "Primary proxy node"
+msgstr ""
+
+msgid "Private key"
+msgstr ""
+
+msgid "Probe URL"
+msgstr ""
+
+msgid "Probe interval (s)"
+msgstr ""
+
+msgid "Proxy"
+msgstr ""
+
+msgid "Proxy DNS (No ECS)"
+msgstr ""
+
+msgid "Proxy DNS IPs"
+msgstr ""
+
+msgid "Proxy DNS IPv4 Only (UseIPv4)"
+msgstr ""
+
+msgid "Proxy DNS Resolution"
+msgstr ""
+
+msgid "Proxy Domains"
+msgstr ""
+
+msgid "Proxy IPs"
+msgstr ""
+
+msgid "Proxy Mode"
+msgstr ""
+
+msgid "Proxy Mode (GeoData required)"
+msgstr ""
+
+msgid "Proxy Router Local Traffic (OUTPUT)"
+msgstr ""
+
+msgid "Proxy Status"
+msgstr ""
+
+msgid "Proxy all devices (apply exceptions below)"
+msgstr ""
+
+msgid "Proxy all except listed (legacy)"
+msgstr ""
+
+msgid "Proxy nodes"
+msgstr ""
+
+msgid "Proxy only devices listed below"
+msgstr ""
+
+msgid "QR"
+msgstr ""
+
+msgid "QR Code"
+msgstr ""
+
+msgid "QR Code / Share Link"
+msgstr ""
+
+msgid "QUIC"
+msgstr ""
+
+msgid "Quad9 DoH (https://9.9.9.9/dns-query)"
+msgstr ""
+
+msgid "Quad9 ECS DoH (https://9.9.9.11/dns-query · Overseas / ECS)"
+msgstr ""
+
+msgid "Quad9 UDP (9.9.9.9)"
+msgstr ""
+
+msgid "Querying..."
+msgstr ""
+
+msgid "RAW (TCP)"
+msgstr ""
+
+msgid "REALITY"
+msgstr ""
+
+msgid "REALITY public key"
+msgstr ""
+
+msgid "REALITY short ID"
+msgstr ""
+
+msgid "RUNNING"
+msgstr ""
+
+msgid "Random"
+msgstr ""
+
+msgid "Redirect LAN TCP & UDP port 53 DNS queries to the router DNS server via firewall."
+msgstr ""
+
+msgid "Refresh every %s seconds."
+msgstr ""
+
+msgid "Region Settings"
+msgstr ""
+
+msgid "Reject"
+msgstr ""
+
+msgid "Reject (Block WAN)"
+msgstr ""
+
+msgid "Reject (Block)"
+msgstr ""
+
+msgid "Reject DNS (NXDOMAIN)"
+msgstr ""
+
+msgid "Reload"
+msgstr ""
+
+msgid "Remote plain-text domain/IP list URLs (one entry per line, supports <code>domain:</code>, <code>full:</code>, <code>keyword:</code>, <code>regexp:</code>, or CIDR). Click \"Update Rule Subscriptions\" above to fetch/refresh."
+msgstr ""
+
+msgid "Remove %s nodes"
+msgstr ""
+
+msgid "Remove all nodes from subscriptions"
+msgstr ""
+
+msgid "Replaces removed allowInsecure in Xray 26.x for self-signed server certificates."
+msgstr ""
+
+msgid "Reserved field bytes"
+msgstr ""
+
+msgid "Return virtual IPs instantly for matched proxy domains to reduce DNS latency. When enabled, matching firewall pool rules and sniffing routeOnly override are configured automatically."
+msgstr ""
+
+msgid "Round Robin"
+msgstr ""
+
+msgid "Routing Rules"
+msgstr ""
+
+msgid "Routing Settings"
+msgstr ""
+
+msgid "Routing rule"
+msgstr ""
+
+msgid "Rule & Geo Lookup"
+msgstr ""
+
+msgid "Rule label (optional)"
+msgstr ""
+
+msgid "Rule subscriptions updated: %d/%d succeeded"
+msgstr ""
+
+msgid "Run conntrack -F on reload so existing connections immediately follow updated rules."
+msgstr ""
+
+msgid "Running Mode"
+msgstr ""
+
+msgid "Runtime Logs"
+msgstr ""
+
+msgid "SUoT version"
+msgstr ""
+
+msgid "Salamander"
+msgstr ""
+
+msgid "Save current settings"
+msgstr ""
+
+msgid "Save subscriptions settings"
+msgstr ""
+
+msgid "Select GeoIP categories (e.g. China (CN), Telegram, Private)."
+msgstr ""
+
+msgid "Select GeoSite categories (e.g. China, GFW, AI, Google, Netflix, Ads). Unlisted tags can still be entered as <code>geosite:xxx</code> in Custom Domains below."
+msgstr ""
+
+msgid "Select GeoSite categories handled by FakeDNS. Leave both GeoSite and Custom Domains empty to apply to all non-direct domains."
+msgstr ""
+
+msgid "Shadowsocks"
+msgstr ""
+
+msgid "Share link / QR code is not supported for this node type."
+msgstr ""
+
+msgid "Show QR (%s)"
+msgstr ""
+
+msgid "Skip DNS"
+msgstr ""
+
+msgid "Sniffed Protocol"
+msgstr ""
+
+msgid "Sniffed application protocol."
+msgstr ""
+
+msgid "Socks"
+msgstr ""
+
+msgid "Split TLS ClientHello packets via a companion freedom outbound to bypass DPI. Applies only to direct entry nodes."
+msgstr ""
+
+msgid "Start"
+msgstr ""
+
+msgid "Static Hosts"
+msgstr ""
+
+msgid "Static Lease"
+msgstr ""
+
+msgid "Stop"
+msgstr ""
+
+msgid "Sub (%s)"
+msgstr ""
+
+msgid "Subscription"
+msgstr ""
+
+msgid "Subscription QR"
+msgstr ""
+
+msgid "Subscription QR Codes"
+msgstr ""
+
+msgid "Subscription Settings"
+msgstr ""
+
+msgid "Subscription URL-s"
+msgstr ""
+
+msgid "Successfully imported %s nodes of total %s."
+msgstr ""
+
+msgid "Support Hysteria2, Shadowsocks, Trojan, v2rayN (VMess), and XTLS (VLESS / XHTTP) share links."
+msgstr ""
+
+msgid "Support Hysteria2, Shadowsocks, Trojan, v2rayN (VMess), and XTLS (VLESS / XHTTP) subscription links."
+msgstr ""
+
+msgid "Supports domain suffix (e.g. <code>google.com</code>), <code>full:</code>, <code>keyword:</code>, <code>regexp:</code>, or extra <code>geosite:</code> tags."
+msgstr ""
+
+msgid "Switch"
+msgstr ""
+
+msgid "TCP"
+msgstr ""
+
+msgid "TCP + UDP (Default)"
+msgstr ""
+
+msgid "TCP Only (UDP Direct in Kernel)"
+msgstr ""
+
+msgid "TCP fast open"
+msgstr ""
+
+msgid "TCP-only keeps all UDP in kernel (ideal for NAT-sensitive gaming consoles and P2P) while DNS hijack still works."
+msgstr ""
+
+msgid "TCPing"
+msgstr ""
+
+msgid "TLS"
+msgstr ""
+
+msgid "TLS ALPN"
+msgstr ""
+
+msgid "TLS Fragment (Anti-DPI)"
+msgstr ""
+
+msgid "TLS SNI"
+msgstr ""
+
+msgid "Tag names inside the local <code>.dat</code> file (e.g. <code>cn</code> or <code>geosite:ads</code>). Used only when Local Rule File ends with <code>.dat</code>."
+msgstr ""
+
+msgid "Target"
+msgstr ""
+
+msgid "Target IP / CIDR"
+msgstr ""
+
+msgid "Target Port"
+msgstr ""
+
+msgid "Target Region Domains"
+msgstr ""
+
+msgid "Target Region IPs"
+msgstr ""
+
+msgid "Target outbound or action."
+msgstr ""
+
+msgid "Test"
+msgstr ""
+
+msgid "Test All"
+msgstr ""
+
+msgid "Test All (TCPing)"
+msgstr ""
+
+msgid "The elliptic curves that will be used in an ECDHE handshake, in preference order. If empty, the default will be used."
+msgstr ""
+
+msgid "The maximum TLS version that is acceptable."
+msgstr ""
+
+msgid "The minimum TLS version that is acceptable."
+msgstr ""
+
+msgid "Timeout"
+msgstr ""
+
+msgid "Too long for QR"
+msgstr ""
+
+msgid "Transparent Proxy Protocol"
+msgstr ""
+
+msgid "Transport"
+msgstr ""
+
+msgid "Trojan"
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "UDP"
+msgstr ""
+
+msgid "UDP over TCP"
+msgstr ""
+
+msgid "URLTest"
+msgstr ""
+
+msgid "UUID"
+msgstr ""
+
+msgid "Unchecked (default): domestic IP/domain rules still go Direct while proxy traffic uses this node. Checked: route all non-LAN traffic through this node."
+msgstr ""
+
+msgid "Unknown error: %s"
+msgstr ""
+
+msgid "Unmatched Fallback"
+msgstr ""
+
+msgid "Unsupported fingerprint!"
+msgstr ""
+
+msgid "Update"
+msgstr ""
+
+msgid "Update %s subscriptions"
+msgstr ""
+
+msgid "Update Rule Subscriptions"
+msgstr ""
+
+msgid "Update failed"
+msgstr ""
+
+msgid "Update nodes from subscriptions"
+msgstr ""
+
+msgid "Update subscriptions via proxy."
+msgstr ""
+
+msgid "Update time"
+msgstr ""
+
+msgid "Update via proxy"
+msgstr ""
+
+msgid "Updating rule subscriptions..."
+msgstr ""
+
+msgid "Used to verify the hostname on the returned certificates."
+msgstr ""
+
+msgid "User-Agent"
+msgstr ""
+
+msgid "Username"
+msgstr ""
+
+msgid "Uses your saved Routing & DNS settings."
+msgstr ""
+
+msgid "VLESS"
+msgstr ""
+
+msgid "VMess"
+msgstr ""
+
+msgid "Verify Peer Cert By Name"
+msgstr ""
+
+msgid "Warn"
+msgstr ""
+
+msgid "WebSocket"
+msgstr ""
+
+msgid "When using Direct DNS, verify returned IPs belong to the expected region GeoIP + LAN (private); otherwise fall back to Proxy DNS."
+msgstr ""
+
+msgid "Whitelist mode"
+msgstr ""
+
+msgid "WireGuard"
+msgstr ""
+
+msgid "WireGuard peer public key."
+msgstr ""
+
+msgid "WireGuard pre-shared key."
+msgstr ""
+
+msgid "WireGuard requires base64-encoded private keys."
+msgstr ""
+
+msgid "XHTTP"
+msgstr ""
+
+msgid "XHTTP extra JSON"
+msgstr ""
+
+msgid "XHTTP mode"
+msgstr ""
+
+msgid "Xray"
+msgstr ""
+
+msgid "Xray ECH configuration string (<code>echConfigList</code>)."
+msgstr ""
+
+msgid "Xray client log"
+msgstr ""
+
+msgid "Xray mux concurrency (default: 8)."
+msgstr ""
+
+msgid "Xudp (Xray-core)"
+msgstr ""
+
+msgid "Yandex DNS UDP (77.88.8.8 · Domestic / ECS)"
+msgstr ""
+
+msgid "Your %s was successfully uploaded. Size: %sB."
+msgstr ""
+
+msgid "Your Proxy Nodes, Subscriptions, and Access Control settings will be preserved."
+msgstr ""
+
+msgid "auto"
+msgstr ""
+
+msgid "busy"
+msgstr ""
+
+msgid "default"
+msgstr ""
+
+msgid "e.g. https://www.google.com/ or 114.114.114.114"
+msgstr ""
+
+msgid "failed"
+msgstr ""
+
+msgid "gRPC"
+msgstr ""
+
+msgid "gRPC permit without stream"
+msgstr ""
+
+msgid "gRPC service name"
+msgstr ""
+
+msgid "latest"
+msgstr ""
+
+msgid "no record / timeout"
+msgstr ""
+
+msgid "non-empty value"
+msgstr ""
+
+msgid "none"
+msgstr ""
+
+msgid "not found"
+msgstr ""
+
+msgid "packet-up"
+msgstr ""
+
+msgid "stream-one"
+msgstr ""
+
+msgid "stream-up"
+msgstr ""
+
+msgid "timeout"
+msgstr ""
+
+msgid "uTLS fingerprint"
+msgstr ""
+
+msgid "uTLS provides ClientHello fingerprinting resistance (required for REALITY)."
+msgstr ""
+
+msgid "unavailable"
+msgstr ""
+
+msgid "unique UCI identifier"
+msgstr ""
+
+msgid "unique value"
+msgstr ""
+
+msgid "updating..."
+msgstr ""
+
+msgid "v1"
+msgstr ""
+
+msgid "v2"
+msgstr ""
+
+msgid "valid JSON"
+msgstr ""
+
+msgid "valid URL"
+msgstr ""
+
+msgid "valid base64 key with %d characters"
+msgstr ""
+
+msgid "valid port range (port1:port2)"
+msgstr ""
+
+msgid "valid uuid"
+msgstr ""
+
+msgid "Routing & IP Lookup"
+msgstr ""
+
+msgid "Match Rules"
+msgstr ""
+
+msgid "Direct DNS Lookup"
+msgstr ""
+
+msgid "Proxy DNS Lookup"
+msgstr ""
+
+msgid "Input is already an IP address"
+msgstr ""
+
+msgid "Transparent Proxy"
+msgstr ""
+
+msgid "GeoData missing — update GeoIP & GeoSite below to enable Region Settings"
+msgstr ""
+
+msgid "Proxy & Node Options"
+msgstr ""
+
+msgid "GeoData"
+msgstr ""
+
+msgid "%d / %d active"
+msgstr ""
+
+msgid "-- Select entry node --"
+msgstr ""
+
+msgid "-- Select exit node --"
+msgstr ""
+
+msgid "1. Custom Rules"
+msgstr ""
+
+msgid "2. Region GeoData"
+msgstr ""
+
+msgid "3. System Protection & Fallback"
+msgstr ""
+
+msgid "AI & Dev"
+msgstr ""
+
+msgid "Action failed"
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "Active node switched and reloading"
+msgstr ""
+
+msgid "Add & Switch"
+msgstr ""
+
+msgid "Add Custom Rule"
+msgstr ""
+
+msgid "Ads & Telemetry"
+msgstr ""
+
+msgid "Advanced & DNS Fallback Settings"
+msgstr ""
+
+msgid "Aliyun (Blacklist)"
+msgstr ""
+
+msgid "Auto WAN DNS"
+msgstr ""
+
+msgid "Auto-generated for Chain nodes if left empty"
+msgstr ""
+
+msgid "Auto-scroll"
+msgstr ""
+
+msgid "BaiDu (Direct)"
+msgstr ""
+
+msgid "Balancer"
+msgstr ""
+
+msgid "Balancer Pool (%d)"
+msgstr ""
+
+msgid "Balancer pool updated and reloading"
+msgstr ""
+
+msgid "Basic Settings"
+msgstr ""
+
+msgid "Block"
+msgstr ""
+
+msgid "CN & Regions"
+msgstr ""
+
+msgid "Chain (Node-over-Node)"
+msgstr ""
+
+msgid "Click 'Add & Switch' on nodes below"
+msgstr ""
+
+msgid "Click Apply"
+msgstr ""
+
+msgid "Click to check"
+msgstr ""
+
+msgid "Click to test"
+msgstr ""
+
+msgid "Click to test Baidu latency"
+msgstr ""
+
+msgid "Click to test Google latency"
+msgstr ""
+
+msgid "Collapse"
+msgstr ""
+
+msgid "Comma-separated tags, e.g. cn,telegram,private"
+msgstr ""
+
+msgid "Comma-separated tags, e.g. google,gfw,cn"
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Core & Regions"
+msgstr ""
+
+msgid "Core Routing"
+msgstr ""
+
+msgid "Custom Block"
+msgstr ""
+
+msgid "Custom Direct"
+msgstr ""
+
+msgid "Custom Proxy"
+msgstr ""
+
+msgid "DNS & Network Settings"
+msgstr ""
+
+msgid "DNS & Network settings saved"
+msgstr ""
+
+msgid "DNS Resolution"
+msgstr ""
+
+msgid "DNS Routing"
+msgstr ""
+
+msgid "Dedicated Node Rule"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Direct DNS (ECS)"
+msgstr ""
+
+msgid "Does not modify original subscription nodes (safe across subscription updates). To chain custom protocols such as WireGuard or local Tor SOCKS5, create them in Default Nodes first, then combine here."
+msgstr ""
+
+msgid "Domain / Proto"
+msgstr ""
+
+msgid "Edit"
+msgstr ""
+
+msgid "Edit Custom Rule"
+msgstr ""
+
+msgid "Edit GeoData Rule"
+msgstr ""
+
+msgid "Edit System Rule"
+msgstr ""
+
+msgid "Empty = Auto WAN DNS"
+msgstr ""
+
+msgid "Empty = Auto WAN IPv4; \"off\" = Disable"
+msgstr ""
+
+msgid "Enable IPv6 transparent proxy and dual-stack DNS"
+msgstr ""
+
+msgid "Entry Node (Hop 1)"
+msgstr ""
+
+msgid "Entry and exit nodes must be different."
+msgstr ""
+
+msgid "Entry node cannot reference itself."
+msgstr ""
+
+msgid "Exit Node (Final Hop)"
+msgstr ""
+
+msgid "Exit node cannot reference itself."
+msgstr ""
+
+msgid "Expand"
+msgstr ""
+
+msgid "Failed to update rule subscriptions: %s"
+msgstr ""
+
+msgid "FakeDNS Custom Domains (Optional)"
+msgstr ""
+
+msgid "FakeDNS Pool Size must be 1-65535"
+msgstr ""
+
+msgid "Fast-reloaded Xray: %s → %s (DNS untouched)"
+msgstr ""
+
+msgid "GeoData & Connectivity"
+msgstr ""
+
+msgid "GeoIP / IP / Port"
+msgstr ""
+
+msgid "GeoSite tags only; put custom domains in Custom Rules"
+msgstr ""
+
+msgid "Google (Proxy)"
+msgstr ""
+
+msgid "Google DoH (Whitelist)"
+msgstr ""
+
+msgid "Hot-switched active node (no restart)"
+msgstr ""
+
+msgid "Instantly return virtual IPs for matched proxy domains to reduce DNS latency"
+msgstr ""
+
+msgid "Invalid Direct DNS address"
+msgstr ""
+
+msgid "Invalid FakeDNS IPv4 Pool CIDR"
+msgstr ""
+
+msgid "Invalid FakeDNS IPv6 Pool CIDR"
+msgstr ""
+
+msgid "Invalid Fallback DNS address"
+msgstr ""
+
+msgid "Invalid Proxy DNS address"
+msgstr ""
+
+msgid "Kernel IP routing via GeoIP tags & custom IP/CIDR"
+msgstr ""
+
+msgid "Load balancing saved and reloading"
+msgstr ""
+
+msgid "Low RAM (%d MB): GOMEMLIMIT is automatically configured (48MiB) to prevent OOM."
+msgstr ""
+
+msgid "More Options (Port / Network)"
+msgstr ""
+
+msgid "More Options (Port / Protocol / DNS)"
+msgstr ""
+
+msgid "NFT Match (GeoIP / Custom IP)"
+msgstr ""
+
+msgid "NFT engine rules cannot use \"Auto (Follow Fallback DNS)\". Please select Direct, Main Proxy, Reject, or a specific node."
+msgstr ""
+
+msgid "No custom rules yet. Click Add or quick-assign from DNS Logs."
+msgstr ""
+
+msgid "No enabled custom rule subscription URLs configured."
+msgstr ""
+
+msgid "No matching GeoData rules"
+msgstr ""
+
+msgid "No matching system rules"
+msgstr ""
+
+msgid "One per line or comma-separated; supports full: / domain:"
+msgstr ""
+
+msgid "One per line: domain ip (e.g. nas.home 192.168.8.10)"
+msgstr ""
+
+msgid "Pick from list..."
+msgstr ""
+
+msgid "Please select an entry node."
+msgstr ""
+
+msgid "Please select an exit node."
+msgstr ""
+
+msgid "Port & Protocol (Optional)"
+msgstr ""
+
+msgid "Preset"
+msgstr ""
+
+msgid "Priority: Custom → GeoData → System"
+msgstr ""
+
+msgid "Protocol"
+msgstr ""
+
+msgid "Proxy DNS"
+msgstr ""
+
+msgid "Proxy DNS IPv4 Only"
+msgstr ""
+
+msgid "Pure GeoSite/GeoIP · Auto by Region"
+msgstr ""
+
+msgid "Quad9 ECS (Whitelist)"
+msgstr ""
+
+msgid "Quick Block Domains"
+msgstr ""
+
+msgid "Quick Direct Domains"
+msgstr ""
+
+msgid "Quick Proxy Domains"
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+msgid "Region"
+msgstr ""
+
+msgid "Reloading XRoute..."
+msgstr ""
+
+msgid "Remove from pool"
+msgstr ""
+
+msgid "Routing rule saved"
+msgstr ""
+
+msgid "Rule"
+msgstr ""
+
+msgid "Rule Name"
+msgstr ""
+
+msgid "Rule deleted"
+msgstr ""
+
+msgid "Rule disabled"
+msgstr ""
+
+msgid "Rule enabled"
+msgstr ""
+
+msgid "Rule subscriptions updated: %d, failed: %d."
+msgstr ""
+
+msgid "Running mode switched"
+msgstr ""
+
+msgid "Save & Apply"
+msgstr ""
+
+msgid "Search rules, domains, GeoSite..."
+msgstr ""
+
+msgid "Send client IP subnet to Direct/Fallback DNS for optimal CDN routing"
+msgstr ""
+
+msgid "Service IPs"
+msgstr ""
+
+msgid "Social & IM"
+msgstr ""
+
+msgid "Starting XRoute..."
+msgstr ""
+
+msgid "Static lease bound"
+msgstr ""
+
+msgid "Stopping XRoute..."
+msgstr ""
+
+msgid "Streaming & Games"
+msgstr ""
+
+msgid "Tech & Cloud"
+msgstr ""
+
+msgid "Top Priority · Persistent"
+msgstr ""
+
+msgid "Transparent Proxy & Network"
+msgstr ""
+
+msgid "Update GeoData"
+msgstr ""
+
+msgid "Updated %d rule subscription(s)."
+msgstr ""
+
+msgid "Updating %s in background..."
+msgstr ""
+
+msgid "Updating subscriptions..."
+msgstr ""
+
+msgid "Upstream transit node (first hop). Traffic is relayed through this node to the Exit Node."
+msgstr ""
+
+msgid "WAN DNS (Blacklist)"
+msgstr ""
+
+msgid "XRAY GeoSite Tags"
+msgstr ""
+
+msgid "XRAY Manual Match"
+msgstr ""
+
+msgid "XRAY Match Conditions"
+msgstr ""
+
+msgid "already up to date"
+msgstr ""
+
+msgid "click to locate"
+msgstr ""
+
+msgid "e.g. My Direct Sites"
+msgstr ""
+
+msgid "e.g. geolocation-!cn, gfw"
+msgstr ""
+
+msgid "fast Xray reload"
+msgstr ""
+
+msgid "full reload"
+msgstr ""
+
+msgid "hot-applied"
+msgstr ""
+
+msgid "no change"
+msgstr ""
+
+msgid "update already running..."
+msgstr ""
+
+msgid "update failed, check logs"
+msgstr ""
+
+msgid "update timed out"
+msgstr ""
+
+msgid "updated"
+msgstr ""
+
+msgid "valid port or port range (port1:port2)"
+msgstr ""
+
+msgid "Circular chain dependency detected."
+msgstr ""
+
+msgid "%d dom"
+msgstr ""
+
+msgid "%d ip"
+msgstr ""
+
+msgid "2. Subscription Rules"
+msgstr ""
+
+msgid "3. Region GeoData"
+msgstr ""
+
+msgid "4. System Protection & Fallback"
+msgstr ""
+
+msgid "AI & HK/TW Streaming Proxy"
+msgstr ""
+
+msgid "Add Subscription"
+msgstr ""
+
+msgid "Add Subscription Rule"
+msgstr ""
+
+msgid "Auto-Convert Clash/Mihomo · %d / %d active"
+msgstr ""
+
+msgid "Auto-converts Clash/Mihomo (.list/.yaml), Hosts, and plain lists"
+msgstr ""
+
+msgid "China One-Key Login & IPTV Direct"
+msgstr ""
+
+msgid "Choose GeoData provider: Loyalsoldier Global (~27MB, 250+ countries) or Xray Official Lite (~2.8MB .gz, CN/RU/IR)"
+msgstr ""
+
+msgid "Community Direct Patch"
+msgstr ""
+
+msgid "Community Proxy Patch"
+msgstr ""
+
+msgid "Converted %d domains, %d IPs"
+msgstr ""
+
+msgid "Domain / IP / Proto"
+msgstr ""
+
+msgid "Edit Subscription Rule"
+msgstr ""
+
+msgid "Extracts IPv4/IPv6 CIDR for kernel nftables"
+msgstr ""
+
+msgid "Game Download CDN Direct"
+msgstr ""
+
+msgid "GeoData source switched; updating GeoIP & GeoSite in background..."
+msgstr ""
+
+msgid "Kernel IP / CIDR"
+msgstr ""
+
+msgid "Lightweight Ads & Privacy Block"
+msgstr ""
+
+msgid "Loyalsoldier Global (~27MB)"
+msgstr ""
+
+msgid "NAT & STUN Direct (Tailscale)"
+msgstr ""
+
+msgid "No enabled rule subscriptions to update."
+msgstr ""
+
+msgid "No matching subscription rules"
+msgstr ""
+
+msgid "One URL per line. Automatically converts DOMAIN / DOMAIN-SUFFIX / DOMAIN-KEYWORD / IP-CIDR and skips unsupported PROCESS-NAME / IP-ASN lines."
+msgstr ""
+
+msgid "Please enter at least one rule subscription URL."
+msgstr ""
+
+msgid "Priority: Custom → Subscription → GeoData → System"
+msgstr ""
+
+msgid "Rule Subscription URL (Auto-Convert IP/CIDR)"
+msgstr ""
+
+msgid "Rule Subscription URL (Auto-Convert)"
+msgstr ""
+
+msgid "Rule Subscription URLs (Auto-Convert)"
+msgstr ""
+
+msgid "Rule enabled, but subscription fetch failed; check logs."
+msgstr ""
+
+msgid "Rule enabled; fetching & converting subscription..."
+msgstr ""
+
+msgid "Rule saved; fetching & converting subscription..."
+msgstr ""
+
+msgid "Subscription fetch failed; check logs or click Update."
+msgstr ""
+
+msgid "Updated"
+msgstr ""
+
+msgid "Updated %d rule subscription(s): %d domains, %d IPs."
+msgstr ""
+
+msgid "Xray Lite · CN/RU/IR (~2.8MB)"
+msgstr ""
+
+msgid "e.g. Game Download CDN"
+msgstr ""
+
+msgid "not fetched"
+msgstr ""
+
+msgid "%d dom · %d ip"
+msgstr ""
+
+msgid "Converted Rules Preview"
+msgstr ""
+
+msgid "Fetch & Preview"
+msgstr ""
+
+msgid "Fetching & converting rule subscription..."
+msgstr ""
+
+msgid "Filter rules..."
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
+msgid "No local cache yet. Click \"Fetch & Preview\" to download and inspect converted rules without changing enabled state."
+msgstr ""
+
+msgid "No matching entries"
+msgstr ""
+
+msgid "Not fetched yet"
+msgstr ""
+
+msgid "Preview capped at 2500 lines"
+msgstr ""
+
+msgid "Showing %d / %d"
+msgstr ""
+
+msgid "%d / %d tags"
+msgstr ""
+
+msgid "%d dom / %d ip compiled"
+msgstr ""
+
+msgid "%d tags in local .dat"
+msgstr ""
+
+msgid "Choose GeoData provider: Loyalsoldier Global (~27MB, 250+ countries) or Xray Official Lite (~9.5MB on disk / ~2.8MB .gz download, CN/RU/IR)"
+msgstr ""
+
+msgid "Compiled %d domains (GeoData) & %d IPs (NFT)"
+msgstr ""
+
+msgid "Compiling..."
+msgstr ""
+
+msgid "Current GeoData does not support the following active tags: %s. Edit your routing rules or switch back to Loyalsoldier Global."
+msgstr ""
+
+msgid "Custom Subscription"
+msgstr ""
+
+msgid "Domains → GeoData .dat · IPs → Kernel NFT"
+msgstr ""
+
+msgid "Domains → Xray .dat"
+msgstr ""
+
+msgid "Filter entries..."
+msgstr ""
+
+msgid "GeoData .dat + NFT · %d / %d active"
+msgstr ""
+
+msgid "IP / CIDR → Kernel NFT"
+msgstr ""
+
+msgid "No matching tags"
+msgstr ""
+
+msgid "Not in current GeoData"
+msgstr ""
+
+msgid "Not supported by currently installed GeoData file"
+msgstr ""
+
+msgid "One URL per line. Automatically splits Domains into Xray GeoData (.dat) and IP/CIDR into kernel nftables sets."
+msgstr ""
+
+msgid "Preview"
+msgstr ""
+
+msgid "Preview Subscription"
+msgstr ""
+
+msgid "Saving & compiling subscription rules..."
+msgstr ""
+
+msgid "Search parsed tags..."
+msgstr ""
+
+msgid "Select Tags"
+msgstr ""
+
+msgid "Subscription Rule"
+msgstr ""
+
+msgid "Subscription fetch failed; check logs."
+msgstr ""
+
+msgid "Subscription rules applied with errors (failed: %d)"
+msgstr ""
+
+msgid "Switch GeoData source on Home or edit the affected rules."
+msgstr ""
+
+msgid "Unsupported GeoData tags detected"
+msgstr ""
+
+msgid "Update All"
+msgstr ""
+
+msgid "Updating & compiling subscription rules..."
+msgstr ""
+
+msgid "Xray Lite · CN/RU/IR (~9.5MB)"
+msgstr ""
+
+msgid "pending fetch"
+msgstr ""
+
+msgid "Cannot Switch GeoData Source"
+msgstr ""
+
+msgid "Confirm & Download"
+msgstr ""
+
+msgid "Confirm GeoData Source Switch"
+msgstr ""
+
+msgid "Current GeoData does not support the following active tags: %s. Edit your routing rules or switch GeoData source in Routing Settings."
+msgstr ""
+
+msgid "Current Region"
+msgstr ""
+
+msgid "Current region (%s) strictly requires %s, which is not included in %s."
+msgstr ""
+
+msgid "Downloading %s from %s..."
+msgstr ""
+
+msgid "Non-mandatory active tags missing in target source"
+msgstr ""
+
+msgid "OK"
+msgstr ""
+
+msgid "Please switch to a compatible region on the Home page first before selecting this GeoData source."
+msgstr ""
+
+msgid "Switch %s source to %s (estimated size: ~%s MB) and download now?"
+msgstr ""
+
+msgid "Switch GeoData source below or edit the affected rules."
+msgstr ""
+
+msgid "Switching is allowed, and you can edit affected rules afterward."
+msgstr ""
+
+msgid "Updating..."
+msgstr ""
+
+msgid "Warning: this full GeoSite file is ~90.6 MB uncompressed. Ensure your router has enough flash storage and RAM."
+msgstr ""
+
+msgid "AI Services Proxy"
+msgstr ""
+
+msgid "Ads Block (BanAD)"
+msgstr ""
+
+msgid "App Ads & Privacy Block (BanProgramAD)"
+msgstr ""
+
+msgid "Apply GeoData changes (%s) now?"
+msgstr ""
+
+msgid "Bilibili HK/TW Streaming Proxy"
+msgstr ""
+
+msgid "China IPTV Direct"
+msgstr ""
+
+msgid "China One-Key Login Direct"
+msgstr ""
+
+msgid "Confirm"
+msgstr ""
+
+msgid "GeoData settings saved"
+msgstr ""
+
+msgid "One URL per subscription rule. Click \"Save & Apply\" after editing to compile into GeoData (.dat) and kernel nftables sets."
+msgstr ""
+
+msgid "Please enter a rule subscription URL."
+msgstr ""
+
+msgid "Staged change; click \"Save & Apply\" to compile and load."
+msgstr ""
+
+msgid "Steam Download CDN Direct"
+msgstr ""
+
+msgid "e.g. Steam Download CDN"
+msgstr ""
+
+msgid "Failed to clean unsupported tags"
+msgstr ""
+
+msgid "Remove Unsupported Tags"
+msgstr ""
+
+msgid "Removed %d unsupported tag(s)"
+msgstr ""
+
+msgid "BT / PT Direct"
+msgstr ""
+
+msgid "STUN / VPN UDP Direct"
+msgstr ""
+
+msgid "Dedicated Node"
+msgstr ""
+
+msgid "Exact (full:)"
+msgstr ""
+
+msgid "Keyword (keyword:)"
+msgstr ""
+
+msgid "Regex (regexp:)"
+msgstr ""
+
+msgid "One per line; default matches domain suffix"
+msgstr ""
+
+msgid "Move up"
+msgstr ""
+
+msgid "Move down"
+msgstr ""
+
+msgid "Move failed"
+msgstr ""
+
+msgid "Rule order updated"
+msgstr ""
+
+msgid "Accept / Direct"
+msgstr ""
+
+msgid "Accept (Direct)"
+msgstr ""
+
+msgid "Drop (Silent)"
+msgstr ""
+
+msgid "Reject (ICMP / RST)"
+msgstr ""
+
+msgid "Reject (ICMP/RST)"
+msgstr ""
+
+msgid "DNAT (Redirect)"
+msgstr ""
+
+msgid "NFT Quick Action"
+msgstr ""
+
+msgid "DNAT Target Address (IP or IP:Port)"
+msgstr ""
+
+msgid "Rewrites destination address in kernel dstnat and bypasses TProxy (e.g. 192.168.8.10:8080 or 1.1.1.1)."
+msgstr ""
+
+msgid "Custom Reject"
+msgstr ""
+
+msgid "Custom DNAT"
+msgstr ""
+
+msgid "Please enter a valid DNAT target address (e.g. 192.168.8.10:8080)."
+msgstr ""
+
+msgid "SideStore Loopback (10.7.0.1)"
+msgstr ""
+
+msgid "Bounce to Sender (self)"
+msgstr ""
+
+msgid "Sender (self)"
+msgstr ""
+
+msgid "DNAT Target Address (IP, IP:Port, or self)"
+msgstr ""
+
+msgid "Rewrites destination in kernel dstnat with automatic Hairpin SNAT. Use \"self\" (or \"self:port\") to reflect packets back to the sender device (e.g. SideStore 10.7.0.1)."
+msgstr ""
+
+msgid "NFT Address Redirect (DNAT)"
+msgstr ""
+
+msgid "Original Target IP → Redirect Target (auto Hairpin SNAT)"
+msgstr ""
+
+msgid "Original Target IP / CIDR"
+msgstr ""
+
+msgid "One per line; leave empty to match by port below"
+msgstr ""
+
+msgid "Redirect To (New Target)"
+msgstr ""
+
+msgid "IP, IP:Port, or \"self\" (reflect back to sender device)"
+msgstr ""
+
+msgid "IP / CIDR"
+msgstr ""
+
+msgid "Edit Routing Rule"
+msgstr ""
+
+msgid "Add Routing Rule"
+msgstr ""
+
+msgid "Rule Engine"
+msgstr ""
+
+msgid "Use NFT for IP and port routing, and XRAY for domain and website routing."
+msgstr ""
+
+msgid "The engine is locked for existing rules."
+msgstr ""
+
+msgid "Policy / Action"
+msgstr ""
+
+msgid "Forward to an IP"
+msgstr ""
+
+msgid "Forward to sender"
+msgstr ""
+
+msgid "Destination IP"
+msgstr ""
+
+msgid "Destination Port"
+msgstr ""
+
+msgid "Keep original if blank"
+msgstr ""
+
+msgid "Set the original destination port and IP conditions below. Hairpin SNAT is automatic."
+msgstr ""
+
+msgid "Original Destination Port"
+msgstr ""
+
+msgid "Original Destination IP"
+msgstr ""
+
+msgid "Sniffed Protocols"
+msgstr ""
+
+msgid "Match Type"
+msgstr ""
+
+msgid "Match helper"
+msgstr ""
+
+msgid "ADD"
+msgstr ""
+
+msgid "Enter one match per line, or use the helper above."
+msgstr ""
+
+msgid "Search or type GeoSite tag (e.g. cn, google)..."
+msgstr ""
+
+msgid "Search or type GeoIP tag (e.g. cn, private)..."
+msgstr ""
+
+msgid "Please enter content to add."
+msgstr ""
+
+msgid "Enter a valid destination IP address."
+msgstr ""
+
+msgid "Destination port must be between 1 and 65535."
+msgstr ""
+
+msgid "Invalid match"
+msgstr ""
+
+msgid "Invalid port or port range"
+msgstr ""
+
+msgid "NFT supports IP, CIDR or GeoIP tags only"
+msgstr ""
+
+msgid "Enter at least one match, port or protocol."
+msgstr ""
+
+msgid "Dedicated Proxy"
+msgstr ""
+
+msgid "Select proxy node"
+msgstr ""
+
+msgid "Drop"
+msgstr ""
+
+msgid "Address Forwarding (DNAT)"
+msgstr ""
+
+msgid "Follow Routing Rules"
+msgstr ""
+
+msgid "Global Proxy"
+msgstr ""
+
+msgid "Custom Drop"
+msgstr ""

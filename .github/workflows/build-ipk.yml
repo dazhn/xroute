@@ -1,0 +1,173 @@
+name: Build packages for XRoute
+
+permissions:
+  contents: read
+
+on:
+  workflow_dispatch:
+
+  push:
+    branches:
+      - 'main'
+      - 'dev'
+    paths:
+      - 'glinet/**'
+      - 'htdocs/**'
+      - 'po/**'
+      - 'root/**'
+      - 'Makefile'
+      - '.github/**'
+      - '!.github/ISSUE_TEMPLATE/**'
+
+  pull_request:
+    branches:
+      - 'main'
+      - 'dev'
+    types:
+      - opened
+      - synchronize
+      - reopened
+    paths:
+      - 'glinet/**'
+      - 'htdocs/**'
+      - 'po/**'
+      - 'root/**'
+      - 'Makefile'
+      - '.github/**'
+      - '!.github/ISSUE_TEMPLATE/**'
+
+  release:
+    types:
+      - published
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout source tree
+        uses: actions/checkout@v6
+
+      - name: Check package sources
+        run: |
+          bash -n .github/build-ipk.sh
+          for file in glinet/install.sh root/etc/init.d/xroute root/etc/uci-defaults/luci-xroute root/etc/xroute/scripts/*.sh; do
+            sh -n "$file"
+          done
+          node --check glinet/gl-sdk4-ui-xroute.common.js
+          python3 -m json.tool glinet/menu.json >/dev/null
+          if [ "$GITHUB_EVENT_NAME" = release ]; then
+            version="$(sed -n 's/^PKG_VERSION:=//p' Makefile)"
+            test "${GITHUB_REF_NAME#v}" = "$version" || { echo "Release tag differs from Makefile version"; exit 1; }
+          fi
+
+      - name: Checkout apk
+        uses: actions/checkout@v6
+        with:
+          repository: 'alpinelinux/apk-tools'
+          path: 'apk-tools'
+          fetch-depth: 0
+          ref: 'b5a31c0d865342ad80be10d68f1bb3d3ad9b0866'
+
+      - name: Checkout po2lmo
+        uses: actions/checkout@v6
+        with:
+          repository: 'openwrt/luci'
+          path: 'po2lmo'
+          sparse-checkout: 'modules/luci-base/src'
+
+      - name: Setup dependencies
+        env:
+          DEBIAN_FRONTEND: noninteractive
+        run: |
+          sudo -E rm -rf /var/lib/man-db/auto-update
+          sudo -E apt-get update -qq
+          sudo -E apt-get install -y build-essential curl fakeroot libssl-dev lua5.1 meson ninja-build
+
+          pushd apk-tools
+          meson setup build \
+            -Db_lto=true \
+            -Dcompressed-help=false \
+            -Ddocs=disabled \
+            -Dhelp=enabled \
+            -Dlua_version=5.1 \
+            -Ddefault_library=static \
+            -Durl_backend=wget \
+            -Dzstd=false \
+            -Dpython=disabled \
+            -Dtests=disabled \
+            -Dcrypto_backend=openssl
+          ninja -C build
+          sudo -E meson install -C build --strip
+          popd
+
+          pushd po2lmo/modules/luci-base/src
+          make po2lmo
+          sudo -E install -m0755 -s po2lmo /usr/local/bin/po2lmo
+          popd
+
+          curl -fLO "https://raw.githubusercontent.com/openwrt/openwrt/master/scripts/ipkg-build"
+          sudo install -m0755 ipkg-build /usr/local/bin/ipkg-build
+
+      - name: Build ipk file
+        run: |
+          pushd .github
+          fakeroot bash build-ipk.sh apk "${{ github.event_name }}"
+          fakeroot bash build-ipk.sh ipk "${{ github.event_name }}"
+          APK_FILE="$(ls *.apk)"
+          IPK_FILE="$(ls *.ipk)"
+          GLINET_VER="${APK_FILE#luci-app-xroute_}"
+          GLINET_VER="${GLINET_VER%_all.apk}"
+          GLINET_FILE="xroute-glinet-ui_${GLINET_VER}.sh"
+          {
+            cat ../glinet/install.sh
+            printf '\n__XROUTE_ARCHIVE__\n'
+            tar -czf - -C ../glinet menu.json validator.lua rpc_xroute.lua gl-sdk4-ui-xroute.common.js
+          } > "$GLINET_FILE"
+          chmod 0755 "$GLINET_FILE"
+          sha256sum "$APK_FILE" "$IPK_FILE" "$GLINET_FILE" > SHA256SUMS
+          echo "APK_ASSET_NAME=$APK_FILE" >> $GITHUB_ENV
+          echo "IPK_ASSET_NAME=$IPK_FILE" >> $GITHUB_ENV
+          echo "GLINET_ASSET_NAME=$GLINET_FILE" >> $GITHUB_ENV
+          popd
+
+      - name: Publishing APK files to GitHub Artifacts
+        uses: actions/upload-artifact@v7
+        if: github.event_name != 'release'
+        with:
+          name: ${{ env.APK_ASSET_NAME }}
+          path: .github/${{ env.APK_ASSET_NAME }}
+          archive: false
+
+      - name: Publishing IPK files to GitHub Artifacts
+        uses: actions/upload-artifact@v7
+        if: github.event_name != 'release'
+        with:
+          name: ${{ env.IPK_ASSET_NAME }}
+          path: .github/${{ env.IPK_ASSET_NAME }}
+          archive: false
+
+      - name: Publishing GL.iNet UI bundle to GitHub Artifacts
+        uses: actions/upload-artifact@v7
+        if: github.event_name != 'release'
+        with:
+          name: ${{ env.GLINET_ASSET_NAME }}
+          path: .github/${{ env.GLINET_ASSET_NAME }}
+          archive: false
+
+      - name: Save package checksums
+        uses: actions/upload-artifact@v7
+        if: github.event_name != 'release'
+        with:
+          name: SHA256SUMS
+          path: .github/SHA256SUMS
+          archive: false
+
+      - name: Publishing to GitHub Releases
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload "$GITHUB_REF_NAME" .github/luci-app-xroute*.* .github/xroute-glinet-ui_*.sh .github/SHA256SUMS --clobber

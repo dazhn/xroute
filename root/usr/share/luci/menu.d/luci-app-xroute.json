@@ -1,0 +1,45 @@
+{
+	"admin/services/xroute": {
+		"title": "XRoute",
+		"order": 10,
+		"action": {
+			"type": "firstchild"
+		},
+		"depends": {
+			"acl": [ "luci-app-xroute" ],
+			"uci": { "xroute": true }
+		}
+	},
+	"admin/services/xroute/home": {
+		"title": "Home",
+		"order": 10,
+		"action": {
+			"type": "view",
+			"path": "xroute/home"
+		}
+	},
+	"admin/services/xroute/routing": {
+		"title": "Routing Settings",
+		"order": 20,
+		"action": {
+			"type": "view",
+			"path": "xroute/routing"
+		}
+	},
+	"admin/services/xroute/control": {
+		"title": "Access Control",
+		"order": 30,
+		"action": {
+			"type": "view",
+			"path": "xroute/control"
+		}
+	},
+	"admin/services/xroute/logs": {
+		"title": "Runtime Logs",
+		"order": 40,
+		"action": {
+			"type": "view",
+			"path": "xroute/logs"
+		}
+	}
+}

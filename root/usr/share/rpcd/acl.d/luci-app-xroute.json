@@ -1,0 +1,57 @@
+{
+	"luci-app-xroute": {
+		"description": "Grant access to xroute configuration",
+		"read": {
+			"file": {
+				"/var/run/xroute/xroute.log": [ "read" ],
+				"/var/run/xroute/xray-c.log": [ "read" ]
+			},
+			"ubus": {
+				"service": [ "list" ],
+				"luci.xroute": [
+					"config_read",
+					"xray_generator",
+					"xray_get_features",
+					"check_updates",
+					"software_status",
+					"resources_get_version",
+					"egress_ip",
+					"latency_check",
+					"runtime_status",
+					"geo_lookup",
+					"mode_status",
+					"dns_unmatched_list",
+					"geodata_tags",
+					"rule_subs_status",
+					"rule_sub_preview"
+				]
+			},
+			"uci": [ "xroute" ]
+		},
+		"write": {
+			"file": {
+				"/etc/xroute/scripts/update_subscriptions.uc": [ "exec" ]
+			},
+			"ubus": {
+				"luci.xroute": [
+					"install_update",
+					"log_clean",
+					"resources_update",
+					"set_main_node",
+					"node_hot_op",
+					"hot_rule_add",
+					"service_action",
+					"set_mode",
+					"conntrack_flush",
+					"bind_dhcp_lease",
+					"update_subscriptions",
+					"update_rule_subs",
+					"clean_unsupported_geotags",
+					"config_write",
+					"preset_apply"
+				]
+			},
+			"uci": [ "xroute" ]
+		}
+	}
+}

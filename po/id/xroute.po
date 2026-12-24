@@ -1,0 +1,1426 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: id\n"
+
+msgid "%s nodes removed"
+msgstr "%s node dihapus"
+
+msgid "-- Custom / Select Region --"
+msgstr "-- Kustom / Pilih Wilayah --"
+
+msgid "-- None / Configure later --"
+msgstr "-- Tidak ada / Atur nanti --"
+
+msgid "-- Select proxy node --"
+msgstr "-- Pilih node proksi --"
+
+msgid "/etc/xroute/certs/..., /etc/acme/..., /etc/ssl/..."
+msgstr "/etc/xroute/certs/..., /etc/acme/..., /etc/ssl/..."
+
+msgid "Access Control"
+msgstr "Kontrol Akses"
+
+msgid "Activate"
+msgstr "Aktifkan"
+
+msgid "Active Node"
+msgstr "Node Aktif"
+
+msgid "Active: %s · %d NFT + %d Xray rules · %s · Fallback DNS: %s (%s)"
+msgstr "Aktif: %s · %d aturan NFT + %d aturan Xray · %s · Fallback DNS: %s (%s)"
+
+msgid "AdGuard DoH (https://94.140.14.14/dns-query · Overseas / ECS)"
+msgstr "AdGuard DoH (https://94.140.14.14/dns-query · Luar Negeri / ECS)"
+
+msgid "AdGuard DoH (https://94.140.14.14/dns-query)"
+msgstr "AdGuard DoH (https://94.140.14.14/dns-query)"
+
+msgid "Add"
+msgstr "Tambah"
+
+msgid "Add a device rule"
+msgstr "Tambah aturan perangkat"
+
+msgid "Add a node"
+msgstr "Tambah node"
+
+msgid "Add a routing rule"
+msgstr "Tambah aturan perutean"
+
+msgid "Address"
+msgstr "Alamat"
+
+msgid "Advanced Settings"
+msgstr "Pengaturan Lanjutan"
+
+msgid "Aliyun DNS UDP (223.5.5.5 · Domestic / ECS)"
+msgstr "Aliyun DNS UDP (223.5.5.5 · Domestik / ECS)"
+
+msgid "Aliyun DNS UDP (223.5.5.5 · ECS)"
+msgstr "Aliyun DNS UDP (223.5.5.5 · ECS)"
+
+msgid "Aliyun DoH (https://223.5.5.5/dns-query · Domestic / ECS)"
+msgstr "Aliyun DoH (https://223.5.5.5/dns-query · Domestik / ECS)"
+
+msgid "Aliyun DoH (https://223.5.5.5/dns-query · ECS)"
+msgstr "Aliyun DoH (https://223.5.5.5/dns-query · ECS)"
+
+msgid "All (default)"
+msgstr "Semua (bawaan)"
+
+msgid "All non-LAN traffic is forwarded to the proxy server (config locked)."
+msgstr "Semua lalu lintas non-LAN diteruskan ke server proksi (konfigurasi terkunci)."
+
+msgid "Allowed payload size appended as <code>?ed=</code> in Xray."
+msgstr "Ukuran payload yang diizinkan ditambahkan sebagai <code>?ed=</code> di Xray."
+
+msgid "Alternative domain name to verify the server certificate against."
+msgstr "Nama domain alternatif untuk memverifikasi sertifikat server."
+
+msgid "An error occurred during updating subscriptions: %s"
+msgstr "Terjadi kesalahan saat memperbarui langganan: %s"
+
+msgid "Anti-pollution DNS fallback"
+msgstr "Fallback DNS anti-polusi"
+
+msgid "Apply"
+msgstr "Terapkan"
+
+msgid "Attached to Direct DNS and Fallback DNS (Proxy DNS never sends ECS). Leave empty for auto WAN IPv4, enter a local ISP public IP behind NAT/CGNAT, or type \"off\" to disable."
+msgstr "Dilampirkan ke Direct DNS dan Fallback DNS (Proxy DNS tidak pernah mengirim ECS). Kosongkan untuk IPv4 WAN otomatis, masukkan IP publik ISP lokal di balik NAT/CGNAT, atau ketik \"off\" untuk menonaktifkan."
+
+msgid "Auto"
+msgstr "Otomatis"
+
+msgid "Auto (Follow Fallback DNS)"
+msgstr "Otomatis (Ikuti Fallback DNS)"
+
+msgid "Auto (Follow Outbound)"
+msgstr "Otomatis (Ikuti Outbound)"
+
+msgid "Auto (Use ISP WAN DNS)"
+msgstr "Otomatis (Gunakan DNS WAN ISP)"
+
+msgid "Auto (WAN IPv4)"
+msgstr "Otomatis (IPv4 WAN)"
+
+msgid "Auto Flush Conntrack on Reload"
+msgstr "Bersihkan Conntrack Otomatis saat Muat Ulang"
+
+msgid "Auto update"
+msgstr "Pembaruan otomatis"
+
+msgid "Auto update subscriptions and geodata."
+msgstr "Perbarui langganan dan geodata secara otomatis."
+
+msgid "BaiDu"
+msgstr "BaiDu"
+
+msgid "Baidu DNS UDP (180.76.76.76 · ECS)"
+msgstr "Baidu DNS UDP (180.76.76.76 · ECS)"
+
+msgid "Bind DHCP"
+msgstr "Ikat DHCP"
+
+msgid "Bind interface"
+msgstr "Ikat antarmuka"
+
+msgid "BitTorrent"
+msgstr "BitTorrent"
+
+msgid "Blacklist mode"
+msgstr "Mode daftar hitam"
+
+msgid "Block Ads"
+msgstr "Blokir Iklan"
+
+msgid "Block Browser/iCloud Canary"
+msgstr "Blokir Canary Browser/iCloud"
+
+msgid "Block DoT/DoQ (853)"
+msgstr "Blokir DoT/DoQ (853)"
+
+msgid "Block Local DoH (443)"
+msgstr "Blokir DoH Lokal (443)"
+
+msgid "Block QUIC (UDP 443)"
+msgstr "Blokir QUIC (UDP 443)"
+
+msgid "Both"
+msgstr "Keduanya"
+
+msgid "Bound"
+msgstr "Terikat"
+
+msgid "CIDR pool for FakeDNS IPv4 addresses."
+msgstr "Pool CIDR untuk alamat IPv4 FakeDNS."
+
+msgid "CIDR pool for FakeDNS IPv6 addresses."
+msgstr "Pool CIDR untuk alamat IPv6 FakeDNS."
+
+msgid "Cancel"
+msgstr "Batal"
+
+msgid "Catch-all DNS for unmatched domains (carries ECS). Setting an overseas DNS (e.g. Google DoH / Quad9 ECS) acts as Whitelist mode (unmatched → Proxy); setting a domestic or ISP WAN DNS acts as Blacklist mode (unmatched → Direct)."
+msgstr "DNS penangkap untuk domain yang tidak cocok (membawa ECS). Mengatur DNS luar negeri (mis. Google DoH / Quad9 ECS) berfungsi sebagai mode Daftar Putih (tidak cocok → Proksi); mengatur DNS domestik atau DNS WAN ISP berfungsi sebagai mode Daftar Hitam (tidak cocok → Langsung)."
+
+msgid "Chain Proxy (Dialer Proxy)"
+msgstr "Proksi Berantai (Dialer Proxy)"
+
+msgid "Cipher suites"
+msgstr "Cipher suite"
+
+msgid "Clean log"
+msgstr "Bersihkan log"
+
+msgid "Click to refresh proxy exit IP"
+msgstr "Klik untuk menyegarkan IP keluar proksi"
+
+msgid "Client Subnet (ECS)"
+msgstr "Client Subnet (ECS)"
+
+msgid "Close"
+msgstr "Tutup"
+
+msgid "Cloudflare DoH (https://1.1.1.1/dns-query)"
+msgstr "Cloudflare DoH (https://1.1.1.1/dns-query)"
+
+msgid "Cloudflare UDP (1.1.1.1)"
+msgstr "Cloudflare UDP (1.1.1.1)"
+
+msgid "Collecting data..."
+msgstr "Mengumpulkan data..."
+
+msgid "Conntrack table flushed."
+msgstr "Tabel conntrack dibersihkan."
+
+msgid "Controls whether devices below act as exceptions to proxy-all or as a whitelist of proxied devices."
+msgstr "Mengatur apakah perangkat di bawah bertindak sebagai pengecualian untuk proksi semua atau sebagai daftar putih perangkat yang diproksikan."
+
+msgid "Copied!"
+msgstr "Disalin!"
+
+msgid "Copy Link"
+msgstr "Salin Tautan"
+
+msgid "Current"
+msgstr "Saat Ini"
+
+msgid "Custom"
+msgstr "Kustom"
+
+msgid "Custom Domains"
+msgstr "Domain Kustom"
+
+msgid "Custom Rule Subscription (URL)"
+msgstr "Langganan Aturan Kustom (URL)"
+
+msgid "Custom domains handled by FakeDNS (e.g. <code>example.com</code>, <code>full:a.example.com</code>, <code>keyword:foo</code>, <code>regexp:...</code>)."
+msgstr "Domain kustom yang ditangani oleh FakeDNS (mis. <code>example.com</code>, <code>full:a.example.com</code>, <code>keyword:foo</code>, <code>regexp:...</code>)."
+
+msgid "DNS"
+msgstr "DNS"
+
+msgid "DNS & Transparent Proxy"
+msgstr "DNS & Proksi Transparan"
+
+msgid "DNS Query Strategy"
+msgstr "Strategi Kueri DNS"
+
+msgid "DNS Redirect"
+msgstr "Pengalihan DNS"
+
+msgid "DNS Settings"
+msgstr "Pengaturan DNS"
+
+msgid "DNS for direct domains and node hostnames. Carries ECS when enabled; leave empty to use the ISP WAN DNS automatically."
+msgstr "DNS untuk domain langsung dan nama host node. Membawa ECS saat diaktifkan; kosongkan untuk menggunakan DNS WAN ISP secara otomatis."
+
+msgid "DNS for explicit proxy rules. Always routed through proxy with ECS strictly disabled to protect your real IP."
+msgstr "DNS untuk aturan proksi eksplisit. Selalu dirutekan melalui proksi dengan ECS dinonaktifkan secara ketat untuk melindungi IP asli Anda."
+
+msgid "DNS resolver for domains matched by this Xray rule. Direct DNS and Fallback DNS carry ECS; Proxy DNS strictly never sends ECS."
+msgstr "Resolver DNS untuk domain yang cocok dengan aturan Xray ini. Direct DNS dan Fallback DNS membawa ECS; Proxy DNS sama sekali tidak pernah mengirim ECS."
+
+msgid "DNS-Guard OK"
+msgstr "DNS-Guard OK"
+
+msgid "DNSPod DoH (https://1.12.12.12/dns-query · Domestic / ECS)"
+msgstr "DNSPod DoH (https://1.12.12.12/dns-query · Domestik / ECS)"
+
+msgid "DNSPod DoH (https://1.12.12.12/dns-query · ECS)"
+msgstr "DNSPod DoH (https://1.12.12.12/dns-query · ECS)"
+
+msgid "DNSPod UDP (119.29.29.29 · Domestic / ECS)"
+msgstr "DNSPod UDP (119.29.29.29 · Domestik / ECS)"
+
+msgid "DNSPod UDP (119.29.29.29 · ECS)"
+msgstr "DNSPod UDP (119.29.29.29 · ECS)"
+
+msgid "Debug"
+msgstr "Debug"
+
+msgid "Dedicated Outbound"
+msgstr "Outbound Khusus"
+
+msgid "Dedicated Proxy Node"
+msgstr "Node Proksi Khusus"
+
+msgid "Default"
+msgstr "Bawaan"
+
+msgid "Default (Follow Routing Rules)"
+msgstr "Bawaan (Ikuti Aturan Perutean)"
+
+msgid "Default LAN policy"
+msgstr "Kebijakan LAN bawaan"
+
+msgid "Default Nodes"
+msgstr "Node Bawaan"
+
+msgid "Default packet encoding"
+msgstr "Pengkodean paket bawaan"
+
+msgid "Device Name"
+msgstr "Nama Perangkat"
+
+msgid "Device rule"
+msgstr "Aturan perangkat"
+
+msgid "Direct"
+msgstr "Langsung"
+
+msgid "Direct (Bypass Proxy)"
+msgstr "Langsung (Lewati Proksi)"
+
+msgid "Direct DNS"
+msgstr "Direct DNS"
+
+msgid "Direct DNS (with ECS)"
+msgstr "Direct DNS (dengan ECS)"
+
+msgid "Direct DNS Resolution"
+msgstr "Resolusi Direct DNS"
+
+msgid "Direct Domains"
+msgstr "Domain Langsung"
+
+msgid "Direct IPs"
+msgstr "IP Langsung"
+
+msgid "Disable"
+msgstr "Nonaktifkan"
+
+msgid "Disable on bypass-router setups if you only want to proxy LAN clients."
+msgstr "Nonaktifkan pada pengaturan bypass-router jika Anda hanya ingin memproksikan klien LAN."
+
+msgid "Disabled (Primary node only)"
+msgstr "Dinonaktifkan (Hanya node utama)"
+
+msgid "Download GeoIP first to enable Region Settings"
+msgstr "Unduh GeoIP terlebih dahulu untuk mengaktifkan Pengaturan Wilayah"
+
+msgid "Drop/keep nodes that contain the specific keywords. <a target=\"_blank\" href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions\">Regex</a> is supported."
+msgstr "Buang/pertahankan node yang mengandung kata kunci tertentu. <a target=\"_blank\" href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions\">Regex</a> didukung."
+
+msgid "Drop/keep specific nodes from subscriptions."
+msgstr "Buang/pertahankan node tertentu dari langganan."
+
+msgid "ECH (Encrypted Client Hello) is a TLS extension that allows a client to encrypt the first part of its ClientHello message."
+msgstr "ECH (Encrypted Client Hello) adalah ekstensi TLS yang memungkinkan klien mengenkripsi bagian pertama dari pesan ClientHello."
+
+msgid "ECH config list"
+msgstr "Daftar konfigurasi ECH"
+
+msgid "Early data"
+msgstr "Data awal"
+
+msgid "Enable"
+msgstr "Aktifkan"
+
+msgid "Enable ECH"
+msgstr "Aktifkan ECH"
+
+msgid "Enable Static Hosts"
+msgstr "Aktifkan Host Statis"
+
+msgid "Enable the SUoT protocol for Shadowsocks. Conflict with multiplex."
+msgstr "Aktifkan protokol SUoT untuk Shadowsocks. Berkonflik dengan multiplex."
+
+msgid "Enable transparent proxy"
+msgstr "Aktifkan proksi transparan"
+
+msgid "Encrypt method"
+msgstr "Metode enkripsi"
+
+msgid "Engine"
+msgstr "Mesin"
+
+msgid "Error"
+msgstr "Kesalahan"
+
+msgid "Exit IP"
+msgstr "IP Keluar"
+
+msgid "Expected GeoIP (Fallback)"
+msgstr "GeoIP yang Diharapkan (Fallback)"
+
+msgid "Expecting: %s"
+msgstr "Diharapkan: %s"
+
+msgid "Expecting: empty (ISP WAN DNS) or valid DNS server (IP, IP:port, tcp://, https://)"
+msgstr "Diharapkan: kosong (DNS WAN ISP) atau server DNS yang valid (IP, IP:port, tcp://, https://)"
+
+msgid "Expecting: empty (auto), \"off\", or valid IPv4/IPv6 address"
+msgstr "Diharapkan: kosong (otomatis), \"off\", atau alamat IPv4/IPv6 yang valid"
+
+msgid "Expecting: empty or valid DNS server (IP, IP:port, tcp://, https://)"
+msgstr "Diharapkan: kosong atau server DNS yang valid (IP, IP:port, tcp://, https://)"
+
+msgid "Expecting: valid DNS server (IP, IP:port, tcp://, or https://)"
+msgstr "Diharapkan: server DNS yang valid (IP, IP:port, tcp://, atau https://)"
+
+msgid "Expecting: valid MAC or IP/CIDR"
+msgstr "Diharapkan: MAC atau IP/CIDR yang valid"
+
+msgid "Expecting: valid http:// or https:// URL"
+msgstr "Diharapkan: URL http:// atau https:// yang valid"
+
+msgid "Expecting: valid port or range (e.g. 443 or 8000-9000)"
+msgstr "Diharapkan: port atau rentang port yang valid (mis. 443 atau 8000-9000)"
+
+msgid "Failed"
+msgstr "Gagal"
+
+msgid "Failed to flush conntrack: %s"
+msgstr "Gagal membersihkan conntrack: %s"
+
+msgid "Failed to load preset parameters."
+msgstr "Gagal memuat parameter prasetel."
+
+msgid "Failed to switch active node."
+msgstr "Gagal mengganti node aktif."
+
+msgid "Failed to switch mode."
+msgstr "Gagal mengganti mode."
+
+msgid "Failed to upload %s, error: %s."
+msgstr "Gagal mengunggah %s, kesalahan: %s."
+
+msgid "FakeDNS"
+msgstr "FakeDNS"
+
+msgid "FakeDNS Custom Domains"
+msgstr "Domain Kustom FakeDNS"
+
+msgid "FakeDNS GeoSite"
+msgstr "GeoSite FakeDNS"
+
+msgid "Fallback"
+msgstr "Fallback"
+
+msgid "Fallback DNS"
+msgstr "Fallback DNS"
+
+msgid "Fallback DNS (ECS)"
+msgstr "Fallback DNS (ECS)"
+
+msgid "Fallback DNS (with ECS)"
+msgstr "Fallback DNS (dengan ECS)"
+
+msgid "Fallback DNS Server (with ECS)"
+msgstr "Server Fallback DNS (dengan ECS)"
+
+msgid "Filter keywords"
+msgstr "Kata kunci filter"
+
+msgid "Filter nodes"
+msgstr "Filter node"
+
+msgid "Filter nodes by name / address..."
+msgstr "Filter node berdasarkan nama / alamat..."
+
+msgid "Flow"
+msgstr "Aliran"
+
+msgid "Flush CT"
+msgstr "Bersihkan CT"
+
+msgid "Flush kernel conntrack table so existing connections immediately follow updated rules"
+msgstr "Bersihkan tabel conntrack kernel agar koneksi yang ada segera mengikuti aturan yang diperbarui"
+
+msgid "Force IPv4 on proxy DNS while keeping dual-stack on direct DNS (for IPv4-only proxy nodes)."
+msgstr "Paksa IPv4 pada Proxy DNS sambil mempertahankan dual-stack pada Direct DNS (untuk node proksi khusus IPv4)."
+
+msgid "Force outbound traffic through a specific WAN interface (for multi-WAN). Leave empty for auto."
+msgstr "Paksa lalu lintas keluar melalui antarmuka WAN tertentu (untuk multi-WAN). Kosongkan untuk otomatis."
+
+msgid "Forced Global (No GeoData)"
+msgstr "Global Paksa (Tanpa GeoData)"
+
+msgid "Fragment interval (ms)"
+msgstr "Interval fragmen (ms)"
+
+msgid "Fragment length"
+msgstr "Panjang fragmen"
+
+msgid "Fragment packets"
+msgstr "Fragmentasi paket"
+
+msgid "Gemini"
+msgstr "Gemini"
+
+msgid "Geo"
+msgstr "Geo"
+
+msgid "GeoData ready — automatically switched to region: %s"
+msgstr "GeoData siap — otomatis dialihkan ke wilayah: %s"
+
+msgid "GeoIP"
+msgstr "GeoIP"
+
+msgid "GeoIP country tags accepted from Direct DNS (e.g. cn, ir, ru, tr, tm, id, vn). Defaults to cn if left empty."
+msgstr "Tag negara GeoIP yang diterima dari Direct DNS (mis. cn, ir, ru, tr, tm, id, vn). Bawaannya adalah cn jika dibiarkan kosong."
+
+msgid "GeoIP or GeoSite files are missing, so immutable Global Mode is enforced and routing & DNS settings cannot be saved. Update GeoIP & GeoSite on the Home page to unlock Proxy Mode."
+msgstr "Berkas GeoIP atau GeoSite tidak ditemukan, sehingga Mode Global tetap diberlakukan dan pengaturan perutean & DNS tidak dapat disimpan. Perbarui GeoIP & GeoSite di halaman Beranda untuk membuka Mode Proksi."
+
+msgid "GeoIP/GeoSite missing — Global Mode is enforced. Update GeoIP & GeoSite below to unlock Proxy Mode."
+msgstr "GeoIP/GeoSite tidak ada — Mode Global diberlakukan. Perbarui GeoIP & GeoSite di bawah untuk membuka Mode Proksi."
+
+msgid "GeoSite"
+msgstr "GeoSite"
+
+msgid "Global"
+msgstr "Global"
+
+msgid "Global Mode"
+msgstr "Mode Global"
+
+msgid "Global Mode is active: all non-LAN traffic and DNS queries use an immutable built-in configuration. Switch to Proxy Mode or select a region on the Home page to inspect and edit routing rules."
+msgstr "Mode Global aktif: semua lalu lintas non-LAN dan kueri DNS menggunakan konfigurasi bawaan yang tidak dapat diubah. Beralih ke Mode Proksi atau pilih wilayah di halaman Beranda untuk memeriksa dan menyunting aturan perutean."
+
+msgid "Global Proxy (Skip Direct Rules)"
+msgstr "Proksi Global (Lewati Aturan Langsung)"
+
+msgid "Google"
+msgstr "Google"
+
+msgid "Google DoH (https://8.8.8.8/dns-query · Overseas / ECS)"
+msgstr "Google DoH (https://8.8.8.8/dns-query · Luar Negeri / ECS)"
+
+msgid "Google DoH (https://8.8.8.8/dns-query)"
+msgstr "Google DoH (https://8.8.8.8/dns-query)"
+
+msgid "Google UDP (8.8.8.8)"
+msgstr "Google UDP (8.8.8.8)"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "HTTPUpgrade"
+msgstr "HTTPUpgrade"
+
+msgid "Home"
+msgstr "Beranda"
+
+msgid "XRoute"
+msgstr "XRoute"
+
+msgid "XRoute log"
+msgstr "Log XRoute"
+
+msgid "Hop interval"
+msgstr "Interval lompatan"
+
+msgid "Hopping port"
+msgstr "Port lompatan"
+
+msgid "Host"
+msgstr "Host"
+
+msgid "Hysteria2"
+msgstr "Hysteria2"
+
+msgid "IPv4 Pool"
+msgstr "Pool IPv4"
+
+msgid "IPv4 only"
+msgstr "Hanya IPv4"
+
+msgid "IPv6 Pool"
+msgstr "Pool IPv6"
+
+msgid "IPv6 only"
+msgstr "Hanya IPv6"
+
+msgid "IPv6 support"
+msgstr "Dukungan IPv6"
+
+msgid "ISP WAN DNS"
+msgstr "DNS WAN ISP"
+
+msgid "ISP WAN DNS (Domestic / Direct)"
+msgstr "DNS WAN ISP (Domestik / Langsung)"
+
+msgid "ISP WAN DNS (ECS)"
+msgstr "DNS WAN ISP (ECS)"
+
+msgid "ISP WAN DNS (with ECS)"
+msgstr "DNS WAN ISP (dengan ECS)"
+
+msgid "Idle timeout"
+msgstr "Batas waktu diam"
+
+msgid "If enabled, the client transport sends keepalive pings even with no active connections."
+msgstr "Jika diaktifkan, transpor klien mengirim ping keepalive meskipun tidak ada koneksi aktif."
+
+msgid "Import"
+msgstr "Impor"
+
+msgid "Import share links"
+msgstr "Impor tautan berbagi"
+
+msgid "In seconds."
+msgstr "Dalam detik."
+
+msgid "In seconds. Disabled by default."
+msgstr "Dalam detik. Dinonaktifkan secara bawaan."
+
+msgid "Info"
+msgstr "Info"
+
+msgid "Interfaces & Default Policy"
+msgstr "Antarmuka & Kebijakan Bawaan"
+
+msgid "LAN & Private"
+msgstr "LAN & Privat"
+
+msgid "LAN Device Control"
+msgstr "Kontrol Perangkat LAN"
+
+msgid "LAN interfaces to intercept (e.g. select br-lan only to exclude guest Wi-Fi). Leave empty for all."
+msgstr "Antarmuka LAN yang akan disadap (mis. pilih br-lan saja untuk mengecualikan Wi-Fi tamu). Kosongkan untuk semua."
+
+msgid "Label"
+msgstr "Label"
+
+msgid "Latency Test"
+msgstr "Uji Latensi"
+
+msgid "Least Ping (Auto fastest)"
+msgstr "Ping Terkecil (Tercepat otomatis)"
+
+msgid "Link is too long for QR code; please copy below."
+msgstr "Tautan terlalu panjang untuk kode QR; silakan salin di bawah."
+
+msgid "List of IP (v4 or v6) addresses prefixes to be assigned to the interface."
+msgstr "Daftar prefiks alamat IP (v4 atau v6) yang akan ditetapkan ke antarmuka."
+
+msgid "List of supported application level protocols, in order of preference."
+msgstr "Daftar protokol tingkat aplikasi yang didukung, berdasarkan urutan preferensi."
+
+msgid "Listen interfaces"
+msgstr "Antarmuka dengar"
+
+msgid "Load & Apply Now"
+msgstr "Muat & Terapkan Sekarang"
+
+msgid "Load Parameters Only"
+msgstr "Muat Parameter Saja"
+
+msgid "Load balancing"
+msgstr "Penyeimbangan beban"
+
+msgid "Load preset"
+msgstr "Muat prasetel"
+
+msgid "Loading this preset will populate visible parameters in Routing Settings, Routing Nodes (Main), Routing Rules, DNS Settings, DNS Servers, and DNS Rules so every option can be freely edited."
+msgstr "Memuat prasetel ini akan mengisi parameter yang terlihat di Pengaturan Perutean, Node Perutean (Utama), Aturan Perutean, Pengaturan DNS, Server DNS, dan Aturan DNS sehingga setiap opsi dapat disunting dengan bebas."
+
+msgid "Local .dat Tags"
+msgstr "Tag .dat Lokal"
+
+msgid "Local Rule File"
+msgstr "Berkas Aturan Lokal"
+
+msgid "Local address"
+msgstr "Alamat lokal"
+
+msgid "Log file does not exist."
+msgstr "Berkas log tidak ada."
+
+msgid "Log is empty."
+msgstr "Log kosong."
+
+msgid "Lookup"
+msgstr "Pencarian"
+
+msgid "Lookup failed"
+msgstr "Pencarian gagal"
+
+msgid "Low RAM (%d MB): recommend setting GOMEMLIMIT (e.g. 48MiB) in Routing → Advanced."
+msgstr "RAM rendah (%d MB): disarankan mengatur GOMEMLIMIT (mis. 48MiB) di Perutean → Lanjutan."
+
+msgid "MAC / IP"
+msgstr "MAC / IP"
+
+msgid "MTU"
+msgstr "MTU"
+
+msgid "Main Proxy"
+msgstr "Proksi Utama"
+
+msgid "Match"
+msgstr "Cocok"
+
+msgid "Match destination IPv4/IPv6 addresses or CIDR subnets (e.g. 1.1.1.1, 149.154.160.0/20)."
+msgstr "Cocokkan alamat IPv4/IPv6 tujuan atau subnet CIDR (mis. 1.1.1.1, 149.154.160.0/20)."
+
+msgid "Match destination port or range (e.g. 443, 80, 0-65535)."
+msgstr "Cocokkan port tujuan atau rentang (mis. 443, 80, 0-65535)."
+
+msgid "Matched rules"
+msgstr "Aturan yang cocok"
+
+msgid "Max download speed"
+msgstr "Kecepatan unduh maks"
+
+msgid "Max download speed in Mbps."
+msgstr "Kecepatan unduh maksimum dalam Mbps."
+
+msgid "Max upload speed"
+msgstr "Kecepatan unggah maks"
+
+msgid "Max upload speed in Mbps."
+msgstr "Kecepatan unggah maksimum dalam Mbps."
+
+msgid "Maximum TLS version"
+msgstr "Versi TLS maksimum"
+
+msgid "Maximum cached fake IP mappings (1 - 65535)."
+msgstr "Maksimum pemetaan IP palsu yang di-cache (1 - 65535)."
+
+msgid "Migrated Direct Domains"
+msgstr "Domain Langsung yang Dimigrasikan"
+
+msgid "Migrated Proxy Domains"
+msgstr "Domain Proksi yang Dimigrasikan"
+
+msgid "Minimum TLS version"
+msgstr "Versi TLS minimum"
+
+msgid "Missing GeoIP/GeoSite files; update resources below first."
+msgstr "Berkas GeoIP/GeoSite tidak ditemukan; perbarui sumber daya di bawah terlebih dahulu."
+
+msgid "MultiPath TCP"
+msgstr "MultiPath TCP"
+
+msgid "Multiplex"
+msgstr "Multiplex"
+
+msgid "Mux concurrency"
+msgstr "Konkurensi mux"
+
+msgid "NFT (Kernel)"
+msgstr "NFT (Kernel)"
+
+msgid "NFT handles IP/GeoIP, TCP/UDP protocol, and destination ports in kernel nftables with lowest overhead; Xray handles domains, GeoSite, DNS, and application protocols."
+msgstr "NFT menangani IP/GeoIP, protokol TCP/UDP, dan port tujuan di nftables kernel dengan beban terendah; Xray menangani domain, GeoSite, DNS, dan protokol aplikasi."
+
+msgid "NOT RUNNING"
+msgstr "TIDAK BERJALAN"
+
+msgid "NOTE: Save current settings before updating subscriptions."
+msgstr "CATATAN: Simpan pengaturan saat ini sebelum memperbarui langganan."
+
+msgid "Network"
+msgstr "Jaringan"
+
+msgid "No custom rule subscription URLs configured."
+msgstr "Tidak ada URL langganan aturan kustom yang dikonfigurasi."
+
+msgid "No explicit rule matched (falls through to final rule)"
+msgstr "Tidak ada aturan eksplisit yang cocok (diteruskan ke aturan akhir)"
+
+msgid "No subscription available"
+msgstr "Tidak ada langganan tersedia"
+
+msgid "No subscription node"
+msgstr "Tidak ada node langganan"
+
+msgid "No valid share link found."
+msgstr "Tidak ditemukan tautan berbagi yang valid."
+
+msgid "Node"
+msgstr "Node"
+
+msgid "Nodes & Subscriptions"
+msgstr "Node & Langganan"
+
+msgid "None"
+msgstr "Tidak ada"
+
+msgid "None (Direct to WAN)"
+msgstr "Tidak ada (Langsung ke WAN)"
+
+msgid "Obfuscate password"
+msgstr "Kata sandi obfuskasi"
+
+msgid "Obfuscate type"
+msgstr "Jenis obfuskasi"
+
+msgid "One entry per line: <code>domain ip1 [ip2 ...]</code> (e.g. <code>nas.home 192.168.8.10</code> or <code>domain:ads.example.com #3</code>). Lines starting with <code>#</code> are ignored."
+msgstr "Satu entri per baris: <code>domain ip1 [ip2 ...]</code> (mis. <code>nas.home 192.168.8.10</code> atau <code>domain:ads.example.com #3</code>). Baris yang diawali dengan <code>#</code> diabaikan."
+
+msgid "Optional XHTTP <code>extra</code> object in JSON format."
+msgstr "Objek <code>extra</code> XHTTP opsional dalam format JSON."
+
+msgid "Optional local plain-text rule file (<code>.list</code>/<code>.txt</code>) or GeoData file (<code>.dat</code>)."
+msgstr "Berkas aturan teks biasa lokal opsional (<code>.list</code>/<code>.txt</code>) atau berkas GeoData (<code>.dat</code>)."
+
+msgid "Optional upstream transit node for multi-hop chaining. Cycles are automatically rejected."
+msgstr "Node transit hulu opsional untuk rantai multi-lompatan. Siklus ditolak secara otomatis."
+
+msgid "Packet encoding"
+msgstr "Pengkodean paket"
+
+msgid "Password"
+msgstr "Kata sandi"
+
+msgid "Path"
+msgstr "Jalur"
+
+msgid "Peer public key"
+msgstr "Kunci publik peer"
+
+msgid "Persistent keepalive interval"
+msgstr "Interval keepalive persisten"
+
+msgid "Ping timeout"
+msgstr "Batas waktu ping"
+
+msgid "Pinned Peer Cert SHA256"
+msgstr "SHA256 Sertifikat Peer yang Disematkan"
+
+msgid "Please select a region first."
+msgstr "Silakan pilih wilayah terlebih dahulu."
+
+msgid "Policy"
+msgstr "Kebijakan"
+
+msgid "Policy / Outbound"
+msgstr "Kebijakan / Outbound"
+
+msgid "Pool Size"
+msgstr "Ukuran Pool"
+
+msgid "Port"
+msgstr "Port"
+
+msgid "Port hopping interval in seconds."
+msgstr "Interval lompatan port dalam detik."
+
+msgid "Pre-shared key"
+msgstr "Kunci pra-berbagi"
+
+msgid "Prefer IPv4"
+msgstr "Utamakan IPv4"
+
+msgid "Prefer IPv6"
+msgstr "Utamakan IPv6"
+
+msgid "Primary proxy node"
+msgstr "Node proksi utama"
+
+msgid "Private key"
+msgstr "Kunci privat"
+
+msgid "Probe URL"
+msgstr "URL uji"
+
+msgid "Probe interval (s)"
+msgstr "Interval uji (detik)"
+
+msgid "Proxy"
+msgstr "Proksi"
+
+msgid "Proxy DNS (No ECS)"
+msgstr "Proxy DNS (Tanpa ECS)"
+
+msgid "Proxy DNS IPs"
+msgstr "IP Proxy DNS"
+
+msgid "Proxy DNS IPv4 Only (UseIPv4)"
+msgstr "Proxy DNS Hanya IPv4 (UseIPv4)"
+
+msgid "Proxy DNS Resolution"
+msgstr "Resolusi Proxy DNS"
+
+msgid "Proxy Domains"
+msgstr "Domain Proksi"
+
+msgid "Proxy IPs"
+msgstr "IP Proksi"
+
+msgid "Proxy Mode"
+msgstr "Mode Proksi"
+
+msgid "Proxy Mode (GeoData required)"
+msgstr "Mode Proksi (GeoData diperlukan)"
+
+msgid "Proxy Router Local Traffic (OUTPUT)"
+msgstr "Proksikan Lalu Lintas Lokal Router (OUTPUT)"
+
+msgid "Proxy Status"
+msgstr "Status Proksi"
+
+msgid "Proxy all devices (apply exceptions below)"
+msgstr "Proksikan semua perangkat (terapkan pengecualian di bawah)"
+
+msgid "Proxy all except listed (legacy)"
+msgstr "Proksikan semua kecuali yang terdaftar (lama)"
+
+msgid "Proxy nodes"
+msgstr "Node proksi"
+
+msgid "Proxy only devices listed below"
+msgstr "Proksikan hanya perangkat yang terdaftar di bawah"
+
+msgid "QR"
+msgstr "QR"
+
+msgid "QR Code"
+msgstr "Kode QR"
+
+msgid "QR Code / Share Link"
+msgstr "Kode QR / Tautan Berbagi"
+
+msgid "QUIC"
+msgstr "QUIC"
+
+msgid "Quad9 DoH (https://9.9.9.9/dns-query)"
+msgstr "Quad9 DoH (https://9.9.9.9/dns-query)"
+
+msgid "Quad9 ECS DoH (https://9.9.9.11/dns-query · Overseas / ECS)"
+msgstr "Quad9 ECS DoH (https://9.9.9.11/dns-query · Luar Negeri / ECS)"
+
+msgid "Quad9 UDP (9.9.9.9)"
+msgstr "Quad9 UDP (9.9.9.9)"
+
+msgid "Querying..."
+msgstr "Mencari..."
+
+msgid "RAW (TCP)"
+msgstr "RAW (TCP)"
+
+msgid "REALITY"
+msgstr "REALITY"
+
+msgid "REALITY public key"
+msgstr "Kunci publik REALITY"
+
+msgid "REALITY short ID"
+msgstr "ID pendek REALITY"
+
+msgid "RUNNING"
+msgstr "BERJALAN"
+
+msgid "Random"
+msgstr "Acak"
+
+msgid "Redirect LAN TCP & UDP port 53 DNS queries to the router DNS server via firewall."
+msgstr "Alihkan kueri DNS LAN TCP & UDP port 53 ke server DNS router melalui firewall."
+
+msgid "Refresh every %s seconds."
+msgstr "Segarkan setiap %s detik."
+
+msgid "Region Settings"
+msgstr "Pengaturan Wilayah"
+
+msgid "Reject"
+msgstr "Tolak"
+
+msgid "Reject (Block WAN)"
+msgstr "Tolak (Blokir WAN)"
+
+msgid "Reject (Block)"
+msgstr "Tolak (Blokir)"
+
+msgid "Reject DNS (NXDOMAIN)"
+msgstr "Tolak DNS (NXDOMAIN)"
+
+msgid "Reload"
+msgstr "Muat Ulang"
+
+msgid "Remote plain-text domain/IP list URLs (one entry per line, supports <code>domain:</code>, <code>full:</code>, <code>keyword:</code>, <code>regexp:</code>, or CIDR). Click \"Update Rule Subscriptions\" above to fetch/refresh."
+msgstr "URL daftar domain/IP teks biasa jarak jauh (satu entri per baris, mendukung <code>domain:</code>, <code>full:</code>, <code>keyword:</code>, <code>regexp:</code>, atau CIDR). Klik \"Perbarui Langganan Aturan\" di atas untuk mengambil/menyegarkan."
+
+msgid "Remove %s nodes"
+msgstr "Hapus %s node"
+
+msgid "Remove all nodes from subscriptions"
+msgstr "Hapus semua node dari langganan"
+
+msgid "Replaces removed allowInsecure in Xray 26.x for self-signed server certificates."
+msgstr "Menggantikan allowInsecure yang dihapus di Xray 26.x untuk sertifikat server yang ditandatangani sendiri."
+
+msgid "Reserved field bytes"
+msgstr "Byte bidang cadangan"
+
+msgid "Return virtual IPs instantly for matched proxy domains to reduce DNS latency. When enabled, matching firewall pool rules and sniffing routeOnly override are configured automatically."
+msgstr "Kembalikan IP virtual secara instan untuk domain proksi yang cocok guna mengurangi latensi DNS. Saat diaktifkan, aturan pool firewall yang cocok dan penimpaan sniffing routeOnly dikonfigurasi secara otomatis."
+
+msgid "Round Robin"
+msgstr "Round Robin"
+
+msgid "Routing Rules"
+msgstr "Aturan Perutean"
+
+msgid "Routing Settings"
+msgstr "Pengaturan Perutean"
+
+msgid "Routing rule"
+msgstr "Aturan perutean"
+
+msgid "Rule & Geo Lookup"
+msgstr "Pencarian Aturan & Geo"
+
+msgid "Rule label (optional)"
+msgstr "Label aturan (opsional)"
+
+msgid "Rule subscriptions updated: %d/%d succeeded"
+msgstr "Langganan aturan diperbarui: %d/%d berhasil"
+
+msgid "Run conntrack -F on reload so existing connections immediately follow updated rules."
+msgstr "Jalankan conntrack -F saat muat ulang agar koneksi yang ada segera mengikuti aturan yang diperbarui."
+
+msgid "Running Mode"
+msgstr "Mode Berjalan"
+
+msgid "Runtime Logs"
+msgstr "Log Runtime"
+
+msgid "SUoT version"
+msgstr "Versi SUoT"
+
+msgid "Salamander"
+msgstr "Salamander"
+
+msgid "Save current settings"
+msgstr "Simpan pengaturan saat ini"
+
+msgid "Save subscriptions settings"
+msgstr "Simpan pengaturan langganan"
+
+msgid "Select GeoIP categories (e.g. China (CN), Telegram, Private)."
+msgstr "Pilih kategori GeoIP (mis. China (CN), Telegram, Private)."
+
+msgid "Select GeoSite categories (e.g. China, GFW, AI, Google, Netflix, Ads). Unlisted tags can still be entered as <code>geosite:xxx</code> in Custom Domains below."
+msgstr "Pilih kategori GeoSite (mis. China, GFW, AI, Google, Netflix, Ads). Tag yang tidak terdaftar tetap dapat dimasukkan sebagai <code>geosite:xxx</code> di Domain Kustom di bawah."
+
+msgid "Select GeoSite categories handled by FakeDNS. Leave both GeoSite and Custom Domains empty to apply to all non-direct domains."
+msgstr "Pilih kategori GeoSite yang ditangani oleh FakeDNS. Biarkan GeoSite dan Domain Kustom kosong untuk diterapkan ke semua domain non-langsung."
+
+msgid "Shadowsocks"
+msgstr "Shadowsocks"
+
+msgid "Share link / QR code is not supported for this node type."
+msgstr "Tautan berbagi / kode QR tidak didukung untuk jenis node ini."
+
+msgid "Show QR (%s)"
+msgstr "Tampilkan QR (%s)"
+
+msgid "Skip DNS"
+msgstr "Lewati DNS"
+
+msgid "Sniffed Protocol"
+msgstr "Protokol Terdeteksi"
+
+msgid "Sniffed application protocol."
+msgstr "Protokol aplikasi yang terdeteksi."
+
+msgid "Socks"
+msgstr "Socks"
+
+msgid "Split TLS ClientHello packets via a companion freedom outbound to bypass DPI. Applies only to direct entry nodes."
+msgstr "Pisahkan paket TLS ClientHello melalui outbound freedom pendamping untuk melewati DPI. Hanya berlaku untuk node masuk langsung."
+
+msgid "Start"
+msgstr "Mulai"
+
+msgid "Static Hosts"
+msgstr "Host Statis"
+
+msgid "Static Lease"
+msgstr "Sewa Statis"
+
+msgid "Stop"
+msgstr "Hentikan"
+
+msgid "Sub (%s)"
+msgstr "Langganan (%s)"
+
+msgid "Subscription"
+msgstr "Langganan"
+
+msgid "Subscription QR"
+msgstr "QR Langganan"
+
+msgid "Subscription QR Codes"
+msgstr "Kode QR Langganan"
+
+msgid "Subscription Settings"
+msgstr "Pengaturan Langganan"
+
+msgid "Subscription URL-s"
+msgstr "URL Langganan"
+
+msgid "Successfully imported %s nodes of total %s."
+msgstr "Berhasil mengimpor %s node dari total %s."
+
+msgid "Support Hysteria2, Shadowsocks, Trojan, v2rayN (VMess), and XTLS (VLESS / XHTTP) share links."
+msgstr "Mendukung tautan berbagi Hysteria2, Shadowsocks, Trojan, v2rayN (VMess), dan XTLS (VLESS / XHTTP)."
+
+msgid "Support Hysteria2, Shadowsocks, Trojan, v2rayN (VMess), and XTLS (VLESS / XHTTP) subscription links."
+msgstr "Mendukung tautan langganan Hysteria2, Shadowsocks, Trojan, v2rayN (VMess), dan XTLS (VLESS / XHTTP)."
+
+msgid "Supports domain suffix (e.g. <code>google.com</code>), <code>full:</code>, <code>keyword:</code>, <code>regexp:</code>, or extra <code>geosite:</code> tags."
+msgstr "Mendukung akhiran domain (mis. <code>google.com</code>), <code>full:</code>, <code>keyword:</code>, <code>regexp:</code>, atau tag <code>geosite:</code> tambahan."
+
+msgid "Switch"
+msgstr "Alihkan"
+
+msgid "TCP"
+msgstr "TCP"
+
+msgid "TCP + UDP (Default)"
+msgstr "TCP + UDP (Bawaan)"
+
+msgid "TCP Only (UDP Direct in Kernel)"
+msgstr "Hanya TCP (UDP Langsung di Kernel)"
+
+msgid "TCP fast open"
+msgstr "TCP fast open"
+
+msgid "TCP-only keeps all UDP in kernel (ideal for NAT-sensitive gaming consoles and P2P) while DNS hijack still works."
+msgstr "Hanya TCP mempertahankan semua UDP di kernel (ideal untuk konsol gim dan P2P yang sensitif terhadap NAT) sementara pembajakan DNS tetap berfungsi."
+
+msgid "TCPing"
+msgstr "TCPing"
+
+msgid "TLS"
+msgstr "TLS"
+
+msgid "TLS ALPN"
+msgstr "TLS ALPN"
+
+msgid "TLS Fragment (Anti-DPI)"
+msgstr "Fragmentasi TLS (Anti-DPI)"
+
+msgid "TLS SNI"
+msgstr "TLS SNI"
+
+msgid "Tag names inside the local <code>.dat</code> file (e.g. <code>cn</code> or <code>geosite:ads</code>). Used only when Local Rule File ends with <code>.dat</code>."
+msgstr "Nama tag di dalam berkas <code>.dat</code> lokal (mis. <code>cn</code> atau <code>geosite:ads</code>). Hanya digunakan jika Berkas Aturan Lokal berakhiran <code>.dat</code>."
+
+msgid "Target"
+msgstr "Target"
+
+msgid "Target IP / CIDR"
+msgstr "IP / CIDR Target"
+
+msgid "Target Port"
+msgstr "Port Target"
+
+msgid "Target Region Domains"
+msgstr "Domain Wilayah Target"
+
+msgid "Target Region IPs"
+msgstr "IP Wilayah Target"
+
+msgid "Target outbound or action."
+msgstr "Outbound target atau tindakan."
+
+msgid "Test"
+msgstr "Uji"
+
+msgid "Test All"
+msgstr "Uji Semua"
+
+msgid "Test All (TCPing)"
+msgstr "Uji Semua (TCPing)"
+
+msgid "The elliptic curves that will be used in an ECDHE handshake, in preference order. If empty, the default will be used."
+msgstr "Kurva eliptik yang akan digunakan dalam jabat tangan ECDHE, berdasarkan urutan preferensi. Jika kosong, nilai bawaan akan digunakan."
+
+msgid "The maximum TLS version that is acceptable."
+msgstr "Versi TLS maksimum yang dapat diterima."
+
+msgid "The minimum TLS version that is acceptable."
+msgstr "Versi TLS minimum yang dapat diterima."
+
+msgid "Timeout"
+msgstr "Batas waktu"
+
+msgid "Too long for QR"
+msgstr "Terlalu panjang untuk QR"
+
+msgid "Transparent Proxy Protocol"
+msgstr "Protokol Proksi Transparan"
+
+msgid "Transport"
+msgstr "Transpor"
+
+msgid "Trojan"
+msgstr "Trojan"
+
+msgid "Type"
+msgstr "Jenis"
+
+msgid "UDP"
+msgstr "UDP"
+
+msgid "UDP over TCP"
+msgstr "UDP over TCP"
+
+msgid "URLTest"
+msgstr "URLTest"
+
+msgid "UUID"
+msgstr "UUID"
+
+msgid "Unchecked (default): domestic IP/domain rules still go Direct while proxy traffic uses this node. Checked: route all non-LAN traffic through this node."
+msgstr "Tidak dicentang (bawaan): aturan IP/domain domestik tetap berjalan Langsung sementara lalu lintas proksi menggunakan node ini. Dicentang: rutekan semua lalu lintas non-LAN melalui node ini."
+
+msgid "Unknown error: %s"
+msgstr "Kesalahan tidak diketahui: %s"
+
+msgid "Unmatched Fallback"
+msgstr "Fallback Tidak Cocok"
+
+msgid "Unsupported fingerprint!"
+msgstr "Sidik jari tidak didukung!"
+
+msgid "Update"
+msgstr "Perbarui"
+
+msgid "Update %s subscriptions"
+msgstr "Perbarui %s langganan"
+
+msgid "Update Rule Subscriptions"
+msgstr "Perbarui Langganan Aturan"
+
+msgid "Update failed"
+msgstr "Pembaruan gagal"
+
+msgid "Update nodes from subscriptions"
+msgstr "Perbarui node dari langganan"
+
+msgid "Update subscriptions via proxy."
+msgstr "Perbarui langganan melalui proksi."
+
+msgid "Update time"
+msgstr "Waktu pembaruan"
+
+msgid "Update via proxy"
+msgstr "Perbarui melalui proksi"
+
+msgid "Updating rule subscriptions..."
+msgstr "Memperbarui langganan aturan..."
+
+msgid "Used to verify the hostname on the returned certificates."
+msgstr "Digunakan untuk memverifikasi nama host pada sertifikat yang dikembalikan."
+
+msgid "User-Agent"
+msgstr "User-Agent"
+
+msgid "Username"
+msgstr "Nama pengguna"
+
+msgid "Uses your saved Routing & DNS settings."
+msgstr "Menggunakan pengaturan Perutean & DNS Anda yang tersimpan."
+
+msgid "VLESS"
+msgstr "VLESS"
+
+msgid "VMess"
+msgstr "VMess"
+
+msgid "Verify Peer Cert By Name"
+msgstr "Verifikasi Sertifikat Peer Menurut Nama"
+
+msgid "Warn"
+msgstr "Peringatan"
+
+msgid "WebSocket"
+msgstr "WebSocket"
+
+msgid "When using Direct DNS, verify returned IPs belong to the expected region GeoIP + LAN (private); otherwise fall back to Proxy DNS."
+msgstr "Saat menggunakan Direct DNS, verifikasi IP yang dikembalikan termasuk dalam GeoIP wilayah yang diharapkan + LAN (privat); jika tidak, beralih ke Proxy DNS."
+
+msgid "Whitelist mode"
+msgstr "Mode daftar putih"
+
+msgid "WireGuard"
+msgstr "WireGuard"
+
+msgid "WireGuard peer public key."
+msgstr "Kunci publik peer WireGuard."
+
+msgid "WireGuard pre-shared key."
+msgstr "Kunci pra-berbagi WireGuard."
+
+msgid "WireGuard requires base64-encoded private keys."
+msgstr "WireGuard memerlukan kunci privat berenkode base64."
+
+msgid "XHTTP"
+msgstr "XHTTP"
+
+msgid "XHTTP extra JSON"
+msgstr "JSON ekstra XHTTP"
+
+msgid "XHTTP mode"
+msgstr "Mode XHTTP"
+
+msgid "Xray"
+msgstr "Xray"
+
+msgid "Xray ECH configuration string (<code>echConfigList</code>)."
+msgstr "String konfigurasi ECH Xray (<code>echConfigList</code>)."
+
+msgid "Xray client log"
+msgstr "Log klien Xray"
+
+msgid "Xray mux concurrency (default: 8)."
+msgstr "Konkurensi mux Xray (bawaan: 8)."
+
+msgid "Xudp (Xray-core)"
+msgstr "Xudp (Xray-core)"
+
+msgid "Yandex DNS UDP (77.88.8.8 · Domestic / ECS)"
+msgstr "Yandex DNS UDP (77.88.8.8 · Domestik / ECS)"
+
+msgid "Your %s was successfully uploaded. Size: %sB."
+msgstr "%s Anda berhasil diunggah. Ukuran: %sB."
+
+msgid "Your Proxy Nodes, Subscriptions, and Access Control settings will be preserved."
+msgstr "Node Proksi, Langganan, dan pengaturan Kontrol Akses Anda akan dipertahankan."
+
+msgid "auto"
+msgstr "otomatis"
+
+msgid "busy"
+msgstr "sibuk"
+
+msgid "default"
+msgstr "bawaan"
+
+msgid "e.g. https://www.google.com/ or 114.114.114.114"
+msgstr "mis. https://www.google.com/ atau 114.114.114.114"
+
+msgid "failed"
+msgstr "gagal"
+
+msgid "gRPC"
+msgstr "gRPC"
+
+msgid "gRPC permit without stream"
+msgstr "gRPC izinkan tanpa stream"
+
+msgid "gRPC service name"
+msgstr "Nama layanan gRPC"
+
+msgid "latest"
+msgstr "terbaru"
+
+msgid "no record / timeout"
+msgstr "tidak ada catatan / habis waktu"
+
+msgid "non-empty value"
+msgstr "nilai tidak kosong"
+
+msgid "none"
+msgstr "tidak ada"
+
+msgid "not found"
+msgstr "tidak ditemukan"
+
+msgid "packet-up"
+msgstr "packet-up"
+
+msgid "stream-one"
+msgstr "stream-one"
+
+msgid "stream-up"
+msgstr "stream-up"
+
+msgid "timeout"
+msgstr "habis waktu"
+
+msgid "uTLS fingerprint"
+msgstr "Sidik jari uTLS"
+
+msgid "uTLS provides ClientHello fingerprinting resistance (required for REALITY)."
+msgstr "uTLS memberikan ketahanan sidik jari ClientHello (diperlukan untuk REALITY)."
+
+msgid "unavailable"
+msgstr "tidak tersedia"
+
+msgid "unique UCI identifier"
+msgstr "pengidentifikasi UCI unik"
+
+msgid "unique value"
+msgstr "nilai unik"
+
+msgid "updating..."
+msgstr "memperbarui..."
+
+msgid "v1"
+msgstr "v1"
+
+msgid "v2"
+msgstr "v2"
+
+msgid "valid JSON"
+msgstr "JSON valid"
+
+msgid "valid URL"
+msgstr "URL valid"
+
+msgid "valid base64 key with %d characters"
+msgstr "kunci base64 valid dengan %d karakter"
+
+msgid "valid port range (port1:port2)"
+msgstr "rentang port valid (port1:port2)"
+
+msgid "valid uuid"
+msgstr "uuid valid"
+
+msgid "Routing & IP Lookup"
+msgstr "Pencarian Rute & IP"
+
+msgid "Match Rules"
+msgstr "Cocokkan Aturan"
+
+msgid "Direct DNS Lookup"
+msgstr "Cek IP DNS Langsung"
+
+msgid "Proxy DNS Lookup"
+msgstr "Cek IP DNS Proksi"
+
+msgid "Input is already an IP address"
+msgstr "Input sudah berupa alamat IP"
+
+msgid "Transparent Proxy"
+msgstr "Proksi Transparan"
+
+msgid "GeoData missing — update GeoIP & GeoSite below to enable Region Settings"
+msgstr "GeoData tidak ditemukan — perbarui GeoIP & GeoSite di bawah untuk mengaktifkan Pengaturan Wilayah"
+
+msgid "Proxy & Node Options"
+msgstr "Opsi Node & Proksi"
+
+msgid "GeoData"
+msgstr "Data GeoData"

@@ -1,0 +1,1426 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgid "%s nodes removed"
+msgstr "Đã xóa %s nút"
+
+msgid "-- Custom / Select Region --"
+msgstr "-- Tùy chỉnh / Chọn khu vực --"
+
+msgid "-- None / Configure later --"
+msgstr "-- Không có / Cấu hình sau --"
+
+msgid "-- Select proxy node --"
+msgstr "-- Chọn nút proxy --"
+
+msgid "/etc/xroute/certs/..., /etc/acme/..., /etc/ssl/..."
+msgstr "/etc/xroute/certs/..., /etc/acme/..., /etc/ssl/..."
+
+msgid "Access Control"
+msgstr "Kiểm soát truy cập"
+
+msgid "Activate"
+msgstr "Kích hoạt"
+
+msgid "Active Node"
+msgstr "Nút đang hoạt động"
+
+msgid "Active: %s · %d NFT + %d Xray rules · %s · Fallback DNS: %s (%s)"
+msgstr "Đang hoạt động: %s · %d quy tắc NFT + %d quy tắc Xray · %s · DNS dự phòng: %s (%s)"
+
+msgid "AdGuard DoH (https://94.140.14.14/dns-query · Overseas / ECS)"
+msgstr "AdGuard DoH (https://94.140.14.14/dns-query · Nước ngoài / ECS)"
+
+msgid "AdGuard DoH (https://94.140.14.14/dns-query)"
+msgstr "AdGuard DoH (https://94.140.14.14/dns-query)"
+
+msgid "Add"
+msgstr "Thêm"
+
+msgid "Add a device rule"
+msgstr "Thêm quy tắc thiết bị"
+
+msgid "Add a node"
+msgstr "Thêm nút"
+
+msgid "Add a routing rule"
+msgstr "Thêm quy tắc định tuyến"
+
+msgid "Address"
+msgstr "Địa chỉ"
+
+msgid "Advanced Settings"
+msgstr "Cài đặt nâng cao"
+
+msgid "Aliyun DNS UDP (223.5.5.5 · Domestic / ECS)"
+msgstr "Aliyun DNS UDP (223.5.5.5 · Nội địa / ECS)"
+
+msgid "Aliyun DNS UDP (223.5.5.5 · ECS)"
+msgstr "Aliyun DNS UDP (223.5.5.5 · ECS)"
+
+msgid "Aliyun DoH (https://223.5.5.5/dns-query · Domestic / ECS)"
+msgstr "Aliyun DoH (https://223.5.5.5/dns-query · Nội địa / ECS)"
+
+msgid "Aliyun DoH (https://223.5.5.5/dns-query · ECS)"
+msgstr "Aliyun DoH (https://223.5.5.5/dns-query · ECS)"
+
+msgid "All (default)"
+msgstr "Tất cả (mặc định)"
+
+msgid "All non-LAN traffic is forwarded to the proxy server (config locked)."
+msgstr "Tất cả lưu lượng không thuộc LAN được chuyển tiếp đến máy chủ proxy (cấu hình đã khóa)."
+
+msgid "Allowed payload size appended as <code>?ed=</code> in Xray."
+msgstr "Kích thước tải trọng cho phép được nối thêm dưới dạng <code>?ed=</code> trong Xray."
+
+msgid "Alternative domain name to verify the server certificate against."
+msgstr "Tên miền thay thế dùng để xác minh chứng chỉ máy chủ."
+
+msgid "An error occurred during updating subscriptions: %s"
+msgstr "Đã xảy ra lỗi khi cập nhật đăng ký: %s"
+
+msgid "Anti-pollution DNS fallback"
+msgstr "DNS dự phòng chống nhiễm độc DNS"
+
+msgid "Apply"
+msgstr "Áp dụng"
+
+msgid "Attached to Direct DNS and Fallback DNS (Proxy DNS never sends ECS). Leave empty for auto WAN IPv4, enter a local ISP public IP behind NAT/CGNAT, or type \"off\" to disable."
+msgstr "Gắn vào Direct DNS và Fallback DNS (Proxy DNS không bao giờ gửi ECS). Để trống để tự động lấy IPv4 WAN, nhập IP công cộng của ISP cục bộ phía sau NAT/CGNAT, hoặc nhập \"off\" để tắt."
+
+msgid "Auto"
+msgstr "Tự động"
+
+msgid "Auto (Follow Fallback DNS)"
+msgstr "Tự động (Theo DNS dự phòng)"
+
+msgid "Auto (Follow Outbound)"
+msgstr "Tự động (Theo kết nối đi)"
+
+msgid "Auto (Use ISP WAN DNS)"
+msgstr "Tự động (Dùng DNS WAN của ISP)"
+
+msgid "Auto (WAN IPv4)"
+msgstr "Tự động (WAN IPv4)"
+
+msgid "Auto Flush Conntrack on Reload"
+msgstr "Tự động xóa Conntrack khi tải lại"
+
+msgid "Auto update"
+msgstr "Tự động cập nhật"
+
+msgid "Auto update subscriptions and geodata."
+msgstr "Tự động cập nhật đăng ký và dữ liệu địa lý (geodata)."
+
+msgid "BaiDu"
+msgstr "BaiDu"
+
+msgid "Baidu DNS UDP (180.76.76.76 · ECS)"
+msgstr "Baidu DNS UDP (180.76.76.76 · ECS)"
+
+msgid "Bind DHCP"
+msgstr "Gắn kết DHCP"
+
+msgid "Bind interface"
+msgstr "Gắn kết giao diện"
+
+msgid "BitTorrent"
+msgstr "BitTorrent"
+
+msgid "Blacklist mode"
+msgstr "Chế độ danh sách đen"
+
+msgid "Block Ads"
+msgstr "Chặn quảng cáo"
+
+msgid "Block Browser/iCloud Canary"
+msgstr "Chặn Canary của trình duyệt/iCloud"
+
+msgid "Block DoT/DoQ (853)"
+msgstr "Chặn DoT/DoQ (853)"
+
+msgid "Block Local DoH (443)"
+msgstr "Chặn DoH cục bộ (443)"
+
+msgid "Block QUIC (UDP 443)"
+msgstr "Chặn QUIC (UDP 443)"
+
+msgid "Both"
+msgstr "Cả hai"
+
+msgid "Bound"
+msgstr "Đã gắn kết"
+
+msgid "CIDR pool for FakeDNS IPv4 addresses."
+msgstr "Dải CIDR cho địa chỉ IPv4 FakeDNS."
+
+msgid "CIDR pool for FakeDNS IPv6 addresses."
+msgstr "Dải CIDR cho địa chỉ IPv6 FakeDNS."
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "Catch-all DNS for unmatched domains (carries ECS). Setting an overseas DNS (e.g. Google DoH / Quad9 ECS) acts as Whitelist mode (unmatched → Proxy); setting a domestic or ISP WAN DNS acts as Blacklist mode (unmatched → Direct)."
+msgstr "DNS mặc định cho các tên miền không khớp (có gửi ECS). Đặt DNS nước ngoài (ví dụ: Google DoH / Quad9 ECS) hoạt động như chế độ danh sách trắng (không khớp → Proxy); đặt DNS nội địa hoặc DNS WAN của ISP hoạt động như chế độ danh sách đen (không khớp → Trực tiếp)."
+
+msgid "Chain Proxy (Dialer Proxy)"
+msgstr "Proxy chuỗi (Dialer Proxy)"
+
+msgid "Cipher suites"
+msgstr "Bộ mã hóa"
+
+msgid "Clean log"
+msgstr "Xóa nhật ký"
+
+msgid "Click to refresh proxy exit IP"
+msgstr "Nhấp để làm mới IP đầu ra của proxy"
+
+msgid "Client Subnet (ECS)"
+msgstr "Mạng con máy khách (ECS)"
+
+msgid "Close"
+msgstr "Đóng"
+
+msgid "Cloudflare DoH (https://1.1.1.1/dns-query)"
+msgstr "Cloudflare DoH (https://1.1.1.1/dns-query)"
+
+msgid "Cloudflare UDP (1.1.1.1)"
+msgstr "Cloudflare UDP (1.1.1.1)"
+
+msgid "Collecting data..."
+msgstr "Đang thu thập dữ liệu..."
+
+msgid "Conntrack table flushed."
+msgstr "Đã xóa bảng conntrack."
+
+msgid "Controls whether devices below act as exceptions to proxy-all or as a whitelist of proxied devices."
+msgstr "Kiểm soát xem các thiết bị bên dưới là ngoại lệ của chế độ proxy tất cả hay là danh sách trắng các thiết bị được proxy."
+
+msgid "Copied!"
+msgstr "Đã sao chép!"
+
+msgid "Copy Link"
+msgstr "Sao chép liên kết"
+
+msgid "Current"
+msgstr "Hiện tại"
+
+msgid "Custom"
+msgstr "Tùy chỉnh"
+
+msgid "Custom Domains"
+msgstr "Tên miền tùy chỉnh"
+
+msgid "Custom Rule Subscription (URL)"
+msgstr "Đăng ký quy tắc tùy chỉnh (URL)"
+
+msgid "Custom domains handled by FakeDNS (e.g. <code>example.com</code>, <code>full:a.example.com</code>, <code>keyword:foo</code>, <code>regexp:...</code>)."
+msgstr "Các tên miền tùy chỉnh được xử lý bởi FakeDNS (ví dụ: <code>example.com</code>, <code>full:a.example.com</code>, <code>keyword:foo</code>, <code>regexp:...</code>)."
+
+msgid "DNS"
+msgstr "DNS"
+
+msgid "DNS & Transparent Proxy"
+msgstr "DNS & Proxy trong suốt"
+
+msgid "DNS Query Strategy"
+msgstr "Chiến lược truy vấn DNS"
+
+msgid "DNS Redirect"
+msgstr "Chuyển hướng DNS"
+
+msgid "DNS Settings"
+msgstr "Cài đặt DNS"
+
+msgid "DNS for direct domains and node hostnames. Carries ECS when enabled; leave empty to use the ISP WAN DNS automatically."
+msgstr "DNS cho các tên miền trực tiếp và tên máy chủ nút. Gửi kèm ECS khi được bật; để trống để tự động sử dụng DNS WAN của ISP."
+
+msgid "DNS for explicit proxy rules. Always routed through proxy with ECS strictly disabled to protect your real IP."
+msgstr "DNS cho các quy tắc proxy rõ ràng. Luôn được định tuyến qua proxy với ECS bị tắt hoàn toàn để bảo vệ IP thực của bạn."
+
+msgid "DNS resolver for domains matched by this Xray rule. Direct DNS and Fallback DNS carry ECS; Proxy DNS strictly never sends ECS."
+msgstr "Trình phân giải DNS cho các tên miền khớp với quy tắc Xray này. Direct DNS và Fallback DNS có gửi ECS; Proxy DNS tuyệt đối không bao giờ gửi ECS."
+
+msgid "DNS-Guard OK"
+msgstr "DNS-Guard OK"
+
+msgid "DNSPod DoH (https://1.12.12.12/dns-query · Domestic / ECS)"
+msgstr "DNSPod DoH (https://1.12.12.12/dns-query · Nội địa / ECS)"
+
+msgid "DNSPod DoH (https://1.12.12.12/dns-query · ECS)"
+msgstr "DNSPod DoH (https://1.12.12.12/dns-query · ECS)"
+
+msgid "DNSPod UDP (119.29.29.29 · Domestic / ECS)"
+msgstr "DNSPod UDP (119.29.29.29 · Nội địa / ECS)"
+
+msgid "DNSPod UDP (119.29.29.29 · ECS)"
+msgstr "DNSPod UDP (119.29.29.29 · ECS)"
+
+msgid "Debug"
+msgstr "Gỡ lỗi"
+
+msgid "Dedicated Outbound"
+msgstr "Kết nối đi chuyên dụng"
+
+msgid "Dedicated Proxy Node"
+msgstr "Nút proxy chuyên dụng"
+
+msgid "Default"
+msgstr "Mặc định"
+
+msgid "Default (Follow Routing Rules)"
+msgstr "Mặc định (Theo quy tắc định tuyến)"
+
+msgid "Default LAN policy"
+msgstr "Chính sách LAN mặc định"
+
+msgid "Default Nodes"
+msgstr "Nút mặc định"
+
+msgid "Default packet encoding"
+msgstr "Mã hóa gói tin mặc định"
+
+msgid "Device Name"
+msgstr "Tên thiết bị"
+
+msgid "Device rule"
+msgstr "Quy tắc thiết bị"
+
+msgid "Direct"
+msgstr "Trực tiếp"
+
+msgid "Direct (Bypass Proxy)"
+msgstr "Trực tiếp (Bỏ qua Proxy)"
+
+msgid "Direct DNS"
+msgstr "Direct DNS"
+
+msgid "Direct DNS (with ECS)"
+msgstr "Direct DNS (kèm ECS)"
+
+msgid "Direct DNS Resolution"
+msgstr "Phân giải Direct DNS"
+
+msgid "Direct Domains"
+msgstr "Tên miền trực tiếp"
+
+msgid "Direct IPs"
+msgstr "IP trực tiếp"
+
+msgid "Disable"
+msgstr "Tắt"
+
+msgid "Disable on bypass-router setups if you only want to proxy LAN clients."
+msgstr "Tắt trên thiết lập bộ định tuyến phụ (bypass-router) nếu bạn chỉ muốn proxy các máy khách LAN."
+
+msgid "Disabled (Primary node only)"
+msgstr "Đã tắt (Chỉ dùng nút chính)"
+
+msgid "Download GeoIP first to enable Region Settings"
+msgstr "Tải xuống GeoIP trước để bật Cài đặt khu vực"
+
+msgid "Drop/keep nodes that contain the specific keywords. <a target=\"_blank\" href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions\">Regex</a> is supported."
+msgstr "Loại bỏ/giữ lại các nút chứa từ khóa cụ thể. Hỗ trợ <a target=\"_blank\" href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions\">Regex</a>."
+
+msgid "Drop/keep specific nodes from subscriptions."
+msgstr "Loại bỏ/giữ lại các nút cụ thể từ đăng ký."
+
+msgid "ECH (Encrypted Client Hello) is a TLS extension that allows a client to encrypt the first part of its ClientHello message."
+msgstr "ECH (Encrypted Client Hello) là phần mở rộng TLS cho phép máy khách mã hóa phần đầu của thông điệp ClientHello."
+
+msgid "ECH config list"
+msgstr "Danh sách cấu hình ECH"
+
+msgid "Early data"
+msgstr "Dữ liệu sớm (Early data)"
+
+msgid "Enable"
+msgstr "Bật"
+
+msgid "Enable ECH"
+msgstr "Bật ECH"
+
+msgid "Enable Static Hosts"
+msgstr "Bật Static Hosts"
+
+msgid "Enable the SUoT protocol for Shadowsocks. Conflict with multiplex."
+msgstr "Bật giao thức SUoT cho Shadowsocks. Xung đột với Multiplex."
+
+msgid "Enable transparent proxy"
+msgstr "Bật proxy trong suốt"
+
+msgid "Encrypt method"
+msgstr "Phương thức mã hóa"
+
+msgid "Engine"
+msgstr "Công cụ"
+
+msgid "Error"
+msgstr "Lỗi"
+
+msgid "Exit IP"
+msgstr "IP đầu ra"
+
+msgid "Expected GeoIP (Fallback)"
+msgstr "GeoIP kỳ vọng (Dự phòng)"
+
+msgid "Expecting: %s"
+msgstr "Giá trị hợp lệ: %s"
+
+msgid "Expecting: empty (ISP WAN DNS) or valid DNS server (IP, IP:port, tcp://, https://)"
+msgstr "Giá trị hợp lệ: để trống (DNS WAN của ISP) hoặc máy chủ DNS hợp lệ (IP, IP:port, tcp://, https://)"
+
+msgid "Expecting: empty (auto), \"off\", or valid IPv4/IPv6 address"
+msgstr "Giá trị hợp lệ: để trống (tự động), \"off\", hoặc địa chỉ IPv4/IPv6 hợp lệ"
+
+msgid "Expecting: empty or valid DNS server (IP, IP:port, tcp://, https://)"
+msgstr "Giá trị hợp lệ: để trống hoặc máy chủ DNS hợp lệ (IP, IP:port, tcp://, https://)"
+
+msgid "Expecting: valid DNS server (IP, IP:port, tcp://, or https://)"
+msgstr "Giá trị hợp lệ: máy chủ DNS hợp lệ (IP, IP:port, tcp://, hoặc https://)"
+
+msgid "Expecting: valid MAC or IP/CIDR"
+msgstr "Giá trị hợp lệ: MAC hoặc IP/CIDR hợp lệ"
+
+msgid "Expecting: valid http:// or https:// URL"
+msgstr "Giá trị hợp lệ: URL http:// hoặc https:// hợp lệ"
+
+msgid "Expecting: valid port or range (e.g. 443 or 8000-9000)"
+msgstr "Giá trị hợp lệ: cổng hoặc dải cổng hợp lệ (ví dụ: 443 hoặc 8000-9000)"
+
+msgid "Failed"
+msgstr "Thất bại"
+
+msgid "Failed to flush conntrack: %s"
+msgstr "Xóa conntrack thất bại: %s"
+
+msgid "Failed to load preset parameters."
+msgstr "Tải tham số cài đặt sẵn thất bại."
+
+msgid "Failed to switch active node."
+msgstr "Chuyển nút đang hoạt động thất bại."
+
+msgid "Failed to switch mode."
+msgstr "Chuyển chế độ thất bại."
+
+msgid "Failed to upload %s, error: %s."
+msgstr "Tải lên %s thất bại, lỗi: %s."
+
+msgid "FakeDNS"
+msgstr "FakeDNS"
+
+msgid "FakeDNS Custom Domains"
+msgstr "Tên miền tùy chỉnh FakeDNS"
+
+msgid "FakeDNS GeoSite"
+msgstr "GeoSite FakeDNS"
+
+msgid "Fallback"
+msgstr "Dự phòng"
+
+msgid "Fallback DNS"
+msgstr "DNS dự phòng"
+
+msgid "Fallback DNS (ECS)"
+msgstr "DNS dự phòng (ECS)"
+
+msgid "Fallback DNS (with ECS)"
+msgstr "DNS dự phòng (kèm ECS)"
+
+msgid "Fallback DNS Server (with ECS)"
+msgstr "Máy chủ DNS dự phòng (kèm ECS)"
+
+msgid "Filter keywords"
+msgstr "Từ khóa lọc"
+
+msgid "Filter nodes"
+msgstr "Lọc nút"
+
+msgid "Filter nodes by name / address..."
+msgstr "Lọc nút theo tên / địa chỉ..."
+
+msgid "Flow"
+msgstr "Luồng (Flow)"
+
+msgid "Flush CT"
+msgstr "Xóa CT"
+
+msgid "Flush kernel conntrack table so existing connections immediately follow updated rules"
+msgstr "Xóa bảng conntrack của nhân hệ điều hành để các kết nối hiện có tuân theo quy tắc mới ngay lập tức"
+
+msgid "Force IPv4 on proxy DNS while keeping dual-stack on direct DNS (for IPv4-only proxy nodes)."
+msgstr "Bắt buộc dùng IPv4 cho Proxy DNS trong khi giữ song song hai ngăn xếp (dual-stack) cho Direct DNS (dành cho các nút proxy chỉ hỗ trợ IPv4)."
+
+msgid "Force outbound traffic through a specific WAN interface (for multi-WAN). Leave empty for auto."
+msgstr "Bắt buộc lưu lượng đi qua một giao diện WAN cụ thể (cho cấu hình đa WAN). Để trống để tự động."
+
+msgid "Forced Global (No GeoData)"
+msgstr "Bắt buộc Toàn cục (Không có GeoData)"
+
+msgid "Fragment interval (ms)"
+msgstr "Khoảng thời gian phân mảnh (ms)"
+
+msgid "Fragment length"
+msgstr "Độ dài phân mảnh"
+
+msgid "Fragment packets"
+msgstr "Phân mảnh gói tin"
+
+msgid "Gemini"
+msgstr "Gemini"
+
+msgid "Geo"
+msgstr "Geo"
+
+msgid "GeoData ready — automatically switched to region: %s"
+msgstr "GeoData đã sẵn sàng — đã tự động chuyển sang khu vực: %s"
+
+msgid "GeoIP"
+msgstr "GeoIP"
+
+msgid "GeoIP country tags accepted from Direct DNS (e.g. cn, ir, ru, tr, tm, id, vn). Defaults to cn if left empty."
+msgstr "Các thẻ quốc gia GeoIP được chấp nhận từ Direct DNS (ví dụ: cn, ir, ru, tr, tm, id, vn). Mặc định là cn nếu để trống."
+
+msgid "GeoIP or GeoSite files are missing, so immutable Global Mode is enforced and routing & DNS settings cannot be saved. Update GeoIP & GeoSite on the Home page to unlock Proxy Mode."
+msgstr "Thiếu tệp GeoIP hoặc GeoSite, vì vậy chế độ Toàn cục bất biến được áp dụng bắt buộc và không thể lưu cài đặt định tuyến & DNS. Cập nhật GeoIP & GeoSite tại trang Chủ để mở khóa Chế độ Proxy."
+
+msgid "GeoIP/GeoSite missing — Global Mode is enforced. Update GeoIP & GeoSite below to unlock Proxy Mode."
+msgstr "Thiếu GeoIP/GeoSite — Chế độ Toàn cục được áp dụng bắt buộc. Cập nhật GeoIP & GeoSite bên dưới để mở khóa Chế độ Proxy."
+
+msgid "GeoSite"
+msgstr "GeoSite"
+
+msgid "Global"
+msgstr "Toàn cục"
+
+msgid "Global Mode"
+msgstr "Chế độ Toàn cục"
+
+msgid "Global Mode is active: all non-LAN traffic and DNS queries use an immutable built-in configuration. Switch to Proxy Mode or select a region on the Home page to inspect and edit routing rules."
+msgstr "Chế độ Toàn cục đang hoạt động: tất cả lưu lượng không thuộc LAN và truy vấn DNS sử dụng cấu hình tích hợp bất biến. Chuyển sang Chế độ Proxy hoặc chọn khu vực tại trang Chủ để xem và chỉnh sửa quy tắc định tuyến."
+
+msgid "Global Proxy (Skip Direct Rules)"
+msgstr "Proxy toàn cục (Bỏ qua quy tắc trực tiếp)"
+
+msgid "Google"
+msgstr "Google"
+
+msgid "Google DoH (https://8.8.8.8/dns-query · Overseas / ECS)"
+msgstr "Google DoH (https://8.8.8.8/dns-query · Nước ngoài / ECS)"
+
+msgid "Google DoH (https://8.8.8.8/dns-query)"
+msgstr "Google DoH (https://8.8.8.8/dns-query)"
+
+msgid "Google UDP (8.8.8.8)"
+msgstr "Google UDP (8.8.8.8)"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "HTTPUpgrade"
+msgstr "HTTPUpgrade"
+
+msgid "Home"
+msgstr "Trang chủ"
+
+msgid "XRoute"
+msgstr "XRoute"
+
+msgid "XRoute log"
+msgstr "Nhật ký XRoute"
+
+msgid "Hop interval"
+msgstr "Khoảng thời gian nhảy cổng"
+
+msgid "Hopping port"
+msgstr "Cổng nhảy"
+
+msgid "Host"
+msgstr "Máy chủ (Host)"
+
+msgid "Hysteria2"
+msgstr "Hysteria2"
+
+msgid "IPv4 Pool"
+msgstr "Dải IPv4"
+
+msgid "IPv4 only"
+msgstr "Chỉ IPv4"
+
+msgid "IPv6 Pool"
+msgstr "Dải IPv6"
+
+msgid "IPv6 only"
+msgstr "Chỉ IPv6"
+
+msgid "IPv6 support"
+msgstr "Hỗ trợ IPv6"
+
+msgid "ISP WAN DNS"
+msgstr "DNS WAN của ISP"
+
+msgid "ISP WAN DNS (Domestic / Direct)"
+msgstr "DNS WAN của ISP (Nội địa / Trực tiếp)"
+
+msgid "ISP WAN DNS (ECS)"
+msgstr "DNS WAN của ISP (ECS)"
+
+msgid "ISP WAN DNS (with ECS)"
+msgstr "DNS WAN của ISP (kèm ECS)"
+
+msgid "Idle timeout"
+msgstr "Thời gian chờ nhàn rỗi"
+
+msgid "If enabled, the client transport sends keepalive pings even with no active connections."
+msgstr "Nếu được bật, lớp truyền tải máy khách sẽ gửi ping duy trì kết nối ngay cả khi không có kết nối nào đang hoạt động."
+
+msgid "Import"
+msgstr "Nhập"
+
+msgid "Import share links"
+msgstr "Nhập liên kết chia sẻ"
+
+msgid "In seconds."
+msgstr "Tính bằng giây."
+
+msgid "In seconds. Disabled by default."
+msgstr "Tính bằng giây. Mặc định tắt."
+
+msgid "Info"
+msgstr "Thông tin"
+
+msgid "Interfaces & Default Policy"
+msgstr "Giao diện & Chính sách mặc định"
+
+msgid "LAN & Private"
+msgstr "LAN & Riêng tư"
+
+msgid "LAN Device Control"
+msgstr "Kiểm soát thiết bị LAN"
+
+msgid "LAN interfaces to intercept (e.g. select br-lan only to exclude guest Wi-Fi). Leave empty for all."
+msgstr "Các giao diện LAN cần chặn bắt lưu lượng (ví dụ: chỉ chọn br-lan để loại trừ Wi-Fi khách). Để trống để chọn tất cả."
+
+msgid "Label"
+msgstr "Nhãn"
+
+msgid "Latency Test"
+msgstr "Kiểm tra độ trễ"
+
+msgid "Least Ping (Auto fastest)"
+msgstr "Độ trễ thấp nhất (Tự động nhanh nhất)"
+
+msgid "Link is too long for QR code; please copy below."
+msgstr "Liên kết quá dài để tạo mã QR; vui lòng sao chép bên dưới."
+
+msgid "List of IP (v4 or v6) addresses prefixes to be assigned to the interface."
+msgstr "Danh sách tiền tố địa chỉ IP (v4 hoặc v6) được gán cho giao diện."
+
+msgid "List of supported application level protocols, in order of preference."
+msgstr "Danh sách các giao thức tầng ứng dụng được hỗ trợ, theo thứ tự ưu tiên."
+
+msgid "Listen interfaces"
+msgstr "Giao diện lắng nghe"
+
+msgid "Load & Apply Now"
+msgstr "Tải & Áp dụng ngay"
+
+msgid "Load Parameters Only"
+msgstr "Chỉ tải tham số"
+
+msgid "Load balancing"
+msgstr "Cân bằng tải"
+
+msgid "Load preset"
+msgstr "Tải cấu hình mẫu"
+
+msgid "Loading this preset will populate visible parameters in Routing Settings, Routing Nodes (Main), Routing Rules, DNS Settings, DNS Servers, and DNS Rules so every option can be freely edited."
+msgstr "Việc tải cấu hình mẫu này sẽ điền các tham số hiển thị trong Cài đặt định tuyến, Nút định tuyến (Chính), Quy tắc định tuyến, Cài đặt DNS, Máy chủ DNS và Quy tắc DNS để bạn có thể tự do chỉnh sửa mọi tùy chọn."
+
+msgid "Local .dat Tags"
+msgstr "Thẻ .dat cục bộ"
+
+msgid "Local Rule File"
+msgstr "Tệp quy tắc cục bộ"
+
+msgid "Local address"
+msgstr "Địa chỉ cục bộ"
+
+msgid "Log file does not exist."
+msgstr "Tệp nhật ký không tồn tại."
+
+msgid "Log is empty."
+msgstr "Nhật ký trống."
+
+msgid "Lookup"
+msgstr "Tra cứu"
+
+msgid "Lookup failed"
+msgstr "Tra cứu thất bại"
+
+msgid "Low RAM (%d MB): recommend setting GOMEMLIMIT (e.g. 48MiB) in Routing → Advanced."
+msgstr "RAM thấp (%d MB): khuyến nghị thiết lập GOMEMLIMIT (ví dụ: 48MiB) trong Định tuyến → Nâng cao."
+
+msgid "MAC / IP"
+msgstr "MAC / IP"
+
+msgid "MTU"
+msgstr "MTU"
+
+msgid "Main Proxy"
+msgstr "Proxy chính"
+
+msgid "Match"
+msgstr "Khớp"
+
+msgid "Match destination IPv4/IPv6 addresses or CIDR subnets (e.g. 1.1.1.1, 149.154.160.0/20)."
+msgstr "Khớp địa chỉ IPv4/IPv6 đích hoặc mạng con CIDR (ví dụ: 1.1.1.1, 149.154.160.0/20)."
+
+msgid "Match destination port or range (e.g. 443, 80, 0-65535)."
+msgstr "Khớp cổng đích hoặc dải cổng (ví dụ: 443, 80, 0-65535)."
+
+msgid "Matched rules"
+msgstr "Quy tắc đã khớp"
+
+msgid "Max download speed"
+msgstr "Tốc độ tải xuống tối đa"
+
+msgid "Max download speed in Mbps."
+msgstr "Tốc độ tải xuống tối đa tính bằng Mbps."
+
+msgid "Max upload speed"
+msgstr "Tốc độ tải lên tối đa"
+
+msgid "Max upload speed in Mbps."
+msgstr "Tốc độ tải lên tối đa tính bằng Mbps."
+
+msgid "Maximum TLS version"
+msgstr "Phiên bản TLS tối đa"
+
+msgid "Maximum cached fake IP mappings (1 - 65535)."
+msgstr "Số ánh xạ IP giả được lưu đệm tối đa (1 - 65535)."
+
+msgid "Migrated Direct Domains"
+msgstr "Tên miền trực tiếp đã chuyển đổi"
+
+msgid "Migrated Proxy Domains"
+msgstr "Tên miền proxy đã chuyển đổi"
+
+msgid "Minimum TLS version"
+msgstr "Phiên bản TLS tối thiểu"
+
+msgid "Missing GeoIP/GeoSite files; update resources below first."
+msgstr "Thiếu tệp GeoIP/GeoSite; hãy cập nhật tài nguyên bên dưới trước."
+
+msgid "MultiPath TCP"
+msgstr "MultiPath TCP"
+
+msgid "Multiplex"
+msgstr "Multiplex"
+
+msgid "Mux concurrency"
+msgstr "Số luồng đồng thời Mux"
+
+msgid "NFT (Kernel)"
+msgstr "NFT (Nhân)"
+
+msgid "NFT handles IP/GeoIP, TCP/UDP protocol, and destination ports in kernel nftables with lowest overhead; Xray handles domains, GeoSite, DNS, and application protocols."
+msgstr "NFT xử lý IP/GeoIP, giao thức TCP/UDP và cổng đích trong nftables của nhân với mức tiêu hao thấp nhất; Xray xử lý tên miền, GeoSite, DNS và giao thức ứng dụng."
+
+msgid "NOT RUNNING"
+msgstr "KHÔNG HOẠT ĐỘNG"
+
+msgid "NOTE: Save current settings before updating subscriptions."
+msgstr "LƯU Ý: Lưu cài đặt hiện tại trước khi cập nhật đăng ký."
+
+msgid "Network"
+msgstr "Mạng"
+
+msgid "No custom rule subscription URLs configured."
+msgstr "Chưa cấu hình URL đăng ký quy tắc tùy chỉnh nào."
+
+msgid "No explicit rule matched (falls through to final rule)"
+msgstr "Không có quy tắc rõ ràng nào khớp (chuyển xuống quy tắc cuối cùng)"
+
+msgid "No subscription available"
+msgstr "Không có đăng ký nào khả dụng"
+
+msgid "No subscription node"
+msgstr "Không có nút đăng ký nào"
+
+msgid "No valid share link found."
+msgstr "Không tìm thấy liên kết chia sẻ hợp lệ."
+
+msgid "Node"
+msgstr "Nút"
+
+msgid "Nodes & Subscriptions"
+msgstr "Nút & Đăng ký"
+
+msgid "None"
+msgstr "Không có"
+
+msgid "None (Direct to WAN)"
+msgstr "Không có (Trực tiếp ra WAN)"
+
+msgid "Obfuscate password"
+msgstr "Mật khẩu làm xáo trộn"
+
+msgid "Obfuscate type"
+msgstr "Loại làm xáo trộn"
+
+msgid "One entry per line: <code>domain ip1 [ip2 ...]</code> (e.g. <code>nas.home 192.168.8.10</code> or <code>domain:ads.example.com #3</code>). Lines starting with <code>#</code> are ignored."
+msgstr "Mỗi dòng một mục: <code>domain ip1 [ip2 ...]</code> (ví dụ: <code>nas.home 192.168.8.10</code> hoặc <code>domain:ads.example.com #3</code>). Các dòng bắt đầu bằng <code>#</code> sẽ bị bỏ qua."
+
+msgid "Optional XHTTP <code>extra</code> object in JSON format."
+msgstr "Đối tượng <code>extra</code> tùy chọn của XHTTP ở định dạng JSON."
+
+msgid "Optional local plain-text rule file (<code>.list</code>/<code>.txt</code>) or GeoData file (<code>.dat</code>)."
+msgstr "Tệp quy tắc văn bản thuần cục bộ tùy chọn (<code>.list</code>/<code>.txt</code>) hoặc tệp GeoData (<code>.dat</code>)."
+
+msgid "Optional upstream transit node for multi-hop chaining. Cycles are automatically rejected."
+msgstr "Nút trung chuyển đầu nguồn tùy chọn để nối chuỗi đa chặng. Vòng lặp sẽ tự động bị từ chối."
+
+msgid "Packet encoding"
+msgstr "Mã hóa gói tin"
+
+msgid "Password"
+msgstr "Mật khẩu"
+
+msgid "Path"
+msgstr "Đường dẫn"
+
+msgid "Peer public key"
+msgstr "Khóa công khai của peer"
+
+msgid "Persistent keepalive interval"
+msgstr "Khoảng thời gian duy trì kết nối liên tục"
+
+msgid "Ping timeout"
+msgstr "Thời gian chờ ping"
+
+msgid "Pinned Peer Cert SHA256"
+msgstr "SHA256 chứng chỉ peer được ghim"
+
+msgid "Please select a region first."
+msgstr "Vui lòng chọn một khu vực trước."
+
+msgid "Policy"
+msgstr "Chính sách"
+
+msgid "Policy / Outbound"
+msgstr "Chính sách / Kết nối đi"
+
+msgid "Pool Size"
+msgstr "Kích thước vùng đệm"
+
+msgid "Port"
+msgstr "Cổng"
+
+msgid "Port hopping interval in seconds."
+msgstr "Khoảng thời gian nhảy cổng tính bằng giây."
+
+msgid "Pre-shared key"
+msgstr "Khóa chia sẻ trước"
+
+msgid "Prefer IPv4"
+msgstr "Ưu tiên IPv4"
+
+msgid "Prefer IPv6"
+msgstr "Ưu tiên IPv6"
+
+msgid "Primary proxy node"
+msgstr "Nút proxy chính"
+
+msgid "Private key"
+msgstr "Khóa riêng tư"
+
+msgid "Probe URL"
+msgstr "URL thăm dò"
+
+msgid "Probe interval (s)"
+msgstr "Chu kỳ thăm dò (giây)"
+
+msgid "Proxy"
+msgstr "Proxy"
+
+msgid "Proxy DNS (No ECS)"
+msgstr "Proxy DNS (Không ECS)"
+
+msgid "Proxy DNS IPs"
+msgstr "IP của Proxy DNS"
+
+msgid "Proxy DNS IPv4 Only (UseIPv4)"
+msgstr "Chỉ IPv4 cho Proxy DNS (UseIPv4)"
+
+msgid "Proxy DNS Resolution"
+msgstr "Phân giải Proxy DNS"
+
+msgid "Proxy Domains"
+msgstr "Tên miền Proxy"
+
+msgid "Proxy IPs"
+msgstr "IP Proxy"
+
+msgid "Proxy Mode"
+msgstr "Chế độ Proxy"
+
+msgid "Proxy Mode (GeoData required)"
+msgstr "Chế độ Proxy (Yêu cầu GeoData)"
+
+msgid "Proxy Router Local Traffic (OUTPUT)"
+msgstr "Proxy lưu lượng cục bộ của bộ định tuyến (OUTPUT)"
+
+msgid "Proxy Status"
+msgstr "Trạng thái Proxy"
+
+msgid "Proxy all devices (apply exceptions below)"
+msgstr "Proxy tất cả thiết bị (áp dụng ngoại lệ bên dưới)"
+
+msgid "Proxy all except listed (legacy)"
+msgstr "Proxy tất cả trừ danh sách (cũ)"
+
+msgid "Proxy nodes"
+msgstr "Các nút proxy"
+
+msgid "Proxy only devices listed below"
+msgstr "Chỉ proxy các thiết bị trong danh sách bên dưới"
+
+msgid "QR"
+msgstr "QR"
+
+msgid "QR Code"
+msgstr "Mã QR"
+
+msgid "QR Code / Share Link"
+msgstr "Mã QR / Liên kết chia sẻ"
+
+msgid "QUIC"
+msgstr "QUIC"
+
+msgid "Quad9 DoH (https://9.9.9.9/dns-query)"
+msgstr "Quad9 DoH (https://9.9.9.9/dns-query)"
+
+msgid "Quad9 ECS DoH (https://9.9.9.11/dns-query · Overseas / ECS)"
+msgstr "Quad9 ECS DoH (https://9.9.9.11/dns-query · Nước ngoài / ECS)"
+
+msgid "Quad9 UDP (9.9.9.9)"
+msgstr "Quad9 UDP (9.9.9.9)"
+
+msgid "Querying..."
+msgstr "Đang truy vấn..."
+
+msgid "RAW (TCP)"
+msgstr "RAW (TCP)"
+
+msgid "REALITY"
+msgstr "REALITY"
+
+msgid "REALITY public key"
+msgstr "Khóa công khai REALITY"
+
+msgid "REALITY short ID"
+msgstr "ID ngắn REALITY"
+
+msgid "RUNNING"
+msgstr "ĐANG CHẠY"
+
+msgid "Random"
+msgstr "Ngẫu nhiên"
+
+msgid "Redirect LAN TCP & UDP port 53 DNS queries to the router DNS server via firewall."
+msgstr "Chuyển hướng các truy vấn DNS cổng 53 TCP & UDP từ LAN đến máy chủ DNS của bộ định tuyến qua tường lửa."
+
+msgid "Refresh every %s seconds."
+msgstr "Làm mới mỗi %s giây."
+
+msgid "Region Settings"
+msgstr "Cài đặt khu vực"
+
+msgid "Reject"
+msgstr "Từ chối"
+
+msgid "Reject (Block WAN)"
+msgstr "Từ chối (Chặn WAN)"
+
+msgid "Reject (Block)"
+msgstr "Từ chối (Chặn)"
+
+msgid "Reject DNS (NXDOMAIN)"
+msgstr "Từ chối DNS (NXDOMAIN)"
+
+msgid "Reload"
+msgstr "Tải lại"
+
+msgid "Remote plain-text domain/IP list URLs (one entry per line, supports <code>domain:</code>, <code>full:</code>, <code>keyword:</code>, <code>regexp:</code>, or CIDR). Click \"Update Rule Subscriptions\" above to fetch/refresh."
+msgstr "URL danh sách tên miền/IP văn bản thuần từ xa (mỗi dòng một mục, hỗ trợ <code>domain:</code>, <code>full:</code>, <code>keyword:</code>, <code>regexp:</code>, hoặc CIDR). Nhấp \"Cập nhật đăng ký quy tắc\" ở trên để tải/làm mới."
+
+msgid "Remove %s nodes"
+msgstr "Xóa %s nút"
+
+msgid "Remove all nodes from subscriptions"
+msgstr "Xóa tất cả nút từ đăng ký"
+
+msgid "Replaces removed allowInsecure in Xray 26.x for self-signed server certificates."
+msgstr "Thay thế tùy chọn allowInsecure đã bị loại bỏ trong Xray 26.x cho chứng chỉ máy chủ tự ký."
+
+msgid "Reserved field bytes"
+msgstr "Các byte trường dự trữ"
+
+msgid "Return virtual IPs instantly for matched proxy domains to reduce DNS latency. When enabled, matching firewall pool rules and sniffing routeOnly override are configured automatically."
+msgstr "Trả về ngay IP ảo cho các tên miền proxy khớp quy tắc để giảm độ trễ DNS. Khi bật, các quy tắc dải địa chỉ tường lửa và ghi đè sniffing routeOnly tương ứng sẽ tự động được cấu hình."
+
+msgid "Round Robin"
+msgstr "Xoay vòng (Round Robin)"
+
+msgid "Routing Rules"
+msgstr "Quy tắc định tuyến"
+
+msgid "Routing Settings"
+msgstr "Cài đặt định tuyến"
+
+msgid "Routing rule"
+msgstr "Quy tắc định tuyến"
+
+msgid "Rule & Geo Lookup"
+msgstr "Tra cứu quy tắc & Geo"
+
+msgid "Rule label (optional)"
+msgstr "Nhãn quy tắc (tùy chọn)"
+
+msgid "Rule subscriptions updated: %d/%d succeeded"
+msgstr "Đã cập nhật đăng ký quy tắc: %d/%d thành công"
+
+msgid "Run conntrack -F on reload so existing connections immediately follow updated rules."
+msgstr "Chạy conntrack -F khi tải lại để các kết nối hiện có tuân theo quy tắc mới ngay lập tức."
+
+msgid "Running Mode"
+msgstr "Chế độ chạy"
+
+msgid "Runtime Logs"
+msgstr "Nhật ký vận hành"
+
+msgid "SUoT version"
+msgstr "Phiên bản SUoT"
+
+msgid "Salamander"
+msgstr "Salamander"
+
+msgid "Save current settings"
+msgstr "Lưu cài đặt hiện tại"
+
+msgid "Save subscriptions settings"
+msgstr "Lưu cài đặt đăng ký"
+
+msgid "Select GeoIP categories (e.g. China (CN), Telegram, Private)."
+msgstr "Chọn danh mục GeoIP (ví dụ: China (CN), Telegram, Private)."
+
+msgid "Select GeoSite categories (e.g. China, GFW, AI, Google, Netflix, Ads). Unlisted tags can still be entered as <code>geosite:xxx</code> in Custom Domains below."
+msgstr "Chọn danh mục GeoSite (ví dụ: China, GFW, AI, Google, Netflix, Ads). Các thẻ không có trong danh sách vẫn có thể nhập dưới dạng <code>geosite:xxx</code> trong Tên miền tùy chỉnh bên dưới."
+
+msgid "Select GeoSite categories handled by FakeDNS. Leave both GeoSite and Custom Domains empty to apply to all non-direct domains."
+msgstr "Chọn danh mục GeoSite được xử lý bởi FakeDNS. Để trống cả GeoSite và Tên miền tùy chỉnh để áp dụng cho tất cả tên miền không trực tiếp."
+
+msgid "Shadowsocks"
+msgstr "Shadowsocks"
+
+msgid "Share link / QR code is not supported for this node type."
+msgstr "Liên kết chia sẻ / mã QR không được hỗ trợ cho loại nút này."
+
+msgid "Show QR (%s)"
+msgstr "Hiện QR (%s)"
+
+msgid "Skip DNS"
+msgstr "Bỏ qua DNS"
+
+msgid "Sniffed Protocol"
+msgstr "Giao thức đã dò (Sniffed)"
+
+msgid "Sniffed application protocol."
+msgstr "Giao thức ứng dụng đã được dò."
+
+msgid "Socks"
+msgstr "Socks"
+
+msgid "Split TLS ClientHello packets via a companion freedom outbound to bypass DPI. Applies only to direct entry nodes."
+msgstr "Tách các gói TLS ClientHello qua kết nối đi freedom đi kèm để vượt qua DPI. Chỉ áp dụng cho các nút đầu vào trực tiếp."
+
+msgid "Start"
+msgstr "Bắt đầu"
+
+msgid "Static Hosts"
+msgstr "Static Hosts"
+
+msgid "Static Lease"
+msgstr "Cấp phát tĩnh"
+
+msgid "Stop"
+msgstr "Dừng"
+
+msgid "Sub (%s)"
+msgstr "Đăng ký (%s)"
+
+msgid "Subscription"
+msgstr "Đăng ký"
+
+msgid "Subscription QR"
+msgstr "QR đăng ký"
+
+msgid "Subscription QR Codes"
+msgstr "Mã QR đăng ký"
+
+msgid "Subscription Settings"
+msgstr "Cài đặt đăng ký"
+
+msgid "Subscription URL-s"
+msgstr "URL đăng ký"
+
+msgid "Successfully imported %s nodes of total %s."
+msgstr "Đã nhập thành công %s trong tổng số %s nút."
+
+msgid "Support Hysteria2, Shadowsocks, Trojan, v2rayN (VMess), and XTLS (VLESS / XHTTP) share links."
+msgstr "Hỗ trợ liên kết chia sẻ Hysteria2, Shadowsocks, Trojan, v2rayN (VMess) và XTLS (VLESS / XHTTP)."
+
+msgid "Support Hysteria2, Shadowsocks, Trojan, v2rayN (VMess), and XTLS (VLESS / XHTTP) subscription links."
+msgstr "Hỗ trợ liên kết đăng ký Hysteria2, Shadowsocks, Trojan, v2rayN (VMess) và XTLS (VLESS / XHTTP)."
+
+msgid "Supports domain suffix (e.g. <code>google.com</code>), <code>full:</code>, <code>keyword:</code>, <code>regexp:</code>, or extra <code>geosite:</code> tags."
+msgstr "Hỗ trợ hậu tố tên miền (ví dụ: <code>google.com</code>), <code>full:</code>, <code>keyword:</code>, <code>regexp:</code>, hoặc thẻ <code>geosite:</code> bổ sung."
+
+msgid "Switch"
+msgstr "Chuyển đổi"
+
+msgid "TCP"
+msgstr "TCP"
+
+msgid "TCP + UDP (Default)"
+msgstr "TCP + UDP (Mặc định)"
+
+msgid "TCP Only (UDP Direct in Kernel)"
+msgstr "Chỉ TCP (UDP trực tiếp trong nhân)"
+
+msgid "TCP fast open"
+msgstr "TCP fast open"
+
+msgid "TCP-only keeps all UDP in kernel (ideal for NAT-sensitive gaming consoles and P2P) while DNS hijack still works."
+msgstr "Chế độ chỉ TCP giữ toàn bộ UDP trong nhân (lý tưởng cho máy chơi game nhạy cảm với NAT và P2P) trong khi chặn bắt DNS vẫn hoạt động."
+
+msgid "TCPing"
+msgstr "TCPing"
+
+msgid "TLS"
+msgstr "TLS"
+
+msgid "TLS ALPN"
+msgstr "TLS ALPN"
+
+msgid "TLS Fragment (Anti-DPI)"
+msgstr "Phân mảnh TLS (Chống DPI)"
+
+msgid "TLS SNI"
+msgstr "TLS SNI"
+
+msgid "Tag names inside the local <code>.dat</code> file (e.g. <code>cn</code> or <code>geosite:ads</code>). Used only when Local Rule File ends with <code>.dat</code>."
+msgstr "Tên thẻ bên trong tệp <code>.dat</code> cục bộ (ví dụ: <code>cn</code> hoặc <code>geosite:ads</code>). Chỉ dùng khi Tệp quy tắc cục bộ kết thúc bằng <code>.dat</code>."
+
+msgid "Target"
+msgstr "Đích"
+
+msgid "Target IP / CIDR"
+msgstr "IP / CIDR đích"
+
+msgid "Target Port"
+msgstr "Cổng đích"
+
+msgid "Target Region Domains"
+msgstr "Tên miền khu vực đích"
+
+msgid "Target Region IPs"
+msgstr "IP khu vực đích"
+
+msgid "Target outbound or action."
+msgstr "Kết nối đi hoặc hành động đích."
+
+msgid "Test"
+msgstr "Kiểm tra"
+
+msgid "Test All"
+msgstr "Kiểm tra tất cả"
+
+msgid "Test All (TCPing)"
+msgstr "Kiểm tra tất cả (TCPing)"
+
+msgid "The elliptic curves that will be used in an ECDHE handshake, in preference order. If empty, the default will be used."
+msgstr "Các đường cong elliptic sẽ được sử dụng trong quá trình bắt tay ECDHE, theo thứ tự ưu tiên. Nếu để trống, mặc định sẽ được sử dụng."
+
+msgid "The maximum TLS version that is acceptable."
+msgstr "Phiên bản TLS tối đa được chấp nhận."
+
+msgid "The minimum TLS version that is acceptable."
+msgstr "Phiên bản TLS tối thiểu được chấp nhận."
+
+msgid "Timeout"
+msgstr "Hết thời gian chờ"
+
+msgid "Too long for QR"
+msgstr "Quá dài để tạo mã QR"
+
+msgid "Transparent Proxy Protocol"
+msgstr "Giao thức Proxy trong suốt"
+
+msgid "Transport"
+msgstr "Truyền tải"
+
+msgid "Trojan"
+msgstr "Trojan"
+
+msgid "Type"
+msgstr "Loại"
+
+msgid "UDP"
+msgstr "UDP"
+
+msgid "UDP over TCP"
+msgstr "UDP qua TCP"
+
+msgid "URLTest"
+msgstr "URLTest"
+
+msgid "UUID"
+msgstr "UUID"
+
+msgid "Unchecked (default): domestic IP/domain rules still go Direct while proxy traffic uses this node. Checked: route all non-LAN traffic through this node."
+msgstr "Bỏ chọn (mặc định): các quy tắc IP/tên miền nội địa vẫn đi Trực tiếp trong khi lưu lượng proxy dùng nút này. Đã chọn: định tuyến toàn bộ lưu lượng không thuộc LAN qua nút này."
+
+msgid "Unknown error: %s"
+msgstr "Lỗi không xác định: %s"
+
+msgid "Unmatched Fallback"
+msgstr "Dự phòng không khớp"
+
+msgid "Unsupported fingerprint!"
+msgstr "Dấu vân tay (fingerprint) không được hỗ trợ!"
+
+msgid "Update"
+msgstr "Cập nhật"
+
+msgid "Update %s subscriptions"
+msgstr "Cập nhật %s đăng ký"
+
+msgid "Update Rule Subscriptions"
+msgstr "Cập nhật đăng ký quy tắc"
+
+msgid "Update failed"
+msgstr "Cập nhật thất bại"
+
+msgid "Update nodes from subscriptions"
+msgstr "Cập nhật nút từ đăng ký"
+
+msgid "Update subscriptions via proxy."
+msgstr "Cập nhật đăng ký qua proxy."
+
+msgid "Update time"
+msgstr "Thời gian cập nhật"
+
+msgid "Update via proxy"
+msgstr "Cập nhật qua proxy"
+
+msgid "Updating rule subscriptions..."
+msgstr "Đang cập nhật đăng ký quy tắc..."
+
+msgid "Used to verify the hostname on the returned certificates."
+msgstr "Được dùng để xác minh tên máy chủ trên các chứng chỉ trả về."
+
+msgid "User-Agent"
+msgstr "User-Agent"
+
+msgid "Username"
+msgstr "Tên người dùng"
+
+msgid "Uses your saved Routing & DNS settings."
+msgstr "Sử dụng cài đặt Định tuyến & DNS đã lưu của bạn."
+
+msgid "VLESS"
+msgstr "VLESS"
+
+msgid "VMess"
+msgstr "VMess"
+
+msgid "Verify Peer Cert By Name"
+msgstr "Xác minh chứng chỉ peer theo tên"
+
+msgid "Warn"
+msgstr "Cảnh báo"
+
+msgid "WebSocket"
+msgstr "WebSocket"
+
+msgid "When using Direct DNS, verify returned IPs belong to the expected region GeoIP + LAN (private); otherwise fall back to Proxy DNS."
+msgstr "Khi dùng Direct DNS, xác minh các IP trả về thuộc GeoIP khu vực kỳ vọng + LAN (riêng tư); nếu không, chuyển sang dùng Proxy DNS."
+
+msgid "Whitelist mode"
+msgstr "Chế độ danh sách trắng"
+
+msgid "WireGuard"
+msgstr "WireGuard"
+
+msgid "WireGuard peer public key."
+msgstr "Khóa công khai peer WireGuard."
+
+msgid "WireGuard pre-shared key."
+msgstr "Khóa chia sẻ trước WireGuard."
+
+msgid "WireGuard requires base64-encoded private keys."
+msgstr "WireGuard yêu cầu khóa riêng tư mã hóa base64."
+
+msgid "XHTTP"
+msgstr "XHTTP"
+
+msgid "XHTTP extra JSON"
+msgstr "JSON bổ sung XHTTP"
+
+msgid "XHTTP mode"
+msgstr "Chế độ XHTTP"
+
+msgid "Xray"
+msgstr "Xray"
+
+msgid "Xray ECH configuration string (<code>echConfigList</code>)."
+msgstr "Chuỗi cấu hình Xray ECH (<code>echConfigList</code>)."
+
+msgid "Xray client log"
+msgstr "Nhật ký máy khách Xray"
+
+msgid "Xray mux concurrency (default: 8)."
+msgstr "Số luồng đồng thời Xray mux (mặc định: 8)."
+
+msgid "Xudp (Xray-core)"
+msgstr "Xudp (Xray-core)"
+
+msgid "Yandex DNS UDP (77.88.8.8 · Domestic / ECS)"
+msgstr "Yandex DNS UDP (77.88.8.8 · Nội địa / ECS)"
+
+msgid "Your %s was successfully uploaded. Size: %sB."
+msgstr "%s của bạn đã được tải lên thành công. Kích thước: %sB."
+
+msgid "Your Proxy Nodes, Subscriptions, and Access Control settings will be preserved."
+msgstr "Các nút Proxy, Đăng ký và cài đặt Kiểm soát truy cập của bạn sẽ được giữ nguyên."
+
+msgid "auto"
+msgstr "tự động"
+
+msgid "busy"
+msgstr "bận"
+
+msgid "default"
+msgstr "mặc định"
+
+msgid "e.g. https://www.google.com/ or 114.114.114.114"
+msgstr "ví dụ: https://www.google.com/ hoặc 114.114.114.114"
+
+msgid "failed"
+msgstr "thất bại"
+
+msgid "gRPC"
+msgstr "gRPC"
+
+msgid "gRPC permit without stream"
+msgstr "Cho phép gRPC không cần luồng"
+
+msgid "gRPC service name"
+msgstr "Tên dịch vụ gRPC"
+
+msgid "latest"
+msgstr "mới nhất"
+
+msgid "no record / timeout"
+msgstr "không có bản ghi / hết thời gian chờ"
+
+msgid "non-empty value"
+msgstr "giá trị không trống"
+
+msgid "none"
+msgstr "không có"
+
+msgid "not found"
+msgstr "không tìm thấy"
+
+msgid "packet-up"
+msgstr "packet-up"
+
+msgid "stream-one"
+msgstr "stream-one"
+
+msgid "stream-up"
+msgstr "stream-up"
+
+msgid "timeout"
+msgstr "hết thời gian chờ"
+
+msgid "uTLS fingerprint"
+msgstr "Dấu vân tay uTLS"
+
+msgid "uTLS provides ClientHello fingerprinting resistance (required for REALITY)."
+msgstr "uTLS cung cấp khả năng chống nhận diện dấu vân tay ClientHello (bắt buộc đối với REALITY)."
+
+msgid "unavailable"
+msgstr "không khả dụng"
+
+msgid "unique UCI identifier"
+msgstr "định danh UCI duy nhất"
+
+msgid "unique value"
+msgstr "giá trị duy nhất"
+
+msgid "updating..."
+msgstr "đang cập nhật..."
+
+msgid "v1"
+msgstr "v1"
+
+msgid "v2"
+msgstr "v2"
+
+msgid "valid JSON"
+msgstr "JSON hợp lệ"
+
+msgid "valid URL"
+msgstr "URL hợp lệ"
+
+msgid "valid base64 key with %d characters"
+msgstr "khóa base64 hợp lệ gồm %d ký tự"
+
+msgid "valid port range (port1:port2)"
+msgstr "dải cổng hợp lệ (port1:port2)"
+
+msgid "valid uuid"
+msgstr "uuid hợp lệ"
+
+msgid "Routing & IP Lookup"
+msgstr "Tra cứu định tuyến & IP"
+
+msgid "Match Rules"
+msgstr "Khớp quy tắc"
+
+msgid "Direct DNS Lookup"
+msgstr "Tra cứu IP DNS trực tiếp"
+
+msgid "Proxy DNS Lookup"
+msgstr "Tra cứu IP DNS proxy"
+
+msgid "Input is already an IP address"
+msgstr "Nội dung nhập đã là địa chỉ IP"
+
+msgid "Transparent Proxy"
+msgstr "Proxy trong suốt"
+
+msgid "GeoData missing — update GeoIP & GeoSite below to enable Region Settings"
+msgstr "Thiếu GeoData — hãy cập nhật GeoIP & GeoSite bên dưới để bật Cài đặt khu vực"
+
+msgid "Proxy & Node Options"
+msgstr "Tùy chọn nút & Proxy"
+
+msgid "GeoData"
+msgstr "Dữ liệu GeoData"
