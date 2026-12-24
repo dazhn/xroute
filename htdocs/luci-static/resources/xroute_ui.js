@@ -1475,45 +1475,6 @@ return baseclass.extend({
 		return map[key] || key || '';
 	},
 
-	detectFallbackDnsRoute(ucidata) {
-		let fbSec = uci.get(ucidata, 'preset_dns_fallback');
-		let out = (fbSec && fbSec.outbound) ? fbSec.outbound : 'auto';
-		let srv = (fbSec && fbSec.server) ? String(fbSec.server).trim() : '';
-		if (!fbSec) {
-			let defKey = uci.get(ucidata, 'dns', 'default_server') || 'preset_dns_proxy';
-			return (defKey === 'preset_dns_direct' || defKey === 'preset_dns_china' || defKey === 'default-dns') ? 'direct-out' : 'proxy-out';
-		}
-		if (out === 'direct-out' || out === 'proxy-out')
-			return out;
-		if (!srv || srv === 'local' || srv === 'wan' || srv === 'localhost')
-			return 'direct-out';
-		let rawHost = srv.toLowerCase().replace(/^[a-z0-9+.-]+:\/\//, '').split('/')[0];
-		let bm = rawHost.match(/^\[([^\]]+)\](?::\d+)?$/);
-		let h = bm ? bm[1] : ((rawHost.match(/:/g) || []).length === 1 ? rawHost.replace(/:\d+$/, '') : rawHost);
-		if (/^(10\.|127\.|192\.168\.|169\.254\.|172\.(1[6-9]|2\d|3[01])\.|100\.(6[4-9]|[7-9]\d|1[01]\d|12[0-7])\.)/.test(h) || h === '::1' || /^(fc|fd|fe[89ab])/.test(h))
-			return 'direct-out';
-		const domestic = new Set([
-			'223.5.5.5', '223.6.6.6', '119.29.29.29', '119.28.28.28', '1.12.12.12', '120.53.53.53',
-			'114.114.114.114', '114.114.115.115', '180.76.76.76', '1.2.4.8', '210.2.4.8',
-			'dns.alidns.com', 'doh.pub', 'sm2.doh.pub', 'doh.360.cn', 'dns.pub',
-			'77.88.8.8', '77.88.8.1', '77.88.8.88', 'dns.yandex.ru', 'common.dot.dns.yandex.net',
-			'178.22.122.100', '185.51.200.2'
-		]);
-		if (domestic.has(h))
-			return 'direct-out';
-		const foreign = new Set([
-			'8.8.8.8', '8.8.4.4', 'dns.google', 'dns.google.com',
-			'1.1.1.1', '1.0.0.1', 'cloudflare-dns.com', 'mozilla.cloudflare-dns.com', 'one.one.one.one',
-			'9.9.9.9', '149.112.112.112', '9.9.9.11', '149.112.112.11', 'dns.quad9.net', 'dns11.quad9.net',
-			'94.140.14.14', '94.140.15.15', 'dns.adguard-dns.com', 'dns.adguard.com',
-			'208.67.222.222', '208.67.220.220', 'dns.opendns.com', 'doh.opendns.com',
-			'dns.nextdns.io', 'freedns.controld.com'
-		]);
-		if (foreign.has(h))
-			return 'proxy-out';
-		return 'xray-route';
-	},
-
 	getProxyNodesMap(ucidata) {
 		let proxy_nodes = {};
 		uci.sections(ucidata, 'node', (res) => {

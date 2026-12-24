@@ -28,6 +28,14 @@ export const GEO_SOURCES_META = {
 	]
 };
 
+export const PRESET_ALIASES = {
+	bypass_mainland_china: 'china',
+	gfwlist: 'china',
+	ir_whitelist: 'ir',
+	ru_whitelist: 'ru',
+	ru_blacklist: 'ru',
+};
+
 /* Unified region preset table (verified against XTLS GeoIP Lite and GeoSite).
  * Whitelist vs Blacklist behavior is determined dynamically by Fallback DNS (overseas vs domestic). */
 export const REGION_PRESETS = {
@@ -36,6 +44,10 @@ export const REGION_PRESETS = {
 		direct_geoip: ['cn'],
 		direct_geosite: ['cn'],
 		direct_domains: [],
+		domestic_dns_ips: [
+			'223.5.5.5', '223.6.6.6', '119.29.29.29', '119.28.28.28', '1.12.12.12', '120.53.53.53',
+			'114.114.114.114', '114.114.115.115', '180.76.76.76', '1.2.4.8', '210.2.4.8'
+		],
 		domestic_doh_domains: ['dns.alidns.com', 'doh.pub', 'sm2.doh.pub', 'dns.pub', 'doh.360.cn', 'dns.weixin.qq.com'],
 		proxy_geoip: ['facebook', 'fastly', 'google', 'netflix', 'telegram', 'twitter'],
 		proxy_geosite: ['google', 'greatfire'],
@@ -60,6 +72,9 @@ export const REGION_PRESETS = {
 		direct_geoip: ['ir'],
 		direct_geosite: ['category-ir', 'category-gov-ir'],
 		direct_domains: ['ir'],
+		domestic_dns_ips: [
+			'178.22.122.100', '185.51.200.2'
+		],
 		domestic_doh_domains: ['free.shecan.ir', 'pro.shecan.ir', 'dns.403.online', 'dns.begzar.ir', 'doh.electro.team', 'dns.radar.game'],
 		proxy_geoip: ['facebook', 'fastly', 'google', 'netflix', 'telegram', 'twitter'],
 		proxy_geosite: ['google', 'youtube', 'telegram', 'twitter', 'facebook', 'instagram', 'whatsapp', 'signal', 'openai'],
@@ -72,6 +87,11 @@ export const REGION_PRESETS = {
 		direct_geoip: ['ru'],
 		direct_geosite: ['category-ru', 'category-gov-ru', 'tld-ru'],
 		direct_domains: [],
+		domestic_dns_ips: [
+			'77.88.8.8', '77.88.8.1', '2a02:6b8::feed:0ff', '2a02:6b8:0:1::feed:0ff',
+			'77.88.8.88', '77.88.8.2', '2a02:6b8::feed:bad', '2a02:6b8:0:1::feed:bad',
+			'77.88.8.7', '77.88.8.3', '2a02:6b8::feed:a11', '2a02:6b8:0:1::feed:a11'
+		],
 		domestic_doh_domains: ['common.dot.dns.yandex.net', 'safe.dot.dns.yandex.net', 'family.dot.dns.yandex.net', 'dns.yandex.ru', 'doh.moscow', 'dns.comss.one'],
 		proxy_geoip: ['facebook', 'fastly', 'google', 'netflix', 'telegram', 'twitter'],
 		proxy_geosite: ['google', 'youtube', 'twitter', 'facebook', 'instagram', 'telegram', 'discord', 'netflix', 'spotify', 'openai'],

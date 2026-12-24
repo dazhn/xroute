@@ -7,7 +7,7 @@
 
 'use strict';
 
-import { REGION_PRESETS, getGeoCatalog } from 'geo_catalog';
+import { PRESET_ALIASES, REGION_PRESETS, getGeoCatalog } from 'geo_catalog';
 import { readfile } from 'fs';
 import { connect as ubus_connect } from 'ubus';
 import { cursor } from 'uci';
@@ -26,13 +26,6 @@ function is_low_mem_device() {
 }
 const LOW_MEM_DEVICE = is_low_mem_device();
 
-const PRESET_ALIASES = {
-	bypass_mainland_china: 'china',
-	gfwlist: 'china',
-	ir_whitelist: 'ir',
-	ru_whitelist: 'ru',
-	ru_blacklist: 'ru',
-};
 const LEGACY_DIRECT_FALLBACK_ALIASES = ['gfwlist', 'ru_blacklist'];
 
 const VALID_PRESETS = [
@@ -358,10 +351,7 @@ const PROXY_PUBLIC_DNS_IPS = [
 	'208.67.222.123', '208.67.220.123', '2620:119:35::123', '2620:119:53::123',
 	'9.9.9.9', '149.112.112.112', '2620:fe::9', '2620:fe::fe',
 	'9.9.9.11', '149.112.112.11', '2620:fe::11', '2620:fe::fe:11',
-	'9.9.9.10', '149.112.112.10', '2620:fe::10', '2620:fe::fe:10',
-	'77.88.8.8', '77.88.8.1', '2a02:6b8::feed:0ff', '2a02:6b8:0:1::feed:0ff',
-	'77.88.8.88', '77.88.8.2', '2a02:6b8::feed:bad', '2a02:6b8:0:1::feed:bad',
-	'77.88.8.7', '77.88.8.3', '2a02:6b8::feed:a11', '2a02:6b8:0:1::feed:a11'
+	'9.9.9.10', '149.112.112.10', '2620:fe::10', '2620:fe::fe:10'
 ];
 
 function add_legacy_rules() {
@@ -433,8 +423,8 @@ if (rp.mode !== 'back_to_region') {
 		outbound: 'nft-reject'
 	});
 	const proxy_dns_ips = (canonical_preset === 'ru')
-		? filter(PROXY_PUBLIC_DNS_IPS, (ip) => !(ip in ['77.88.8.8', '77.88.8.1', '77.88.8.88']))
-		: PROXY_PUBLIC_DNS_IPS;
+		? PROXY_PUBLIC_DNS_IPS
+		: [...PROXY_PUBLIC_DNS_IPS, ...REGION_PRESETS.ru.domestic_dns_ips];
 	set_section_fields('rule_nft_proxy_dns_ip', 'routing_rule', {
 		label: 'Proxy DNS IPs',
 		enabled: '1',

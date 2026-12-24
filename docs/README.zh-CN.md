@@ -1,6 +1,6 @@
 # LuCI App XRoute (Xray-Core)
 
-[English](../README.md) | [简体中文](README.zh-CN.md) | [فارسی](README.fa.md) | [Русский](README.ru.md) | [Türkmençe](README.tk.md) | [Türkçe](README.tr.md) | [Bahasa Indonesia](README.id.md) | [Tiếng Việt](README.vi.md) | [Беларуская](README.be.md)
+[English](../README.md) | [简体中文](README.zh-CN.md) | [فارسی](README.fa.md) | [Русский](README.ru.md)
 
 一款专为 **Xray-Core 26.x**（`aarch64` / `x86_64`）与 **firewall4 (nftables)** 打造的现代化、轻量级 OpenWrt LuCI 透明代理平台。
 
@@ -21,7 +21,7 @@
 ## 核心特性
 
 - **原生 Xray-Core 26.x 引擎**：支持 VLESS（REALITY / Vision / XHTTP / gRPC / WS / HTTPUpgrade）、VMess、Trojan、Shadowsocks（AEAD / 2022 / UoT）、Hysteria2、WireGuard、SOCKS5、HTTP(S)，支持多跳链式代理（`dialer_proxy` / 链式组合节点）、TLS 分片（防 DPI）以及多节点负载均衡（`leastPing` / `roundRobin` / `random`）。
-- **内核级 nftables 卸载**：独立 `table inet xroute` + TProxy 快速路径 + 统一 `dnsmasq :53` 单入口 DNS 劫持，并在开启 **FakeDNS** 时对直连/未代理设备实施内核级即时 DNAT 绕过（无需等待 DHCP 续租，杜绝 FakeIP 黑洞）。所有国家/地区的 GeoIP 集合（含 `CN`、`IR`、`RU`、`TR`、`TM`、`ID`、`VN`、`BY`）均直接从 `geoip.dat` 解析并缓存到 `tmpfs`，无需额外的 IP 文本列表。
+- **内核级 nftables 卸载**：独立 `table inet xroute` + TProxy 快速路径 + 统一 `dnsmasq :53` 单入口 DNS 劫持，并在开启 **FakeDNS** 时对直连/未代理设备实施内核级即时 DNAT 绕过（无需等待 DHCP 续租，杜绝 FakeIP 黑洞）。所有国家/地区的 GeoIP 集合（含 `CN`、`IR`、`RU`）均直接从 `geoip.dat` 解析并缓存到 `tmpfs`，无需额外的 IP 文本列表。
 - **三层防污染 DNS 架构**：
   - **直连 DNS（携带 ECS）**：解析国内/直连域名与节点域名（支持自动运营商 WAN DNS 或自定义 DoH/UDP）。
   - **代理 DNS（严格无 ECS）**：解析代理规则域名，避免泄露真实公网 IP。
@@ -44,7 +44,7 @@
 - **低内存开销与防 OOM 保护**：插件自身常驻仅占用约 **3.6 MB**，`xray-core` 常规代理模式实测约 **45–60 MB**；总内存 `<= 128 MB` 时默认禁用 10 万+ 条 `category-ads-all` 广告规则，运行与校验阶段同步启用 `GOMEMLIMIT=48MiB` + `GOGC=50`（`<= 256 MB` 为 `96MiB` + `75`），并自动采用低内存先停后校+失败回滚重载策略。
 - **智能应用与 DNS 守护**。两个界面共用配置后端，根据变更选择热更新、仅重载 Xray 或完整重载。守护尝试恢复直连 DNS，保留代理策略。DNS 历史读取上限为 64 KiB。
 - **GL.iNet 4.x 原生 Web UI（可选）**：提供独立单文件 `.sh` 安装脚本，一键集成至 GL.iNet 管理面板（**应用程序 → XRoute**）。
-- **内置 9 国语言界面**：默认英文，内置 简体中文、فارسی、Русский、Türkmençe、Türkçe、Bahasa Indonesia、Tiếng Việt、Беларуская。
+- **LuCI 界面语言**支持英文（默认）、简体中文、波斯语和俄语。
 
 ---
 

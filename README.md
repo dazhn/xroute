@@ -1,6 +1,6 @@
 # LuCI App XRoute (Xray-Core)
 
-[English](README.md) | [简体中文](docs/README.zh-CN.md) | [فارسی](docs/README.fa.md) | [Русский](docs/README.ru.md) | [Türkmençe](docs/README.tk.md) | [Türkçe](docs/README.tr.md) | [Bahasa Indonesia](docs/README.id.md) | [Tiếng Việt](docs/README.vi.md) | [Беларуская](docs/README.be.md)
+[English](README.md) | [简体中文](docs/README.zh-CN.md) | [فارسی](docs/README.fa.md) | [Русский](docs/README.ru.md)
 
 A modern, lightweight OpenWrt LuCI transparent proxy platform built natively for **Xray-Core 26.x** (`aarch64` / `x86_64`) and **firewall4 (nftables)**.
 
@@ -21,7 +21,7 @@ A modern, lightweight OpenWrt LuCI transparent proxy platform built natively for
 ## Key Features
 
 - **Native Xray-Core 26.x Engine**: Supports VLESS (REALITY / Vision / XHTTP / gRPC / WS / HTTPUpgrade), VMess, Trojan, Shadowsocks (AEAD / 2022 / UoT), Hysteria2, WireGuard, SOCKS5, HTTP(S), multi-hop Chain Proxy (`dialer_proxy`), TLS Fragment (Anti-DPI), and multi-node Load Balancing (`leastPing` / `roundRobin` / `random`).
-- **Kernel-Level nftables Offloading**: Standalone `table inet xroute` with TProxy fast-path, single-entry `dnsmasq :53` DNS hijack, and instant kernel DNAT bypass for direct/unlisted LAN devices when **FakeDNS** is enabled (zero FakeIP blackholes before DHCP renewal). All regional GeoIP sets (including `CN`, `IR`, `RU`, `TR`, `TM`, `ID`, `VN`, `BY`) are decoded directly from `geoip.dat` and cached in `tmpfs` with zero external IP list files.
+- **Kernel-Level nftables Offloading**: Standalone `table inet xroute` with TProxy fast-path, single-entry `dnsmasq :53` DNS hijack, and instant kernel DNAT bypass for direct/unlisted LAN devices when **FakeDNS** is enabled (zero FakeIP blackholes before DHCP renewal). All regional GeoIP sets (including `CN`, `IR`, `RU`) are decoded directly from `geoip.dat` and cached in `tmpfs` with zero external IP list files.
 - **3-Tier Anti-Pollution DNS**:
   - **Direct DNS (with ECS)** for domestic domains and node hostnames (auto ISP WAN DNS or custom DoH/UDP).
   - **Proxy DNS (strictly No ECS)** for explicit proxy domains to protect your real IP.
@@ -44,7 +44,7 @@ A modern, lightweight OpenWrt LuCI transparent proxy platform built natively for
 - **Low Footprint & Anti-OOM Protection**: Plugin daemons use only **~3.6 MB RAM** and `xray-core` uses **~45–60 MB** in typical proxy mode. On `<=128 MB` RAM routers, heavy `geosite:category-ads-all` is disabled by default, `GOMEMLIMIT=48MiB` + `GOGC=50` (`96MiB` + `75` on `<=256 MB`) are enforced for both runtime and pre-flight validation, and low-memory reloads use stop-before-validate with automatic rollback.
 - **Smart apply and DNS recovery** select hot updates, Xray-only reloads or full reloads. DNS recovery preserves proxy policy. DNS history reads at most 64 KiB.
 - **GL.iNet 4.x Native Web UI (Optional)**: Standalone single-script installer for GL.iNet SDK4 (**Applications → XRoute**).
-- **9 Built-in UI Languages**: English (default) plus 简体中文, فارسی, Русский, Türkmençe, Türkçe, Bahasa Indonesia, Tiếng Việt, and Беларуская.
+- **LuCI languages** include English (default), 简体中文, فارسی and Русский.
 
 ---
 

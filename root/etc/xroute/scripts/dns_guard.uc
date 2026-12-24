@@ -32,12 +32,7 @@ function log(message) {
 const regions = {
 	china: ['geosite:cn', 'www.qq.com', 'www.baidu.com'],
 	ru: ['geosite:category-ru', 'ya.ru', 'www.yandex.ru'],
-	by: ['geosite:category-ru', 'ya.ru', 'www.yandex.ru'],
-	ir: ['domain:ir', 'www.nic.ir', 'www.irna.ir'],
-	tr: ['domain:tr', 'www.turkiye.gov.tr', 'www.metu.edu.tr'],
-	id: ['domain:id', 'www.ui.ac.id', 'www.itb.ac.id'],
-	vn: ['domain:vn', 'www.vnu.edu.vn', 'www.gov.vn'],
-	tm: ['domain:tm', 'www.turkmenistan.gov.tm', 'www.gov.tm']
+	ir: ['domain:ir', 'www.nic.ir', 'www.irna.ir']
 };
 let probes = [];
 const sentinel = 'healthcheck.xroute.internal';

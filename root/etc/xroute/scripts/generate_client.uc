@@ -18,6 +18,7 @@ import {
 	removeBlankAttrs, validation, XR_DIR, RUN_DIR
 } from 'xroute';
 import { buildOutbound, blockOutbound } from 'gen_outbounds';
+import { PRESET_ALIASES, REGION_PRESETS } from 'geo_catalog';
 import { loadGeoIPCidrsByTag } from 'geo_parser';
 
 const env_uci_dir = getenv('XR_UCI_DIR');
@@ -1220,15 +1221,19 @@ const dns_servers_map = {
 	}
 };
 
+const routing_preset = uci.get(uciconfig, 'config', 'routing_preset') || 'china';
+const dns_region = PRESET_ALIASES[routing_preset] || routing_preset;
+
 /* Classify literal resolvers not covered by the well-known server list.
  * Match address bytes, including non-byte-aligned IPv4 and IPv6 prefixes. */
-function in_cn_geoip(host) {
+function in_region_geoip(host, tag) {
 	const ip = iptoarr(host);
-	if (!ip || effective_global) return false;
+	if (!ip || !tag || effective_global) return false;
 	const v6 = length(ip) === 16;
-	const cn = loadGeoIPCidrsByTag(['CN'], v6, ACTUAL_RES_DIR)?.CN;
-	if (!cn) return false;
-	for (let cidr in (v6 ? cn.v6 : cn.v4)) {
+	const country = uc(tag);
+	const ranges = loadGeoIPCidrsByTag([country], v6, ACTUAL_RES_DIR)[country];
+	if (!ranges) return false;
+	for (let cidr in (v6 ? ranges.v6 : ranges.v4)) {
 		const pair = split(cidr, '/');
 		const net = iptoarr(pair[0]);
 		let bits = int(pair[1]);
@@ -1270,16 +1275,20 @@ function detect_dns_outbound(raw_host) {
 			return 'direct-out';
 	}
 
-	/* Well-known domestic / regional direct DNS servers */
-	const domestic_dns = [
-		'223.5.5.5', '223.6.6.6', '119.29.29.29', '119.28.28.28', '1.12.12.12', '120.53.53.53',
-		'114.114.114.114', '114.114.115.115', '180.76.76.76', '1.2.4.8', '210.2.4.8',
-		'dns.alidns.com', 'doh.pub', 'sm2.doh.pub', 'doh.360.cn', 'dns.pub',
-		'77.88.8.8', '77.88.8.1', '77.88.8.88', 'dns.yandex.ru', 'common.dot.dns.yandex.net',
-		'178.22.122.100', '185.51.200.2'
-	];
-	if (h in domestic_dns)
-		return 'direct-out';
+	/* A return route has no local country. Keep its existing direct defaults. */
+	const returning = dns_region === 'proxy_mainland_china';
+	const ipv6_bytes = validation('ip6addr', h) ? join(',', iptoarr(h)) : null;
+	for (let key, preset in REGION_PRESETS) {
+		if (preset.mode !== 'region') continue;
+		const target = (returning || key === dns_region) ? 'direct-out' : 'proxy-out';
+		if ((h in preset.domestic_dns_ips) || (h in preset.domestic_doh_domains))
+			return target;
+		if (ipv6_bytes) {
+			for (let addr in preset.domestic_dns_ips)
+				if (index(addr, ':') >= 0 && join(',', iptoarr(addr)) === ipv6_bytes)
+					return target;
+		}
+	}
 
 	/* Well-known overseas / foreign DNS servers */
 	const foreign_dns = [
@@ -1292,7 +1301,8 @@ function detect_dns_outbound(raw_host) {
 	];
 	if (h in foreign_dns)
 		return 'proxy-out';
-	if (in_cn_geoip(h))
+	const region = returning ? REGION_PRESETS.china : REGION_PRESETS[dns_region];
+	if (region && in_region_geoip(h, region.direct_geoip[0]))
 		return 'direct-out';
 
 	/* Unknown custom DNS: let Xray's own routing table (geoip/geosite + final rule) route the DNS query */
@@ -2093,7 +2103,7 @@ writefile(ACTUAL_RUN_DIR + '/plan.json', sprintf('%.J\n', {
 	gomemlimit: uci.get(uciconfig, ucimain, 'gomemlimit') || '',
 	effective_ipv6_support: local_wan_ipv6,
 	bypass_dns,
-	region: uci.get(uciconfig, 'config', 'routing_preset') || 'china',
+	region: dns_region,
 	api_port: int(api_port),
 	fallback_dns_addr,
 	fallback_dns_outbound: effective_global ? global_proxy_target : def_srv.outbound,

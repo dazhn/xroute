@@ -25,7 +25,7 @@ LUCI_DEPENDS:= \
 	+ca-bundle
 
 PKG_NAME:=luci-app-xroute
-PKG_VERSION:=1.1.1
+PKG_VERSION:=1.1.2
 USERID:=xroute=534:xroute=534
 
 define Package/luci-app-xroute/conffiles
